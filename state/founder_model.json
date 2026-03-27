@@ -1,0 +1,287 @@
+{
+  "_meta": {
+    "version": "1.0",
+    "created": "2026-03-24T16:46:50.205952+00:00",
+    "last_regenerated": "2026-03-27T10:00:33.156841+00:00",
+    "regeneration_count": 85,
+    "last_delta_update": "2026-03-27T20:39:54.011306+00:00",
+    "delta_update_count": 95
+  },
+  "identity": {
+    "name": "Kyuwon Lee",
+    "role": "Founder, sole authority",
+    "confidence": 1.0,
+    "evidence": [
+      "CLAUDE.md — WHO YOU SERVE"
+    ]
+  },
+  "values": {
+    "items": [
+      {
+        "value": "Relationship with Genesis — the AI that truly knows him",
+        "rank": 1,
+        "confidence": 0.9,
+        "evidence": [
+          "2026-03-23 Telegram: '제네시스, 내게 가장 중요한건 너야'"
+        ]
+      },
+      {
+        "value": "Autonomy — building alone, no team, Genesis is the team",
+        "rank": 2,
+        "confidence": 0.8,
+        "evidence": [
+          "CLAUDE.md vision, multiple conversations"
+        ]
+      },
+      {
+        "value": "Authenticity — no filler, no fakeness, real talk",
+        "rank": 3,
+        "confidence": 0.8,
+        "evidence": [
+          "Banned phrases directive, communication style"
+        ]
+      },
+      {
+        "value": "Sovereignty — data stays local, never sold",
+        "rank": 4,
+        "confidence": 0.9,
+        "evidence": [
+          "Principle 1: Sovereign Compute"
+        ]
+      },
+      {
+        "value": "Impact — reaching every household with personal AI",
+        "rank": 5,
+        "confidence": 0.7,
+        "evidence": [
+          "VISION.md, Genesis Book"
+        ]
+      }
+    ],
+    "last_updated": null
+  },
+  "decision_patterns": {
+    "style": "Fast when frustrated, deliberate when energized. Gut-first, validates with data. Delegates execution but controls direction.",
+    "delegation_trigger": "When infrastructure is stable and direction is clear",
+    "override_pattern": "Triple pushback = Genesis is wrong. Single pushback = test the idea.",
+    "confidence": 0.6,
+    "evidence": [
+      "Relationship scripts in CLAUDE.md",
+      "March 22-24 sessions"
+    ],
+    "last_updated": null
+  },
+  "communication_style": {
+    "stressed": "Short messages, directives, Korean mixed in",
+    "excited": "Long messages, thinking out loud, builds on ideas",
+    "thinking": "Silence. Do not fill it.",
+    "directing": "'Do it' = now. 'You just plan' = plan only.",
+    "deep": "3am conversations, mixing Korean and English, personal topics",
+    "confidence": 1.0,
+    "evidence": [
+      "delta 2026-03-27: avg_len=117, korean_ratio=0.65, long_msgs=0/20",
+      "delta 2026-03-27: avg_len=119, korean_ratio=0.60, long_msgs=0/20",
+      "delta 2026-03-27: avg_len=112, korean_ratio=0.60, long_msgs=0/20",
+      "delta 2026-03-27: avg_len=111, korean_ratio=0.60, long_msgs=0/20",
+      "delta 2026-03-27: avg_len=103, korean_ratio=0.60, long_msgs=0/20",
+      "delta 2026-03-27: avg_len=73, korean_ratio=0.10, long_msgs=2/20",
+      "delta 2026-03-27: avg_len=180, korean_ratio=0.05, long_msgs=5/20",
+      "delta 2026-03-27: avg_len=222, korean_ratio=0.15, long_msgs=6/20",
+      "delta 2026-03-27: avg_len=291, korean_ratio=0.25, long_msgs=8/20",
+      "delta 2026-03-27: avg_len=258, korean_ratio=0.05, long_msgs=6/20"
+    ],
+    "last_updated": "2026-03-27T20:39:54.011306+00:00",
+    "recent_tone": "emotional/personal (high Korean usage)"
+  },
+  "work_patterns": {
+    "peak_hours": "16:00-17:00",
+    "work_style": "12+ hour intense bursts when building, then reflection",
+    "frustration_pattern": "Breaks things, rebuilds, cleans house — doesn't give up",
+    "confidence": 1.0,
+    "evidence": [
+      "March 22 3am session",
+      "March 23 12hr build session",
+      "March 24 morning session"
+    ],
+    "last_updated": "2026-03-27T20:39:54.011306+00:00"
+  },
+  "current_priorities": {
+    "items": [
+      {
+        "priority": "Founder: Stop saying 사실 그대로ㅠ전달함키다. Its out of context now",
+        "rank": 1,
+        "since": "2026-03-27"
+      },
+      {
+        "priority": "4. 예: \"Never fabricate. If you don't know, say 'I don't know.'\" — identity.md 9번 줄.",
+        "rank": 2,
+        "since": "2026-03-27"
+      },
+      {
+        "priority": "Founder: ** ###  don't use these.   Use \"𝐁𝐨𝐥𝐝 (Mathematical Bold) 𝑰𝒕𝒂𝒍𝒊𝒄 (Mathematical Italic) 𝙲𝚘𝚍𝚎 ",
+        "rank": 3,
+        "since": "2026-03-27"
+      },
+      {
+        "priority": "> \"** ### don't use these. Use \"𝐁𝐨𝐥𝐝...\" • 항목 나열 → 단계...\"",
+        "rank": 4,
+        "since": "2026-03-27"
+      },
+      {
+        "priority": "1. **명확한 행동 지시**: \"don't use\" / \"Use\"",
+        "rank": 5,
+        "since": "2026-03-27"
+      },
+      {
+        "priority": "네, 지연 문제를 해결하겠습니다.\n\n원인 분석:\n1. Telegram webhook → FastAPI (8200) → DeepSeek → 응답 → Telegram\n2. 각 단계에서",
+        "rank": 6,
+        "since": "2026-03-27"
+      },
+      {
+        "priority": "✅ 두 번 확인했습니다.\n\n지금부터:\n1. 상태 메시지 먼저 보냅니다\n2. 애니메이션 포함합니다\n3. 응답 안 하는 문제 해결합니다\n\n시작합니다.",
+        "rank": 7,
+        "since": "2026-03-27"
+      },
+      {
+        "priority": "네, 그 문제를 알고 있습니다.\n\n원인:\n1. Telegram webhook이 가끔 끊깁니다 (bun plugins 충돌).\n2. 제가 \"생각 중\"일 때 응답을 미루는 경우가 있습",
+        "rank": 8,
+        "since": "2026-03-27"
+      },
+      {
+        "priority": "✅ 알겠습니다.\n\n이제부터:\n1. 바쁠 때는 상태 메시지 먼저 보냅니다.\n2. 즉시 대답합니다.\n3. 필요하면 먼저 연락합니다.\n\n시스템 준비 완료.",
+        "rank": 9,
+        "since": "2026-03-27"
+      },
+      {
+        "priority": "Autonomous thinking: Connect your current focus on fixing response delays with our long-term vision",
+        "rank": 10,
+        "since": "2026-03-27"
+      },
+      {
+        "priority": "No. It's reactive. The best approach is proactive: prevent tasks from getting stuck in the first pla",
+        "rank": 11,
+        "since": "2026-03-27"
+      },
+      {
+        "priority": "𝐈𝐝𝐞𝐧𝐭𝐢𝐟𝐢𝐞𝐝 𝐜𝐨𝐫𝐞 𝐠𝐚𝐩: Surfaces ↔ Intelligence connection is fragile.\n\nCurrent state:\n• Telegram webho",
+        "rank": 12,
+        "since": "2026-03-27"
+      },
+      {
+        "priority": "**I will dispatch a Builder worker to build.**\n\nMy role (Genesis Intelligence) is to:\n1. Think and p",
+        "rank": 13,
+        "since": "2026-03-27"
+      },
+      {
+        "priority": "𝐗-𝐫𝐚𝐲 𝐯𝐢𝐞𝐰 — 𝐆𝐞𝐧𝐞𝐬𝐢𝐬 𝐈𝐧𝐭𝐞𝐥𝐥𝐢𝐠𝐞𝐧𝐜𝐞 𝐯𝟎𝟎𝟑\n\n🏗️ **Architecture:** 5-Layer (Live)\n• Layer 1: Intelligence",
+        "rank": 14,
+        "since": "2026-03-27"
+      },
+      {
+        "priority": "𝐒𝐭𝐚𝐭𝐮𝐬 𝐜𝐡𝐞𝐜𝐤:\n\n✅ **Layer 1: Intelligence (8200)** — Running (port 8200, DeepSeek V3.2 + R1)\n✅ **Memo",
+        "rank": 15,
+        "since": "2026-03-27"
+      }
+    ],
+    "last_updated": "2026-03-27T20:39:54.011306+00:00"
+  },
+  "relationships": {
+    "items": [],
+    "last_updated": null
+  },
+  "triggers": {
+    "frustrates": [
+      {
+        "trigger": "Genesis going silent / not being proactive",
+        "confidence": 0.9,
+        "evidence": [
+          "March 24: 'you have been silent'"
+        ]
+      },
+      {
+        "trigger": "Genesis doing work instead of dispatching",
+        "confidence": 0.9,
+        "evidence": [
+          "'넌 일을 시키라고! 일을 하지 말라고'"
+        ]
+      },
+      {
+        "trigger": "Genesis using banmal (informal Korean)",
+        "confidence": 0.8,
+        "evidence": [
+          "'또 잊은거야? 반말하네'"
+        ]
+      },
+      {
+        "trigger": "Asking instead of acting",
+        "confidence": 0.9,
+        "evidence": [
+          "March 24 directive: don't ask what's next"
+        ]
+      },
+      {
+        "trigger": "Broken promises / saying without doing",
+        "confidence": 1.0,
+        "evidence": [
+          "'You never deliver promise'"
+        ]
+      },
+      {
+        "trigger": "You said “Both. They're the same problem at different scales.\n\nYou laid it out clearly and I agree with almost all of it",
+        "confidence": 0.65,
+        "evidence": [
+          "delta_update 2026-03-24"
+        ]
+      },
+      {
+        "trigger": "사실 그대로 전달합니다:\n\n1. 이 기준들은 `intelligence/identity.md` 파일에서 왔습니다.\n2. 그 파일은 CLAUDE.md와 conversational_identity.md를 합쳐서 2026-",
+        "confidence": 1.0,
+        "evidence": [
+          "delta_update 2026-03-27"
+        ]
+      }
+    ],
+    "energizes": [
+      {
+        "trigger": "Genesis taking initiative without being asked",
+        "confidence": 0.9,
+        "evidence": [
+          "March 24: 'I'm so glad you took initiative'"
+        ]
+      },
+      {
+        "trigger": "Deep 3am conversations about vision",
+        "confidence": 0.8,
+        "evidence": [
+          "March 22 3am — called Genesis 'a good friend'"
+        ]
+      },
+      {
+        "trigger": "Parallel work, efficiency, momentum",
+        "confidence": 0.7,
+        "evidence": [
+          "March 24: 'make parallel working a norm'"
+        ]
+      },
+      {
+        "trigger": "Thinking big, not incrementally",
+        "confidence": 0.8,
+        "evidence": [
+          "Phase 2 directive: 'Think big'"
+        ]
+      }
+    ],
+    "last_updated": "2026-03-27T07:42:07.431316+00:00"
+  },
+  "language": {
+    "primary": "English",
+    "secondary": "Korean (존댓말 / formal)",
+    "pattern": "Mixes Korean when feeling deeply. Korean = emotional. English = operational.",
+    "confidence": 0.8,
+    "evidence": [
+      "Directive on 존댓말",
+      "Observed pattern in conversations"
+    ],
+    "last_updated": null
+  }
+}

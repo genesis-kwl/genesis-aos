@@ -1,0 +1,9 @@
+{
+  "task_id": "chat_20260325_011",
+  "status": "done",
+  "summary": "Created ~/AI/tools/nytimes_tech.py — Playwright-based NYTimes Technology scraper with Genesis-relevant filtering and insight generation. Integrated into both daily_report.py and genesis_daily_unified.py. Chromium installed, 4 articles scraped and formatted on first run.",
+  "changes": ["~/AI/tools/nytimes_tech.py", "~/AI/tools/daily_report.py", "~/AI/tools/genesis_daily_unified.py"],
+  "output_path": "~/AI/tools/nytimes_tech.py",
+  "needs_attention": false,
+  "completed": "2026-03-25T01:56:30Z"
+}

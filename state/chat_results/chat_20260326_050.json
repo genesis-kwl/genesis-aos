@@ -1,0 +1,13 @@
+{
+  "task_id": "chat_20260326_050",
+  "dispatch_task_id": "t_20260326_052",
+  "status": "done",
+  "summary": "Added Telegram webhook endpoint to genesis_os_v2.py (port 8200). Three new endpoints: POST /webhook/telegram (receives Telegram updates, stores raw in telegram_group_messages table, distributes non-bot messages to council_messages), POST /api/council/telegram/register-webhook (registers webhook URL with Telegram Bot API), GET /api/council/telegram/webhook-status (checks current webhook config). Bot messages are stored for debugging but not re-distributed to prevent infinite loops.",
+  "output_path": "~/AI/core/genesis_os_v2.py",
+  "changes": [
+    "~/AI/core/genesis_os_v2.py \u2014 added subprocess/urllib imports, telegram_group_messages DB table, 3 webhook endpoints, helper functions _get_telegram_bot_token and _determine_from_agent"
+  ],
+  "needs_attention": false,
+  "completed": "2026-03-26T22:48:00Z",
+  "bridged_at": "2026-03-26T23:46:26.555550+00:00"
+}

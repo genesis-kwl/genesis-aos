@@ -1,0 +1,15 @@
+{
+  "task_id": "chat_20260327_007",
+  "dispatch_task_id": "t_20260327_014",
+  "status": "done",
+  "summary": "Cleanup partially done by worker (roles/pm/CLAUDE.md, roles/analyst/CLAUDE.md cleaned). Remaining cleanup completed manually by Chat: awareness.md rewritten with new role names, CURRENT_STATE.md fully updated \u2014 all GC1/CC1/genesis_consultant/claude_consultant references removed, replaced with Chat/Analyst/PM/Build.",
+  "output_path": null,
+  "changes": [
+    "/Users/genesis/AI/council/awareness.md (rewritten \u2014 old CC1/GC1 references removed)",
+    "/Users/genesis/AI/state/CURRENT_STATE.md (fully updated \u2014 new 4-role structure)",
+    "/Users/genesis/AI/core/genesis_os_v2.py (bot prefix filter expanded)"
+  ],
+  "needs_attention": false,
+  "completed": "2026-03-27T05:55:00+09:00",
+  "bridged_at": "2026-03-27T00:55:47.142047+00:00"
+}

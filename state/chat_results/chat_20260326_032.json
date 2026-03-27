@@ -1,0 +1,11 @@
+{
+  "task_id": "chat_20260326_032",
+  "dispatch_task_id": "t_20260326_039",
+  "status": "done",
+  "summary": "Executed echo command outputting 'test2 \uc644\ub8cc'. Command completed successfully.",
+  "output_path": null,
+  "changes": [],
+  "needs_attention": false,
+  "completed": "2026-03-26T21:42:00Z",
+  "bridged_at": "2026-03-26T18:44:50.600500+00:00"
+}

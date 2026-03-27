@@ -1,0 +1,432 @@
+# Genesis Daemon History
+Append-only log of daemon events: status checks, reports, alerts.
+
+- [2026-03-27 14:00 KST] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 14:00 KST] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 14:01 KST] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 14:01 KST] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 14:01 KST] [STATUS_CHECK] 막힌 task 2개 — DM 알림 전송: - t_20260327_018: in_progress (103분 경과) — Genesis Intelligence Phase 1 — /intelligence/chat endpoint. ~/AI/core/genesis_os; - t_20260327_019: in_progress (74분 경과) — Genesis Intelligence Phase 2 — /intelligence/validate endpoint. ~/AI/core/genesi
+- [2026-03-27 14:02 KST] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 14:02 KST] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:03 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:03 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:04 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:04 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:05 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:05 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:06 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:06 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:07 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:07 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:08 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:08 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:09 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:09 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:10 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:10 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:11 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:11 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:12 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:12 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:13 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:13 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:14 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:14 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:15 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:15 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:16 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:16 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:17 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:17 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:18 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:18 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:19 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:19 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:20 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:20 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:21 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:21 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:22 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:22 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:23 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:23 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:24 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:24 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:25 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:25 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:26 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:26 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:27 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:27 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:28 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:28 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:29 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:29 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:30 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:30 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:31 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 14:31 KST] [STATUS_CHECK] 막힌 task 2개 — DM 알림 전송: - t_20260327_018: in_progress (133분 경과) — Genesis Intelligence Phase 1 — /intelligence/chat endpoint. ~/AI/core/genesis_os; - t_20260327_019: in_progress (104분 경과) — Genesis Intelligence Phase 2 — /intelligence/validate endpoint. ~/AI/core/genesi
+- [2026-03-27 01:31 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:32 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:32 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:33 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:33 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:34 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:34 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:35 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:35 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:36 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:36 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:37 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:38 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:38 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:39 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:39 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:40 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:40 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:41 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:41 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:42 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:42 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:43 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:43 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:44 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:44 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:45 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:45 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:46 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:46 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:55 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:55 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:55 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:56 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 01:57 ET] [STATUS_CHECK] 막힌 task 5개 — DM 알림 전송: - t_20260327_018: in_progress (159분 경과) — Genesis Intelligence Phase 1 — /intelligence/chat endpoint. ~/AI/core/genesis_os; - t_20260327_019: in_progress (129분 경과) — Genesis Intelligence Phase 2 — /intelligence/validate endpoint. ~/AI/core/genesi; - t_20260327_024: in_progress (40분 경과) — v003 finalization: 1) Update CLAUDE.md, CURRENT_STATE.md, awareness.md - remove 
+- [2026-03-27 02:07 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 02:07 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 02:07 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 02:08 ET] [STATUS_CHECK] 막힌 task 8개 — DM 알림 전송: - t_20260327_018: in_progress (170분 경과) — Genesis Intelligence Phase 1 — /intelligence/chat endpoint. ~/AI/core/genesis_os; - t_20260327_019: in_progress (140분 경과) — Genesis Intelligence Phase 2 — /intelligence/validate endpoint. ~/AI/core/genesi; - t_20260327_024: in_progress (51분 경과) — v003 finalization: 1) Update CLAUDE.md, CURRENT_STATE.md, awareness.md - remove 
+- [2026-03-27 02:08 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 02:08 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 02:09 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 02:09 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 02:10 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 02:10 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 02:10 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 02:11 ET] [STATUS_CHECK] 이상 없음 — 막힌 task 없음
+- [2026-03-27 02:11 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 02:11 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 02:12 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 02:12 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 02:13 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 02:13 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 02:14 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 02:15 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 02:15 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 02:16 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 02:16 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 02:17 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 02:17 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 02:18 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 02:18 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 02:19 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 02:19 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 02:20 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 02:20 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 02:21 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 02:21 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 02:22 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 02:22 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 02:23 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 02:23 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 02:24 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 02:24 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 02:25 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 02:25 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 02:26 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 02:26 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 02:27 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 02:27 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 02:28 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 02:28 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 02:29 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 02:29 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 02:29 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 02:29 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 02:30 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 02:30 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 02:30 ET] [STATUS_CHECK] 이상 없음 — 막힌 task 없음
+- [2026-03-27 02:31 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 02:31 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 02:32 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 02:32 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 02:33 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 02:33 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 02:39 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 02:40 ET] [STATUS_CHECK] 막힌 task 1개 — DM 알림 전송: - t_20260327_033: in_progress (30분 경과) — Thread 30days 프로젝트 드래프트 검색
+- [2026-03-27 02:40 ET] [STANDING_GOAL] sg_001 dispatched as t_20260327_040: Update ~/AI/state/awareness.md with current system state: ch
+- [2026-03-27 03:10 ET] [STATUS_CHECK] 막힌 task 8개 — DM 알림 전송: - t_20260327_033: in_progress (61분 경과) — Thread 30days 프로젝트 드래프트 검색; - t_20260327_034: in_progress (42분 경과) — Telegram parse_mode="HTML" 즉시 수정; - t_20260327_035: in_progress (40분 경과) — Telegram parse_mode 즉시 수정 및 테스트
+- [2026-03-27 03:10 ET] [STANDING_GOAL] sg_002 dispatched as t_20260327_052: Add weekly summary to ~/AI/intelligence/history.md. Read tas
+- [2026-03-27 03:20 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:20 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:21 ET] [STATUS_CHECK] 막힌 task 15개 — DM 알림 전송: - t_20260327_033: in_progress (71분 경과) — Thread 30days 프로젝트 드래프트 검색; - t_20260327_034: in_progress (53분 경과) — Telegram parse_mode="HTML" 즉시 수정; - t_20260327_035: in_progress (51분 경과) — Telegram parse_mode 즉시 수정 및 테스트
+- [2026-03-27 03:22 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:22 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:22 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:23 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:23 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:23 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:23 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:23 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:23 ET] [STATUS_CHECK] 이상 없음 — 막힌 task 없음
+- [2026-03-27 03:24 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:24 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:24 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:24 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:24 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:24 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:25 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:25 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:25 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:25 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:25 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:25 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:26 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:26 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:26 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:26 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:26 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:27 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:27 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:27 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:27 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:27 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:27 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:28 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:28 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:28 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:28 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:28 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:28 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:29 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:29 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:29 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:29 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:29 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:30 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:30 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:30 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:30 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:30 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:30 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:31 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:31 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:31 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:31 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:31 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:31 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:32 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:32 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:32 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:32 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:32 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:33 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:33 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:33 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:33 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:33 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:33 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:34 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:34 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:34 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:34 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:34 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:34 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:35 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:35 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:35 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:35 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:35 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:36 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:36 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:36 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:36 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:36 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:36 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:37 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:37 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:37 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:37 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:37 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:37 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:38 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:38 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:38 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:38 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:38 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:39 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:39 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:39 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:39 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:39 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:39 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:40 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:40 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:40 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:40 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:40 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:40 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:41 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:41 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:41 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:41 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:41 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:42 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:42 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:42 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:42 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:42 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:42 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:43 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:43 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:43 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:43 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:43 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:43 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:44 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:44 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:44 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:44 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:44 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:45 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:45 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:45 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:45 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:45 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:45 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:46 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:46 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:46 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:46 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:46 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:46 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:47 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:47 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:47 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:47 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:47 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:48 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:48 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:48 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:48 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:48 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:48 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:49 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:49 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:49 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:49 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:49 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:49 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:50 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:50 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:50 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:50 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:50 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:51 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:51 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:51 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:51 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:51 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:51 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:52 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:52 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:52 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:52 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:52 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:52 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:53 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:53 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:53 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:53 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:53 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:53 ET] [STATUS_CHECK] 막힌 task 1개 — DM 알림 전송: - t_20260327_052: dispatched (43분 경과) — Add weekly summary to ~/AI/intelligence/history.md. Read tasks.json for complete
+- [2026-03-27 03:53 ET] [STANDING_GOAL] sg_003 dispatched as t_20260327_054: Clean duplicate memories in ~/AI/memory/genesis_memory.db. C
+- [2026-03-27 03:54 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:54 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:54 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:54 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:54 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:54 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:55 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:55 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:55 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:55 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:55 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:55 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:56 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:56 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:56 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:56 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:56 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:57 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:57 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:57 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 03:58 ET] [WEBHOOK_RESTORED] Webhook was '' — re-registered
+- [2026-03-27 03:58 ET] [STATUS_CHECK] 막힌 task 1개 — DM 알림 전송: - t_20260327_052: dispatched (47분 경과) — Add weekly summary to ~/AI/intelligence/history.md. Read tasks.json for complete
+- [2026-03-27 03:59 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 04:00 ET] [STATUS_CHECK] 막힌 task 1개 — DM 알림 전송: - t_20260327_052: dispatched (49분 경과) — Add weekly summary to ~/AI/intelligence/history.md. Read tasks.json for complete
+- [2026-03-27 04:00 ET] [STANDING_GOAL] sg_004 dispatched as t_20260327_056: Summarize old conversations. Connect to ~/AI/core/conversati
+- [2026-03-27 04:30 ET] [STATUS_CHECK] 막힌 task 4개 — DM 알림 전송: - t_20260327_052: dispatched (80분 경과) — Add weekly summary to ~/AI/intelligence/history.md. Read tasks.json for complete; - t_20260327_053: in_progress (44분 경과) — Check Telegram webhook status and fix if broken; - t_20260327_055: dispatched (31분 경과) — Check stuck task t_20260327_052
+- [2026-03-27 05:01 ET] [STATUS_CHECK] 막힌 task 4개 — DM 알림 전송: - t_20260327_052: dispatched (110분 경과) — Add weekly summary to ~/AI/intelligence/history.md. Read tasks.json for complete; - t_20260327_053: in_progress (74분 경과) — Check Telegram webhook status and fix if broken; - t_20260327_055: dispatched (61분 경과) — Check stuck task t_20260327_052
+- [2026-03-27 05:31 ET] [STATUS_CHECK] 막힌 task 4개 — DM 알림 전송: - t_20260327_052: dispatched (140분 경과) — Add weekly summary to ~/AI/intelligence/history.md. Read tasks.json for complete; - t_20260327_053: in_progress (104분 경과) — Check Telegram webhook status and fix if broken; - t_20260327_055: dispatched (91분 경과) — Check stuck task t_20260327_052
+- [2026-03-27 06:01 ET] [STATUS_CHECK] 막힌 task 4개 — DM 알림 전송: - t_20260327_052: dispatched (170분 경과) — Add weekly summary to ~/AI/intelligence/history.md. Read tasks.json for complete; - t_20260327_053: in_progress (134분 경과) — Check Telegram webhook status and fix if broken; - t_20260327_055: dispatched (121분 경과) — Check stuck task t_20260327_052
+- [2026-03-27 06:31 ET] [STATUS_CHECK] 막힌 task 4개 — DM 알림 전송: - t_20260327_052: dispatched (200분 경과) — Add weekly summary to ~/AI/intelligence/history.md. Read tasks.json for complete; - t_20260327_053: in_progress (164분 경과) — Check Telegram webhook status and fix if broken; - t_20260327_055: dispatched (151분 경과) — Check stuck task t_20260327_052
+- [2026-03-27 07:01 ET] [STATUS_CHECK] 막힌 task 4개 — DM 알림 전송: - t_20260327_052: dispatched (230분 경과) — Add weekly summary to ~/AI/intelligence/history.md. Read tasks.json for complete; - t_20260327_053: in_progress (194분 경과) — Check Telegram webhook status and fix if broken; - t_20260327_055: dispatched (181분 경과) — Check stuck task t_20260327_052
+- [2026-03-27 07:31 ET] [STATUS_CHECK] 막힌 task 4개 — DM 알림 전송: - t_20260327_052: dispatched (260분 경과) — Add weekly summary to ~/AI/intelligence/history.md. Read tasks.json for complete; - t_20260327_053: in_progress (224분 경과) — Check Telegram webhook status and fix if broken; - t_20260327_055: dispatched (211분 경과) — Check stuck task t_20260327_052
+- [2026-03-27 08:00 ET] [MORNING_REPORT] 아침 보고 전송 — 2026-03-27
+- [2026-03-27 08:01 ET] [STATUS_CHECK] 막힌 task 5개 — DM 알림 전송: - t_20260327_052: dispatched (290분 경과) — Add weekly summary to ~/AI/intelligence/history.md. Read tasks.json for complete; - t_20260327_053: in_progress (254분 경과) — Check Telegram webhook status and fix if broken; - t_20260327_055: dispatched (241분 경과) — Check stuck task t_20260327_052
+- [2026-03-27 08:31 ET] [STATUS_CHECK] 막힌 task 5개 — DM 알림 전송: - t_20260327_052: dispatched (320분 경과) — Add weekly summary to ~/AI/intelligence/history.md. Read tasks.json for complete; - t_20260327_053: in_progress (284분 경과) — Check Telegram webhook status and fix if broken; - t_20260327_055: dispatched (271분 경과) — Check stuck task t_20260327_052
+- [2026-03-27 09:01 ET] [STATUS_CHECK] 막힌 task 5개 — DM 알림 전송: - t_20260327_052: dispatched (350분 경과) — Add weekly summary to ~/AI/intelligence/history.md. Read tasks.json for complete; - t_20260327_053: in_progress (314분 경과) — Check Telegram webhook status and fix if broken; - t_20260327_055: dispatched (301분 경과) — Check stuck task t_20260327_052
+- [2026-03-27 09:31 ET] [STATUS_CHECK] 막힌 task 5개 — DM 알림 전송: - t_20260327_052: dispatched (380분 경과) — Add weekly summary to ~/AI/intelligence/history.md. Read tasks.json for complete; - t_20260327_053: in_progress (344분 경과) — Check Telegram webhook status and fix if broken; - t_20260327_055: dispatched (331분 경과) — Check stuck task t_20260327_052
+- [2026-03-27 10:01 ET] [STATUS_CHECK] 막힌 task 5개 — DM 알림 전송: - t_20260327_052: dispatched (410분 경과) — Add weekly summary to ~/AI/intelligence/history.md. Read tasks.json for complete; - t_20260327_053: in_progress (374분 경과) — Check Telegram webhook status and fix if broken; - t_20260327_055: dispatched (361분 경과) — Check stuck task t_20260327_052
+- [2026-03-27 10:31 ET] [STATUS_CHECK] 막힌 task 5개 — DM 알림 전송: - t_20260327_052: dispatched (440분 경과) — Add weekly summary to ~/AI/intelligence/history.md. Read tasks.json for complete; - t_20260327_053: in_progress (404분 경과) — Check Telegram webhook status and fix if broken; - t_20260327_055: dispatched (391분 경과) — Check stuck task t_20260327_052
+- [2026-03-27 11:01 ET] [STATUS_CHECK] 막힌 task 5개 — DM 알림 전송: - t_20260327_052: dispatched (470분 경과) — Add weekly summary to ~/AI/intelligence/history.md. Read tasks.json for complete; - t_20260327_053: in_progress (434분 경과) — Check Telegram webhook status and fix if broken; - t_20260327_055: dispatched (421분 경과) — Check stuck task t_20260327_052
+- [2026-03-27 11:31 ET] [STATUS_CHECK] 막힌 task 5개 — DM 알림 전송: - t_20260327_052: dispatched (500분 경과) — Add weekly summary to ~/AI/intelligence/history.md. Read tasks.json for complete; - t_20260327_053: in_progress (464분 경과) — Check Telegram webhook status and fix if broken; - t_20260327_055: dispatched (452분 경과) — Check stuck task t_20260327_052
+- [2026-03-27 11:53 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 11:53 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 11:54 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 11:54 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 11:55 ET] [STATUS_CHECK] 이상 없음 — 막힌 task 없음
+- [2026-03-27 12:05 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 12:06 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 12:07 ET] [STATUS_CHECK] 이상 없음 — 막힌 task 없음
+- [2026-03-27 12:09 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 12:09 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 12:09 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 12:10 ET] [STATUS_CHECK] 이상 없음 — 막힌 task 없음
+- [2026-03-27 12:19 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 12:19 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 12:20 ET] [STATUS_CHECK] 이상 없음 — 막힌 task 없음
+- [2026-03-27 12:35 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 12:35 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 12:35 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 12:36 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 12:36 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 12:36 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 12:36 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 12:37 ET] [STATUS_CHECK] 이상 없음 — 막힌 task 없음
+- [2026-03-27 12:37 ET] [STANDING_GOAL] sg_103 dispatched as t_20260327_058: Run deep research: 'Personal AI OS competitive landscape Mar
+- [2026-03-27 13:07 ET] [STATUS_CHECK] 막힌 task 1개 — DM 알림 전송: - t_20260327_058: dispatched (30분 경과) — Run deep research: 'Personal AI OS competitive landscape March 2026'. Use the re
+- [2026-03-27 13:07 ET] [STANDING_GOAL] sg_103 dispatched as t_20260327_059: Run research on Personal AI OS competitive landscape March 2
+- [2026-03-27 13:37 ET] [STATUS_CHECK] 막힌 task 2개 — DM 알림 전송: - t_20260327_058: dispatched (60분 경과) — Run deep research: 'Personal AI OS competitive landscape March 2026'. Use the re; - t_20260327_059: dispatched (30분 경과) — Run research on Personal AI OS competitive landscape March 2026. Search the web 
+- [2026-03-27 13:37 ET] [STANDING_GOAL] sg_104 dispatched as t_20260327_060: Run research on AI consulting and research platform monetiza
+- [2026-03-27 14:07 ET] [STATUS_CHECK] 막힌 task 3개 — DM 알림 전송: - t_20260327_058: dispatched (90분 경과) — Run deep research: 'Personal AI OS competitive landscape March 2026'. Use the re; - t_20260327_059: dispatched (60분 경과) — Run research on Personal AI OS competitive landscape March 2026. Search the web ; - t_20260327_060: dispatched (30분 경과) — Run research on AI consulting and research platform monetization models 2026. Se
+- [2026-03-27 14:37 ET] [STATUS_CHECK] 막힌 task 3개 — DM 알림 전송: - t_20260327_058: dispatched (120분 경과) — Run deep research: 'Personal AI OS competitive landscape March 2026'. Use the re; - t_20260327_059: dispatched (90분 경과) — Run research on Personal AI OS competitive landscape March 2026. Search the web ; - t_20260327_060: dispatched (60분 경과) — Run research on AI consulting and research platform monetization models 2026. Se
+- [2026-03-27 14:37 ET] [STANDING_GOAL] sg_105 dispatched as t_20260327_062: Run research on solo founder AI infrastructure cost optimiza
+- [2026-03-27 15:07 ET] [STATUS_CHECK] 막힌 task 5개 — DM 알림 전송: - t_20260327_058: dispatched (150분 경과) — Run deep research: 'Personal AI OS competitive landscape March 2026'. Use the re; - t_20260327_059: dispatched (120분 경과) — Run research on Personal AI OS competitive landscape March 2026. Search the web ; - t_20260327_060: dispatched (90분 경과) — Run research on AI consulting and research platform monetization models 2026. Se
+- [2026-03-27 15:35 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 15:36 ET] [STATUS_CHECK] 막힌 task 6개 — DM 알림 전송: - t_20260327_058: dispatched (179분 경과) — Run deep research: 'Personal AI OS competitive landscape March 2026'. Use the re; - t_20260327_059: dispatched (149분 경과) — Run research on Personal AI OS competitive landscape March 2026. Search the web ; - t_20260327_060: dispatched (119분 경과) — Run research on AI consulting and research platform monetization models 2026. Se
+- [2026-03-27 15:36 ET] [STANDING_GOAL] sg_107 dispatched as t_20260327_064: Final 4-hour autonomous run report. Run analytics: curl -X P
+- [2026-03-27 16:06 ET] [STATUS_CHECK] 이상 없음 — 막힌 task 없음
+- [2026-03-27 16:36 ET] [STATUS_CHECK] 이상 없음 — 막힌 task 없음
+- [2026-03-27 16:37 ET] [STARTUP] Genesis AI OS v2 시작 — port 8200
+- [2026-03-27 16:38 ET] [STATUS_CHECK] 이상 없음 — 막힌 task 없음

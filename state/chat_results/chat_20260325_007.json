@@ -1,0 +1,9 @@
+{
+  "task_id": "chat_20260325_007",
+  "status": "done",
+  "summary": "Researched Telegram message drop problem. Root cause: Claude Code sessions are single-threaded — incoming MCP notifications queue as system reminders but can't be processed until current tool call completes. Solution: 3-layer fix — (1) behavioral guard rule in chat/CLAUDE.md for post-tool-call scanning, (2) Genesis OS endpoints tracking unresponded messages, (3) future dual-session architecture.",
+  "changes": ["~/AI/docs/design/message_drop_fix.md"],
+  "output_path": "~/AI/docs/design/message_drop_fix.md",
+  "needs_attention": false,
+  "completed": "2026-03-25T06:42:00Z"
+}

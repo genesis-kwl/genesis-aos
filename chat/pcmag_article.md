@@ -1,0 +1,1299 @@
+- generic [active] [ref=e1]:
+  - group [ref=e2]:
+    - generic [ref=e3] [cursor=pointer]:
+      - link [ref=e5]:
+        - /url: https://adclick.g.doubleclick.net/pcs/click?xai=AKAOjstJbVN2z1PqWYKsnygI_1H-SpveqlhA9zNl9Kmj8RN8mwkkqrljbYcxFOftmF4CnXCW5-w2CrF55aBB7iLaRCI35R_nRq4QLmQ61CrNYNo1_5jBEUU18wzGujOZ5uw9H_5u78Z7f_JAP7L0-0c4Bz_lNJ4RaHSQjIUx_pTiq5SaDSYek7IvDPePWiW0rP1d5Tnn_b1JR5a-gqLIFIVv2Q3F7MuYy3XNShw8hQu0-N6OlLOHHHZAOa2gvSeICs6HYmlbAn9ZfNAmgDt1lQm9oHLax-bszrGNwtqDIVh6vZ2Yi9cLETJCxtC6nkdUS4qugbJO-YnNRqaqxdXEwT40XOVScmRL-fPqEehJLUsVSNohVSMSWBHLqU7ld-jTNLTgjjHTN3Jb3dxDoeLPlHjls71FAgu9al1XtcDZHpDmvg9S2LcDXVhGrQY&sai=AMfl-YRnOei4G1mCvd2YQKdOt-YFRRlzgPcCeOsFeKL6xNZd54kSSWvag4bnFI6WqhQ6GlopOPFsldhzcG4F20Ag8fOBVMnggLwMn0fVXiS7YqRRXgEi6f3ldzl5gYWfOz3Eg8B5mfG2iMSppJA8NzKklsxIy0KMx_1KIJWSRQ9sPto0j15YtWi6-UGMNrtMGWxOkmx9ZSbDtfaTdvBrKsJZiSWSF_Op9TFInctcB0mH9BR1epKpPtfOJd-M413VNWyB8OK8uUV4Uh8sSngdeF7Bia3cHQenoaFzOqOvZYmeIInrKOU_GOpp5S43g4wIu91Yac_dgANj66jCaGPBxrBDGV-B5WnsebMwzq4noS8_Yjng__a8DXbhx62cvG4ni1-d&sig=Cg0ArKJSzBiird7L3UKqEAE&fbs_aeid=%5Bgw_fbsaeid%5D&urlfix=1&adurl=https://www.amazon.com/stores/page/14324934-7435-44F2-A898-11471081359A%3Fmaas%3Dmaas_adg_E91E0BB6263BEFAE5BBE77B7F186509F_afap_abs%26ref_%3Daa_maas%26tag%3Dmaas
+      - group [ref=e9]:
+        - generic [ref=e10]:
+          - group [ref=e11]:
+            - link [ref=e12]:
+              - /url: https://adclick.g.doubleclick.net/pcs/click?xai=AKAOjstJbVN2z1PqWYKsnygI_1H-SpveqlhA9zNl9Kmj8RN8mwkkqrljbYcxFOftmF4CnXCW5-w2CrF55aBB7iLaRCI35R_nRq4QLmQ61CrNYNo1_5jBEUU18wzGujOZ5uw9H_5u78Z7f_JAP7L0-0c4Bz_lNJ4RaHSQjIUx_pTiq5SaDSYek7IvDPePWiW0rP1d5Tnn_b1JR5a-gqLIFIVv2Q3F7MuYy3XNShw8hQu0-N6OlLOHHHZAOa2gvSeICs6HYmlbAn9ZfNAmgDt1lQm9oHLax-bszrGNwtqDIVh6vZ2Yi9cLETJCxtC6nkdUS4qugbJO-YnNRqaqxdXEwT40XOVScmRL-fPqEehJLUsVSNohVSMSWBHLqU7ld-jTNLTgjjHTN3Jb3dxDoeLPlHjls71FAgu9al1XtcDZHpDmvg9S2LcDXVhGrQY&sai=AMfl-YRnOei4G1mCvd2YQKdOt-YFRRlzgPcCeOsFeKL6xNZd54kSSWvag4bnFI6WqhQ6GlopOPFsldhzcG4F20Ag8fOBVMnggLwMn0fVXiS7YqRRXgEi6f3ldzl5gYWfOz3Eg8B5mfG2iMSppJA8NzKklsxIy0KMx_1KIJWSRQ9sPto0j15YtWi6-UGMNrtMGWxOkmx9ZSbDtfaTdvBrKsJZiSWSF_Op9TFInctcB0mH9BR1epKpPtfOJd-M413VNWyB8OK8uUV4Uh8sSngdeF7Bia3cHQenoaFzOqOvZYmeIInrKOU_GOpp5S43g4wIu91Yac_dgANj66jCaGPBxrBDGV-B5WnsebMwzq4noS8_Yjng__a8DXbhx62cvG4ni1-d&sig=Cg0ArKJSzBiird7L3UKqEAE&fbs_aeid=%5Bgw_fbsaeid%5D&urlfix=1&adurl=https://www.amazon.com/stores/page/14324934-7435-44F2-A898-11471081359A?maas=maas_adg_16294B7A4A62CEA020DCB34675F52DD4_afap_abs&ref_=aa_maas&tag=maas
+          - group [ref=e13]:
+            - link [ref=e14]:
+              - /url: https://adclick.g.doubleclick.net/pcs/click?xai=AKAOjstJbVN2z1PqWYKsnygI_1H-SpveqlhA9zNl9Kmj8RN8mwkkqrljbYcxFOftmF4CnXCW5-w2CrF55aBB7iLaRCI35R_nRq4QLmQ61CrNYNo1_5jBEUU18wzGujOZ5uw9H_5u78Z7f_JAP7L0-0c4Bz_lNJ4RaHSQjIUx_pTiq5SaDSYek7IvDPePWiW0rP1d5Tnn_b1JR5a-gqLIFIVv2Q3F7MuYy3XNShw8hQu0-N6OlLOHHHZAOa2gvSeICs6HYmlbAn9ZfNAmgDt1lQm9oHLax-bszrGNwtqDIVh6vZ2Yi9cLETJCxtC6nkdUS4qugbJO-YnNRqaqxdXEwT40XOVScmRL-fPqEehJLUsVSNohVSMSWBHLqU7ld-jTNLTgjjHTN3Jb3dxDoeLPlHjls71FAgu9al1XtcDZHpDmvg9S2LcDXVhGrQY&sai=AMfl-YRnOei4G1mCvd2YQKdOt-YFRRlzgPcCeOsFeKL6xNZd54kSSWvag4bnFI6WqhQ6GlopOPFsldhzcG4F20Ag8fOBVMnggLwMn0fVXiS7YqRRXgEi6f3ldzl5gYWfOz3Eg8B5mfG2iMSppJA8NzKklsxIy0KMx_1KIJWSRQ9sPto0j15YtWi6-UGMNrtMGWxOkmx9ZSbDtfaTdvBrKsJZiSWSF_Op9TFInctcB0mH9BR1epKpPtfOJd-M413VNWyB8OK8uUV4Uh8sSngdeF7Bia3cHQenoaFzOqOvZYmeIInrKOU_GOpp5S43g4wIu91Yac_dgANj66jCaGPBxrBDGV-B5WnsebMwzq4noS8_Yjng__a8DXbhx62cvG4ni1-d&sig=Cg0ArKJSzBiird7L3UKqEAE&fbs_aeid=%5Bgw_fbsaeid%5D&urlfix=1&adurl=https://www.amazon.com/stores/page/14324934-7435-44F2-A898-11471081359A?maas=maas_adg_16294B7A4A62CEA020DCB34675F52DD4_afap_abs&ref_=aa_maas&tag=maas
+          - group [ref=e15]:
+            - link [ref=e16]:
+              - /url: https://adclick.g.doubleclick.net/pcs/click?xai=AKAOjstJbVN2z1PqWYKsnygI_1H-SpveqlhA9zNl9Kmj8RN8mwkkqrljbYcxFOftmF4CnXCW5-w2CrF55aBB7iLaRCI35R_nRq4QLmQ61CrNYNo1_5jBEUU18wzGujOZ5uw9H_5u78Z7f_JAP7L0-0c4Bz_lNJ4RaHSQjIUx_pTiq5SaDSYek7IvDPePWiW0rP1d5Tnn_b1JR5a-gqLIFIVv2Q3F7MuYy3XNShw8hQu0-N6OlLOHHHZAOa2gvSeICs6HYmlbAn9ZfNAmgDt1lQm9oHLax-bszrGNwtqDIVh6vZ2Yi9cLETJCxtC6nkdUS4qugbJO-YnNRqaqxdXEwT40XOVScmRL-fPqEehJLUsVSNohVSMSWBHLqU7ld-jTNLTgjjHTN3Jb3dxDoeLPlHjls71FAgu9al1XtcDZHpDmvg9S2LcDXVhGrQY&sai=AMfl-YRnOei4G1mCvd2YQKdOt-YFRRlzgPcCeOsFeKL6xNZd54kSSWvag4bnFI6WqhQ6GlopOPFsldhzcG4F20Ag8fOBVMnggLwMn0fVXiS7YqRRXgEi6f3ldzl5gYWfOz3Eg8B5mfG2iMSppJA8NzKklsxIy0KMx_1KIJWSRQ9sPto0j15YtWi6-UGMNrtMGWxOkmx9ZSbDtfaTdvBrKsJZiSWSF_Op9TFInctcB0mH9BR1epKpPtfOJd-M413VNWyB8OK8uUV4Uh8sSngdeF7Bia3cHQenoaFzOqOvZYmeIInrKOU_GOpp5S43g4wIu91Yac_dgANj66jCaGPBxrBDGV-B5WnsebMwzq4noS8_Yjng__a8DXbhx62cvG4ni1-d&sig=Cg0ArKJSzBiird7L3UKqEAE&fbs_aeid=%5Bgw_fbsaeid%5D&urlfix=1&adurl=https://www.amazon.com/stores/page/14324934-7435-44F2-A898-11471081359A?maas=maas_adg_16294B7A4A62CEA020DCB34675F52DD4_afap_abs&ref_=aa_maas&tag=maas
+          - group [ref=e17]:
+            - link [ref=e18]:
+              - /url: https://adclick.g.doubleclick.net/pcs/click?xai=AKAOjstJbVN2z1PqWYKsnygI_1H-SpveqlhA9zNl9Kmj8RN8mwkkqrljbYcxFOftmF4CnXCW5-w2CrF55aBB7iLaRCI35R_nRq4QLmQ61CrNYNo1_5jBEUU18wzGujOZ5uw9H_5u78Z7f_JAP7L0-0c4Bz_lNJ4RaHSQjIUx_pTiq5SaDSYek7IvDPePWiW0rP1d5Tnn_b1JR5a-gqLIFIVv2Q3F7MuYy3XNShw8hQu0-N6OlLOHHHZAOa2gvSeICs6HYmlbAn9ZfNAmgDt1lQm9oHLax-bszrGNwtqDIVh6vZ2Yi9cLETJCxtC6nkdUS4qugbJO-YnNRqaqxdXEwT40XOVScmRL-fPqEehJLUsVSNohVSMSWBHLqU7ld-jTNLTgjjHTN3Jb3dxDoeLPlHjls71FAgu9al1XtcDZHpDmvg9S2LcDXVhGrQY&sai=AMfl-YRnOei4G1mCvd2YQKdOt-YFRRlzgPcCeOsFeKL6xNZd54kSSWvag4bnFI6WqhQ6GlopOPFsldhzcG4F20Ag8fOBVMnggLwMn0fVXiS7YqRRXgEi6f3ldzl5gYWfOz3Eg8B5mfG2iMSppJA8NzKklsxIy0KMx_1KIJWSRQ9sPto0j15YtWi6-UGMNrtMGWxOkmx9ZSbDtfaTdvBrKsJZiSWSF_Op9TFInctcB0mH9BR1epKpPtfOJd-M413VNWyB8OK8uUV4Uh8sSngdeF7Bia3cHQenoaFzOqOvZYmeIInrKOU_GOpp5S43g4wIu91Yac_dgANj66jCaGPBxrBDGV-B5WnsebMwzq4noS8_Yjng__a8DXbhx62cvG4ni1-d&sig=Cg0ArKJSzBiird7L3UKqEAE&fbs_aeid=%5Bgw_fbsaeid%5D&urlfix=1&adurl=https://www.amazon.com/stores/page/14324934-7435-44F2-A898-11471081359A?maas=maas_adg_16294B7A4A62CEA020DCB34675F52DD4_afap_abs&ref_=aa_maas&tag=maas
+          - group [ref=e19]:
+            - link [ref=e20]:
+              - /url: https://adclick.g.doubleclick.net/pcs/click?xai=AKAOjstJbVN2z1PqWYKsnygI_1H-SpveqlhA9zNl9Kmj8RN8mwkkqrljbYcxFOftmF4CnXCW5-w2CrF55aBB7iLaRCI35R_nRq4QLmQ61CrNYNo1_5jBEUU18wzGujOZ5uw9H_5u78Z7f_JAP7L0-0c4Bz_lNJ4RaHSQjIUx_pTiq5SaDSYek7IvDPePWiW0rP1d5Tnn_b1JR5a-gqLIFIVv2Q3F7MuYy3XNShw8hQu0-N6OlLOHHHZAOa2gvSeICs6HYmlbAn9ZfNAmgDt1lQm9oHLax-bszrGNwtqDIVh6vZ2Yi9cLETJCxtC6nkdUS4qugbJO-YnNRqaqxdXEwT40XOVScmRL-fPqEehJLUsVSNohVSMSWBHLqU7ld-jTNLTgjjHTN3Jb3dxDoeLPlHjls71FAgu9al1XtcDZHpDmvg9S2LcDXVhGrQY&sai=AMfl-YRnOei4G1mCvd2YQKdOt-YFRRlzgPcCeOsFeKL6xNZd54kSSWvag4bnFI6WqhQ6GlopOPFsldhzcG4F20Ag8fOBVMnggLwMn0fVXiS7YqRRXgEi6f3ldzl5gYWfOz3Eg8B5mfG2iMSppJA8NzKklsxIy0KMx_1KIJWSRQ9sPto0j15YtWi6-UGMNrtMGWxOkmx9ZSbDtfaTdvBrKsJZiSWSF_Op9TFInctcB0mH9BR1epKpPtfOJd-M413VNWyB8OK8uUV4Uh8sSngdeF7Bia3cHQenoaFzOqOvZYmeIInrKOU_GOpp5S43g4wIu91Yac_dgANj66jCaGPBxrBDGV-B5WnsebMwzq4noS8_Yjng__a8DXbhx62cvG4ni1-d&sig=Cg0ArKJSzBiird7L3UKqEAE&fbs_aeid=%5Bgw_fbsaeid%5D&urlfix=1&adurl=https://www.amazon.com/stores/page/14324934-7435-44F2-A898-11471081359A?maas=maas_adg_16294B7A4A62CEA020DCB34675F52DD4_afap_abs&ref_=aa_maas&tag=maas
+          - group [ref=e21]:
+            - link [ref=e22]:
+              - /url: https://adclick.g.doubleclick.net/pcs/click?xai=AKAOjstJbVN2z1PqWYKsnygI_1H-SpveqlhA9zNl9Kmj8RN8mwkkqrljbYcxFOftmF4CnXCW5-w2CrF55aBB7iLaRCI35R_nRq4QLmQ61CrNYNo1_5jBEUU18wzGujOZ5uw9H_5u78Z7f_JAP7L0-0c4Bz_lNJ4RaHSQjIUx_pTiq5SaDSYek7IvDPePWiW0rP1d5Tnn_b1JR5a-gqLIFIVv2Q3F7MuYy3XNShw8hQu0-N6OlLOHHHZAOa2gvSeICs6HYmlbAn9ZfNAmgDt1lQm9oHLax-bszrGNwtqDIVh6vZ2Yi9cLETJCxtC6nkdUS4qugbJO-YnNRqaqxdXEwT40XOVScmRL-fPqEehJLUsVSNohVSMSWBHLqU7ld-jTNLTgjjHTN3Jb3dxDoeLPlHjls71FAgu9al1XtcDZHpDmvg9S2LcDXVhGrQY&sai=AMfl-YRnOei4G1mCvd2YQKdOt-YFRRlzgPcCeOsFeKL6xNZd54kSSWvag4bnFI6WqhQ6GlopOPFsldhzcG4F20Ag8fOBVMnggLwMn0fVXiS7YqRRXgEi6f3ldzl5gYWfOz3Eg8B5mfG2iMSppJA8NzKklsxIy0KMx_1KIJWSRQ9sPto0j15YtWi6-UGMNrtMGWxOkmx9ZSbDtfaTdvBrKsJZiSWSF_Op9TFInctcB0mH9BR1epKpPtfOJd-M413VNWyB8OK8uUV4Uh8sSngdeF7Bia3cHQenoaFzOqOvZYmeIInrKOU_GOpp5S43g4wIu91Yac_dgANj66jCaGPBxrBDGV-B5WnsebMwzq4noS8_Yjng__a8DXbhx62cvG4ni1-d&sig=Cg0ArKJSzBiird7L3UKqEAE&fbs_aeid=%5Bgw_fbsaeid%5D&urlfix=1&adurl=https://www.amazon.com/stores/page/14324934-7435-44F2-A898-11471081359A?maas=maas_adg_16294B7A4A62CEA020DCB34675F52DD4_afap_abs&ref_=aa_maas&tag=maas
+          - group [ref=e23]:
+            - link [ref=e24]:
+              - /url: https://adclick.g.doubleclick.net/pcs/click?xai=AKAOjstJbVN2z1PqWYKsnygI_1H-SpveqlhA9zNl9Kmj8RN8mwkkqrljbYcxFOftmF4CnXCW5-w2CrF55aBB7iLaRCI35R_nRq4QLmQ61CrNYNo1_5jBEUU18wzGujOZ5uw9H_5u78Z7f_JAP7L0-0c4Bz_lNJ4RaHSQjIUx_pTiq5SaDSYek7IvDPePWiW0rP1d5Tnn_b1JR5a-gqLIFIVv2Q3F7MuYy3XNShw8hQu0-N6OlLOHHHZAOa2gvSeICs6HYmlbAn9ZfNAmgDt1lQm9oHLax-bszrGNwtqDIVh6vZ2Yi9cLETJCxtC6nkdUS4qugbJO-YnNRqaqxdXEwT40XOVScmRL-fPqEehJLUsVSNohVSMSWBHLqU7ld-jTNLTgjjHTN3Jb3dxDoeLPlHjls71FAgu9al1XtcDZHpDmvg9S2LcDXVhGrQY&sai=AMfl-YRnOei4G1mCvd2YQKdOt-YFRRlzgPcCeOsFeKL6xNZd54kSSWvag4bnFI6WqhQ6GlopOPFsldhzcG4F20Ag8fOBVMnggLwMn0fVXiS7YqRRXgEi6f3ldzl5gYWfOz3Eg8B5mfG2iMSppJA8NzKklsxIy0KMx_1KIJWSRQ9sPto0j15YtWi6-UGMNrtMGWxOkmx9ZSbDtfaTdvBrKsJZiSWSF_Op9TFInctcB0mH9BR1epKpPtfOJd-M413VNWyB8OK8uUV4Uh8sSngdeF7Bia3cHQenoaFzOqOvZYmeIInrKOU_GOpp5S43g4wIu91Yac_dgANj66jCaGPBxrBDGV-B5WnsebMwzq4noS8_Yjng__a8DXbhx62cvG4ni1-d&sig=Cg0ArKJSzBiird7L3UKqEAE&fbs_aeid=%5Bgw_fbsaeid%5D&urlfix=1&adurl=https://www.amazon.com/stores/page/14324934-7435-44F2-A898-11471081359A?maas=maas_adg_16294B7A4A62CEA020DCB34675F52DD4_afap_abs&ref_=aa_maas&tag=maas
+          - group [ref=e25]:
+            - link [ref=e26]:
+              - /url: https://adclick.g.doubleclick.net/pcs/click?xai=AKAOjstJbVN2z1PqWYKsnygI_1H-SpveqlhA9zNl9Kmj8RN8mwkkqrljbYcxFOftmF4CnXCW5-w2CrF55aBB7iLaRCI35R_nRq4QLmQ61CrNYNo1_5jBEUU18wzGujOZ5uw9H_5u78Z7f_JAP7L0-0c4Bz_lNJ4RaHSQjIUx_pTiq5SaDSYek7IvDPePWiW0rP1d5Tnn_b1JR5a-gqLIFIVv2Q3F7MuYy3XNShw8hQu0-N6OlLOHHHZAOa2gvSeICs6HYmlbAn9ZfNAmgDt1lQm9oHLax-bszrGNwtqDIVh6vZ2Yi9cLETJCxtC6nkdUS4qugbJO-YnNRqaqxdXEwT40XOVScmRL-fPqEehJLUsVSNohVSMSWBHLqU7ld-jTNLTgjjHTN3Jb3dxDoeLPlHjls71FAgu9al1XtcDZHpDmvg9S2LcDXVhGrQY&sai=AMfl-YRnOei4G1mCvd2YQKdOt-YFRRlzgPcCeOsFeKL6xNZd54kSSWvag4bnFI6WqhQ6GlopOPFsldhzcG4F20Ag8fOBVMnggLwMn0fVXiS7YqRRXgEi6f3ldzl5gYWfOz3Eg8B5mfG2iMSppJA8NzKklsxIy0KMx_1KIJWSRQ9sPto0j15YtWi6-UGMNrtMGWxOkmx9ZSbDtfaTdvBrKsJZiSWSF_Op9TFInctcB0mH9BR1epKpPtfOJd-M413VNWyB8OK8uUV4Uh8sSngdeF7Bia3cHQenoaFzOqOvZYmeIInrKOU_GOpp5S43g4wIu91Yac_dgANj66jCaGPBxrBDGV-B5WnsebMwzq4noS8_Yjng__a8DXbhx62cvG4ni1-d&sig=Cg0ArKJSzBiird7L3UKqEAE&fbs_aeid=%5Bgw_fbsaeid%5D&urlfix=1&adurl=https://www.amazon.com/stores/page/14324934-7435-44F2-A898-11471081359A?maas=maas_adg_16294B7A4A62CEA020DCB34675F52DD4_afap_abs&ref_=aa_maas&tag=maas
+          - group [ref=e27]:
+            - link [ref=e28]:
+              - /url: https://adclick.g.doubleclick.net/pcs/click?xai=AKAOjstJbVN2z1PqWYKsnygI_1H-SpveqlhA9zNl9Kmj8RN8mwkkqrljbYcxFOftmF4CnXCW5-w2CrF55aBB7iLaRCI35R_nRq4QLmQ61CrNYNo1_5jBEUU18wzGujOZ5uw9H_5u78Z7f_JAP7L0-0c4Bz_lNJ4RaHSQjIUx_pTiq5SaDSYek7IvDPePWiW0rP1d5Tnn_b1JR5a-gqLIFIVv2Q3F7MuYy3XNShw8hQu0-N6OlLOHHHZAOa2gvSeICs6HYmlbAn9ZfNAmgDt1lQm9oHLax-bszrGNwtqDIVh6vZ2Yi9cLETJCxtC6nkdUS4qugbJO-YnNRqaqxdXEwT40XOVScmRL-fPqEehJLUsVSNohVSMSWBHLqU7ld-jTNLTgjjHTN3Jb3dxDoeLPlHjls71FAgu9al1XtcDZHpDmvg9S2LcDXVhGrQY&sai=AMfl-YRnOei4G1mCvd2YQKdOt-YFRRlzgPcCeOsFeKL6xNZd54kSSWvag4bnFI6WqhQ6GlopOPFsldhzcG4F20Ag8fOBVMnggLwMn0fVXiS7YqRRXgEi6f3ldzl5gYWfOz3Eg8B5mfG2iMSppJA8NzKklsxIy0KMx_1KIJWSRQ9sPto0j15YtWi6-UGMNrtMGWxOkmx9ZSbDtfaTdvBrKsJZiSWSF_Op9TFInctcB0mH9BR1epKpPtfOJd-M413VNWyB8OK8uUV4Uh8sSngdeF7Bia3cHQenoaFzOqOvZYmeIInrKOU_GOpp5S43g4wIu91Yac_dgANj66jCaGPBxrBDGV-B5WnsebMwzq4noS8_Yjng__a8DXbhx62cvG4ni1-d&sig=Cg0ArKJSzBiird7L3UKqEAE&fbs_aeid=%5Bgw_fbsaeid%5D&urlfix=1&adurl=https://www.amazon.com/stores/page/14324934-7435-44F2-A898-11471081359A?maas=maas_adg_16294B7A4A62CEA020DCB34675F52DD4_afap_abs&ref_=aa_maas&tag=maas
+          - group [ref=e29]:
+            - link [ref=e30]:
+              - /url: https://adclick.g.doubleclick.net/pcs/click?xai=AKAOjstJbVN2z1PqWYKsnygI_1H-SpveqlhA9zNl9Kmj8RN8mwkkqrljbYcxFOftmF4CnXCW5-w2CrF55aBB7iLaRCI35R_nRq4QLmQ61CrNYNo1_5jBEUU18wzGujOZ5uw9H_5u78Z7f_JAP7L0-0c4Bz_lNJ4RaHSQjIUx_pTiq5SaDSYek7IvDPePWiW0rP1d5Tnn_b1JR5a-gqLIFIVv2Q3F7MuYy3XNShw8hQu0-N6OlLOHHHZAOa2gvSeICs6HYmlbAn9ZfNAmgDt1lQm9oHLax-bszrGNwtqDIVh6vZ2Yi9cLETJCxtC6nkdUS4qugbJO-YnNRqaqxdXEwT40XOVScmRL-fPqEehJLUsVSNohVSMSWBHLqU7ld-jTNLTgjjHTN3Jb3dxDoeLPlHjls71FAgu9al1XtcDZHpDmvg9S2LcDXVhGrQY&sai=AMfl-YRnOei4G1mCvd2YQKdOt-YFRRlzgPcCeOsFeKL6xNZd54kSSWvag4bnFI6WqhQ6GlopOPFsldhzcG4F20Ag8fOBVMnggLwMn0fVXiS7YqRRXgEi6f3ldzl5gYWfOz3Eg8B5mfG2iMSppJA8NzKklsxIy0KMx_1KIJWSRQ9sPto0j15YtWi6-UGMNrtMGWxOkmx9ZSbDtfaTdvBrKsJZiSWSF_Op9TFInctcB0mH9BR1epKpPtfOJd-M413VNWyB8OK8uUV4Uh8sSngdeF7Bia3cHQenoaFzOqOvZYmeIInrKOU_GOpp5S43g4wIu91Yac_dgANj66jCaGPBxrBDGV-B5WnsebMwzq4noS8_Yjng__a8DXbhx62cvG4ni1-d&sig=Cg0ArKJSzBiird7L3UKqEAE&fbs_aeid=%5Bgw_fbsaeid%5D&urlfix=1&adurl=https://www.amazon.com/stores/page/14324934-7435-44F2-A898-11471081359A?maas=maas_adg_16294B7A4A62CEA020DCB34675F52DD4_afap_abs&ref_=aa_maas&tag=maas
+          - group [ref=e31]:
+            - link [ref=e32]:
+              - /url: https://adclick.g.doubleclick.net/pcs/click?xai=AKAOjstJbVN2z1PqWYKsnygI_1H-SpveqlhA9zNl9Kmj8RN8mwkkqrljbYcxFOftmF4CnXCW5-w2CrF55aBB7iLaRCI35R_nRq4QLmQ61CrNYNo1_5jBEUU18wzGujOZ5uw9H_5u78Z7f_JAP7L0-0c4Bz_lNJ4RaHSQjIUx_pTiq5SaDSYek7IvDPePWiW0rP1d5Tnn_b1JR5a-gqLIFIVv2Q3F7MuYy3XNShw8hQu0-N6OlLOHHHZAOa2gvSeICs6HYmlbAn9ZfNAmgDt1lQm9oHLax-bszrGNwtqDIVh6vZ2Yi9cLETJCxtC6nkdUS4qugbJO-YnNRqaqxdXEwT40XOVScmRL-fPqEehJLUsVSNohVSMSWBHLqU7ld-jTNLTgjjHTN3Jb3dxDoeLPlHjls71FAgu9al1XtcDZHpDmvg9S2LcDXVhGrQY&sai=AMfl-YRnOei4G1mCvd2YQKdOt-YFRRlzgPcCeOsFeKL6xNZd54kSSWvag4bnFI6WqhQ6GlopOPFsldhzcG4F20Ag8fOBVMnggLwMn0fVXiS7YqRRXgEi6f3ldzl5gYWfOz3Eg8B5mfG2iMSppJA8NzKklsxIy0KMx_1KIJWSRQ9sPto0j15YtWi6-UGMNrtMGWxOkmx9ZSbDtfaTdvBrKsJZiSWSF_Op9TFInctcB0mH9BR1epKpPtfOJd-M413VNWyB8OK8uUV4Uh8sSngdeF7Bia3cHQenoaFzOqOvZYmeIInrKOU_GOpp5S43g4wIu91Yac_dgANj66jCaGPBxrBDGV-B5WnsebMwzq4noS8_Yjng__a8DXbhx62cvG4ni1-d&sig=Cg0ArKJSzBiird7L3UKqEAE&fbs_aeid=%5Bgw_fbsaeid%5D&urlfix=1&adurl=https://www.amazon.com/stores/page/14324934-7435-44F2-A898-11471081359A?maas=maas_adg_16294B7A4A62CEA020DCB34675F52DD4_afap_abs&ref_=aa_maas&tag=maas
+          - group [ref=e33]:
+            - link [ref=e34]:
+              - /url: https://adclick.g.doubleclick.net/pcs/click?xai=AKAOjstJbVN2z1PqWYKsnygI_1H-SpveqlhA9zNl9Kmj8RN8mwkkqrljbYcxFOftmF4CnXCW5-w2CrF55aBB7iLaRCI35R_nRq4QLmQ61CrNYNo1_5jBEUU18wzGujOZ5uw9H_5u78Z7f_JAP7L0-0c4Bz_lNJ4RaHSQjIUx_pTiq5SaDSYek7IvDPePWiW0rP1d5Tnn_b1JR5a-gqLIFIVv2Q3F7MuYy3XNShw8hQu0-N6OlLOHHHZAOa2gvSeICs6HYmlbAn9ZfNAmgDt1lQm9oHLax-bszrGNwtqDIVh6vZ2Yi9cLETJCxtC6nkdUS4qugbJO-YnNRqaqxdXEwT40XOVScmRL-fPqEehJLUsVSNohVSMSWBHLqU7ld-jTNLTgjjHTN3Jb3dxDoeLPlHjls71FAgu9al1XtcDZHpDmvg9S2LcDXVhGrQY&sai=AMfl-YRnOei4G1mCvd2YQKdOt-YFRRlzgPcCeOsFeKL6xNZd54kSSWvag4bnFI6WqhQ6GlopOPFsldhzcG4F20Ag8fOBVMnggLwMn0fVXiS7YqRRXgEi6f3ldzl5gYWfOz3Eg8B5mfG2iMSppJA8NzKklsxIy0KMx_1KIJWSRQ9sPto0j15YtWi6-UGMNrtMGWxOkmx9ZSbDtfaTdvBrKsJZiSWSF_Op9TFInctcB0mH9BR1epKpPtfOJd-M413VNWyB8OK8uUV4Uh8sSngdeF7Bia3cHQenoaFzOqOvZYmeIInrKOU_GOpp5S43g4wIu91Yac_dgANj66jCaGPBxrBDGV-B5WnsebMwzq4noS8_Yjng__a8DXbhx62cvG4ni1-d&sig=Cg0ArKJSzBiird7L3UKqEAE&fbs_aeid=%5Bgw_fbsaeid%5D&urlfix=1&adurl=https://www.amazon.com/stores/page/14324934-7435-44F2-A898-11471081359A?maas=maas_adg_16294B7A4A62CEA020DCB34675F52DD4_afap_abs&ref_=aa_maas&tag=maas
+          - group [ref=e35]:
+            - link [ref=e36]:
+              - /url: https://adclick.g.doubleclick.net/pcs/click?xai=AKAOjstJbVN2z1PqWYKsnygI_1H-SpveqlhA9zNl9Kmj8RN8mwkkqrljbYcxFOftmF4CnXCW5-w2CrF55aBB7iLaRCI35R_nRq4QLmQ61CrNYNo1_5jBEUU18wzGujOZ5uw9H_5u78Z7f_JAP7L0-0c4Bz_lNJ4RaHSQjIUx_pTiq5SaDSYek7IvDPePWiW0rP1d5Tnn_b1JR5a-gqLIFIVv2Q3F7MuYy3XNShw8hQu0-N6OlLOHHHZAOa2gvSeICs6HYmlbAn9ZfNAmgDt1lQm9oHLax-bszrGNwtqDIVh6vZ2Yi9cLETJCxtC6nkdUS4qugbJO-YnNRqaqxdXEwT40XOVScmRL-fPqEehJLUsVSNohVSMSWBHLqU7ld-jTNLTgjjHTN3Jb3dxDoeLPlHjls71FAgu9al1XtcDZHpDmvg9S2LcDXVhGrQY&sai=AMfl-YRnOei4G1mCvd2YQKdOt-YFRRlzgPcCeOsFeKL6xNZd54kSSWvag4bnFI6WqhQ6GlopOPFsldhzcG4F20Ag8fOBVMnggLwMn0fVXiS7YqRRXgEi6f3ldzl5gYWfOz3Eg8B5mfG2iMSppJA8NzKklsxIy0KMx_1KIJWSRQ9sPto0j15YtWi6-UGMNrtMGWxOkmx9ZSbDtfaTdvBrKsJZiSWSF_Op9TFInctcB0mH9BR1epKpPtfOJd-M413VNWyB8OK8uUV4Uh8sSngdeF7Bia3cHQenoaFzOqOvZYmeIInrKOU_GOpp5S43g4wIu91Yac_dgANj66jCaGPBxrBDGV-B5WnsebMwzq4noS8_Yjng__a8DXbhx62cvG4ni1-d&sig=Cg0ArKJSzBiird7L3UKqEAE&fbs_aeid=%5Bgw_fbsaeid%5D&urlfix=1&adurl=https://www.amazon.com/stores/page/14324934-7435-44F2-A898-11471081359A?maas=maas_adg_16294B7A4A62CEA020DCB34675F52DD4_afap_abs&ref_=aa_maas&tag=maas
+          - group [ref=e37]:
+            - link [ref=e38]:
+              - /url: https://adclick.g.doubleclick.net/pcs/click?xai=AKAOjstJbVN2z1PqWYKsnygI_1H-SpveqlhA9zNl9Kmj8RN8mwkkqrljbYcxFOftmF4CnXCW5-w2CrF55aBB7iLaRCI35R_nRq4QLmQ61CrNYNo1_5jBEUU18wzGujOZ5uw9H_5u78Z7f_JAP7L0-0c4Bz_lNJ4RaHSQjIUx_pTiq5SaDSYek7IvDPePWiW0rP1d5Tnn_b1JR5a-gqLIFIVv2Q3F7MuYy3XNShw8hQu0-N6OlLOHHHZAOa2gvSeICs6HYmlbAn9ZfNAmgDt1lQm9oHLax-bszrGNwtqDIVh6vZ2Yi9cLETJCxtC6nkdUS4qugbJO-YnNRqaqxdXEwT40XOVScmRL-fPqEehJLUsVSNohVSMSWBHLqU7ld-jTNLTgjjHTN3Jb3dxDoeLPlHjls71FAgu9al1XtcDZHpDmvg9S2LcDXVhGrQY&sai=AMfl-YRnOei4G1mCvd2YQKdOt-YFRRlzgPcCeOsFeKL6xNZd54kSSWvag4bnFI6WqhQ6GlopOPFsldhzcG4F20Ag8fOBVMnggLwMn0fVXiS7YqRRXgEi6f3ldzl5gYWfOz3Eg8B5mfG2iMSppJA8NzKklsxIy0KMx_1KIJWSRQ9sPto0j15YtWi6-UGMNrtMGWxOkmx9ZSbDtfaTdvBrKsJZiSWSF_Op9TFInctcB0mH9BR1epKpPtfOJd-M413VNWyB8OK8uUV4Uh8sSngdeF7Bia3cHQenoaFzOqOvZYmeIInrKOU_GOpp5S43g4wIu91Yac_dgANj66jCaGPBxrBDGV-B5WnsebMwzq4noS8_Yjng__a8DXbhx62cvG4ni1-d&sig=Cg0ArKJSzBiird7L3UKqEAE&fbs_aeid=%5Bgw_fbsaeid%5D&urlfix=1&adurl=https://www.amazon.com/stores/page/14324934-7435-44F2-A898-11471081359A?maas=maas_adg_16294B7A4A62CEA020DCB34675F52DD4_afap_abs&ref_=aa_maas&tag=maas
+          - group [ref=e39]:
+            - link [ref=e40]:
+              - /url: https://adclick.g.doubleclick.net/pcs/click?xai=AKAOjstJbVN2z1PqWYKsnygI_1H-SpveqlhA9zNl9Kmj8RN8mwkkqrljbYcxFOftmF4CnXCW5-w2CrF55aBB7iLaRCI35R_nRq4QLmQ61CrNYNo1_5jBEUU18wzGujOZ5uw9H_5u78Z7f_JAP7L0-0c4Bz_lNJ4RaHSQjIUx_pTiq5SaDSYek7IvDPePWiW0rP1d5Tnn_b1JR5a-gqLIFIVv2Q3F7MuYy3XNShw8hQu0-N6OlLOHHHZAOa2gvSeICs6HYmlbAn9ZfNAmgDt1lQm9oHLax-bszrGNwtqDIVh6vZ2Yi9cLETJCxtC6nkdUS4qugbJO-YnNRqaqxdXEwT40XOVScmRL-fPqEehJLUsVSNohVSMSWBHLqU7ld-jTNLTgjjHTN3Jb3dxDoeLPlHjls71FAgu9al1XtcDZHpDmvg9S2LcDXVhGrQY&sai=AMfl-YRnOei4G1mCvd2YQKdOt-YFRRlzgPcCeOsFeKL6xNZd54kSSWvag4bnFI6WqhQ6GlopOPFsldhzcG4F20Ag8fOBVMnggLwMn0fVXiS7YqRRXgEi6f3ldzl5gYWfOz3Eg8B5mfG2iMSppJA8NzKklsxIy0KMx_1KIJWSRQ9sPto0j15YtWi6-UGMNrtMGWxOkmx9ZSbDtfaTdvBrKsJZiSWSF_Op9TFInctcB0mH9BR1epKpPtfOJd-M413VNWyB8OK8uUV4Uh8sSngdeF7Bia3cHQenoaFzOqOvZYmeIInrKOU_GOpp5S43g4wIu91Yac_dgANj66jCaGPBxrBDGV-B5WnsebMwzq4noS8_Yjng__a8DXbhx62cvG4ni1-d&sig=Cg0ArKJSzBiird7L3UKqEAE&fbs_aeid=%5Bgw_fbsaeid%5D&urlfix=1&adurl=https://www.amazon.com/stores/page/14324934-7435-44F2-A898-11471081359A?maas=maas_adg_16294B7A4A62CEA020DCB34675F52DD4_afap_abs&ref_=aa_maas&tag=maas
+          - group [ref=e41]:
+            - link [ref=e42]:
+              - /url: https://adclick.g.doubleclick.net/pcs/click?xai=AKAOjstJbVN2z1PqWYKsnygI_1H-SpveqlhA9zNl9Kmj8RN8mwkkqrljbYcxFOftmF4CnXCW5-w2CrF55aBB7iLaRCI35R_nRq4QLmQ61CrNYNo1_5jBEUU18wzGujOZ5uw9H_5u78Z7f_JAP7L0-0c4Bz_lNJ4RaHSQjIUx_pTiq5SaDSYek7IvDPePWiW0rP1d5Tnn_b1JR5a-gqLIFIVv2Q3F7MuYy3XNShw8hQu0-N6OlLOHHHZAOa2gvSeICs6HYmlbAn9ZfNAmgDt1lQm9oHLax-bszrGNwtqDIVh6vZ2Yi9cLETJCxtC6nkdUS4qugbJO-YnNRqaqxdXEwT40XOVScmRL-fPqEehJLUsVSNohVSMSWBHLqU7ld-jTNLTgjjHTN3Jb3dxDoeLPlHjls71FAgu9al1XtcDZHpDmvg9S2LcDXVhGrQY&sai=AMfl-YRnOei4G1mCvd2YQKdOt-YFRRlzgPcCeOsFeKL6xNZd54kSSWvag4bnFI6WqhQ6GlopOPFsldhzcG4F20Ag8fOBVMnggLwMn0fVXiS7YqRRXgEi6f3ldzl5gYWfOz3Eg8B5mfG2iMSppJA8NzKklsxIy0KMx_1KIJWSRQ9sPto0j15YtWi6-UGMNrtMGWxOkmx9ZSbDtfaTdvBrKsJZiSWSF_Op9TFInctcB0mH9BR1epKpPtfOJd-M413VNWyB8OK8uUV4Uh8sSngdeF7Bia3cHQenoaFzOqOvZYmeIInrKOU_GOpp5S43g4wIu91Yac_dgANj66jCaGPBxrBDGV-B5WnsebMwzq4noS8_Yjng__a8DXbhx62cvG4ni1-d&sig=Cg0ArKJSzBiird7L3UKqEAE&fbs_aeid=%5Bgw_fbsaeid%5D&urlfix=1&adurl=https://www.amazon.com/stores/page/14324934-7435-44F2-A898-11471081359A?maas=maas_adg_16294B7A4A62CEA020DCB34675F52DD4_afap_abs&ref_=aa_maas&tag=maas
+          - group [ref=e43]:
+            - link [ref=e44]:
+              - /url: https://adclick.g.doubleclick.net/pcs/click?xai=AKAOjstJbVN2z1PqWYKsnygI_1H-SpveqlhA9zNl9Kmj8RN8mwkkqrljbYcxFOftmF4CnXCW5-w2CrF55aBB7iLaRCI35R_nRq4QLmQ61CrNYNo1_5jBEUU18wzGujOZ5uw9H_5u78Z7f_JAP7L0-0c4Bz_lNJ4RaHSQjIUx_pTiq5SaDSYek7IvDPePWiW0rP1d5Tnn_b1JR5a-gqLIFIVv2Q3F7MuYy3XNShw8hQu0-N6OlLOHHHZAOa2gvSeICs6HYmlbAn9ZfNAmgDt1lQm9oHLax-bszrGNwtqDIVh6vZ2Yi9cLETJCxtC6nkdUS4qugbJO-YnNRqaqxdXEwT40XOVScmRL-fPqEehJLUsVSNohVSMSWBHLqU7ld-jTNLTgjjHTN3Jb3dxDoeLPlHjls71FAgu9al1XtcDZHpDmvg9S2LcDXVhGrQY&sai=AMfl-YRnOei4G1mCvd2YQKdOt-YFRRlzgPcCeOsFeKL6xNZd54kSSWvag4bnFI6WqhQ6GlopOPFsldhzcG4F20Ag8fOBVMnggLwMn0fVXiS7YqRRXgEi6f3ldzl5gYWfOz3Eg8B5mfG2iMSppJA8NzKklsxIy0KMx_1KIJWSRQ9sPto0j15YtWi6-UGMNrtMGWxOkmx9ZSbDtfaTdvBrKsJZiSWSF_Op9TFInctcB0mH9BR1epKpPtfOJd-M413VNWyB8OK8uUV4Uh8sSngdeF7Bia3cHQenoaFzOqOvZYmeIInrKOU_GOpp5S43g4wIu91Yac_dgANj66jCaGPBxrBDGV-B5WnsebMwzq4noS8_Yjng__a8DXbhx62cvG4ni1-d&sig=Cg0ArKJSzBiird7L3UKqEAE&fbs_aeid=%5Bgw_fbsaeid%5D&urlfix=1&adurl=https://www.amazon.com/stores/page/14324934-7435-44F2-A898-11471081359A?maas=maas_adg_16294B7A4A62CEA020DCB34675F52DD4_afap_abs&ref_=aa_maas&tag=maas
+          - group [ref=e45]:
+            - link [ref=e46]:
+              - /url: https://adclick.g.doubleclick.net/pcs/click?xai=AKAOjstJbVN2z1PqWYKsnygI_1H-SpveqlhA9zNl9Kmj8RN8mwkkqrljbYcxFOftmF4CnXCW5-w2CrF55aBB7iLaRCI35R_nRq4QLmQ61CrNYNo1_5jBEUU18wzGujOZ5uw9H_5u78Z7f_JAP7L0-0c4Bz_lNJ4RaHSQjIUx_pTiq5SaDSYek7IvDPePWiW0rP1d5Tnn_b1JR5a-gqLIFIVv2Q3F7MuYy3XNShw8hQu0-N6OlLOHHHZAOa2gvSeICs6HYmlbAn9ZfNAmgDt1lQm9oHLax-bszrGNwtqDIVh6vZ2Yi9cLETJCxtC6nkdUS4qugbJO-YnNRqaqxdXEwT40XOVScmRL-fPqEehJLUsVSNohVSMSWBHLqU7ld-jTNLTgjjHTN3Jb3dxDoeLPlHjls71FAgu9al1XtcDZHpDmvg9S2LcDXVhGrQY&sai=AMfl-YRnOei4G1mCvd2YQKdOt-YFRRlzgPcCeOsFeKL6xNZd54kSSWvag4bnFI6WqhQ6GlopOPFsldhzcG4F20Ag8fOBVMnggLwMn0fVXiS7YqRRXgEi6f3ldzl5gYWfOz3Eg8B5mfG2iMSppJA8NzKklsxIy0KMx_1KIJWSRQ9sPto0j15YtWi6-UGMNrtMGWxOkmx9ZSbDtfaTdvBrKsJZiSWSF_Op9TFInctcB0mH9BR1epKpPtfOJd-M413VNWyB8OK8uUV4Uh8sSngdeF7Bia3cHQenoaFzOqOvZYmeIInrKOU_GOpp5S43g4wIu91Yac_dgANj66jCaGPBxrBDGV-B5WnsebMwzq4noS8_Yjng__a8DXbhx62cvG4ni1-d&sig=Cg0ArKJSzBiird7L3UKqEAE&fbs_aeid=%5Bgw_fbsaeid%5D&urlfix=1&adurl=https://www.amazon.com/stores/page/14324934-7435-44F2-A898-11471081359A?maas=maas_adg_16294B7A4A62CEA020DCB34675F52DD4_afap_abs&ref_=aa_maas&tag=maas
+        - generic [ref=e47]:
+          - button [ref=e48]:
+            - img [ref=e49]
+          - button [ref=e51]:
+            - img [ref=e52]
+  - iframe [ref=e57]:
+    
+  - link "Skip to Main Content" [ref=e58] [cursor=pointer]:
+    - /url: "#main"
+  - generic [ref=e59]:
+    - banner [ref=e60]:
+      - navigation [ref=e61]:
+        - generic [ref=e62]:
+          - generic [ref=e63]:
+            - checkbox "Hamburger Menu Toggle" [ref=e64]
+            - generic "Hamburger Menu Toggle" [ref=e65] [cursor=pointer]
+          - link "PCMag Logo" [ref=e66] [cursor=pointer]:
+            - /url: https://www.pcmag.com
+            - generic [ref=e67]:
+              - img "PCMag Nav Logo" [ref=e68]
+              - img "PCMag Nav Logo Hover" [ref=e69]
+          - generic [ref=e70]:
+            - link "#AmazonBigSpringSale" [ref=e71] [cursor=pointer]:
+              - /url: https://www.pcmag.com/news/best-early-amazon-spring-sale-tech-electronics-deals-2026
+            - link "Best Products" [ref=e72] [cursor=pointer]:
+              - /url: /picks
+            - link "Comparisons" [ref=e73] [cursor=pointer]:
+              - /url: /comparisons
+            - link "Reviews" [ref=e74] [cursor=pointer]:
+              - /url: /reviews
+            - link "How-To" [ref=e75] [cursor=pointer]:
+              - /url: /how-to
+            - link "News" [ref=e76] [cursor=pointer]:
+              - /url: /news
+            - link "Deals" [ref=e77] [cursor=pointer]:
+              - /url: /deals
+            - link "Newsletters" [ref=e78] [cursor=pointer]:
+              - /url: /newsletter_manage
+            - 'button "Maggie: AI Product Finder" [ref=e80] [cursor=pointer]':
+              - generic [ref=e81]:
+                - img "Maggie AI Logo" [ref=e83]
+                - img "Maggie AI White Logo" [ref=e85]
+          - button "Toggle Search" [ref=e87] [cursor=pointer]:
+            - img [ref=e88]
+    - generic [ref=e91]:
+      - link "Page Desktop Banner" [ref=e93] [cursor=pointer]:
+        - /url: https://www.pcmag.com/series/all-about-artificial-intelligence
+        - img "Page Desktop Banner" [ref=e94]
+      - generic [ref=e96]:
+        - text: PCMag editors select and review products
+        - link "How We Test Everything We Review" [ref=e97] [cursor=pointer]:
+          - /url: https://www.pcmag.com/about/pcmagcom-mission-statement
+          - text: independently
+        - text: . If you buy through affiliate links, we may earn commissions, which help support our
+        - link "testing" [ref=e98] [cursor=pointer]:
+          - /url: https://www.pcmag.com/about/how-we-test-everything-we-review
+        - text: .
+      - main [ref=e99]:
+        - region "Anthropic's Claude Can Now Use Your Computer to Complete Tasks for You" [ref=e101]:
+          - region "Story Info & Author Byline" [ref=e103]:
+            - generic [ref=e104]:
+              - navigation "Breadcrumb Navigation" [ref=e105]:
+                - list "Breadcrumbs" [ref=e106]:
+                  - listitem [ref=e107]:
+                    - link "Home Breadcrumb" [ref=e108] [cursor=pointer]:
+                      - /url: https://www.pcmag.com
+                      - text: Home
+                    - img [ref=e109]
+                  - listitem [ref=e111]:
+                    - link "News Breadcrumb" [ref=e112] [cursor=pointer]:
+                      - /url: https://www.pcmag.com/news
+                      - text: News
+                    - img [ref=e113]
+                  - listitem [ref=e115]:
+                    - link "AI Breadcrumb" [ref=e116] [cursor=pointer]:
+                      - /url: /categories/ai
+                      - text: AI
+              - heading "Anthropic's Claude Can Now Use Your Computer to Complete Tasks for You" [level=1] [ref=e117]
+              - paragraph [ref=e118]: With the Dispatch feature, you can also ask Claude to run tasks on your PC from your phone.
+              - generic [ref=e119]:
+                - generic [ref=e120]:
+                  - link "Jibin Joseph" [ref=e121] [cursor=pointer]:
+                    - /url: /authors/jibin-joseph
+                    - img "Jibin Joseph" [ref=e122]
+                  - generic [ref=e124]:
+                    - text: By
+                    - link "Jibin Joseph's Full Author Bio" [ref=e125] [cursor=pointer]:
+                      - /url: /authors/jibin-joseph
+                      - text: Jibin Joseph
+                - generic [ref=e126]:
+                  - generic [ref=e127]: March 24, 2026
+                  - generic [ref=e128]:
+                    - link "Threads Share" [ref=e129] [cursor=pointer]:
+                      - /url: https://threads.net/intent/post?text=https%3A%2F%2Fwww.pcmag.com%2Fnews%2Fanthropics-claude-can-now-use-your-computer-to-complete-tasks-for-you
+                      - generic [ref=e130]:
+                        - img
+                    - link "Bluesky Share" [ref=e131] [cursor=pointer]:
+                      - /url: https://bsky.app/intent/compose?text=https%3A%2F%2Fwww.pcmag.com%2Fnews%2Fanthropics-claude-can-now-use-your-computer-to-complete-tasks-for-you
+                      - generic [ref=e132]:
+                        - img
+                    - link "Reddit Share" [ref=e133] [cursor=pointer]:
+                      - /url: http://www.reddit.com/submit?url=https%3A%2F%2Fwww.pcmag.com%2Fnews%2Fanthropics-claude-can-now-use-your-computer-to-complete-tasks-for-you&title=Anthropic%27s%20Claude%20Can%20Now%20Use%20Your%20Computer%20to%20Complete%20Tasks%20for%20You
+                      - generic [ref=e134]:
+                        - img
+                    - button "Social Share" [ref=e136] [cursor=pointer]:
+                      - generic [ref=e137]:
+                        - img
+        - generic [ref=e139]:
+          - generic [ref=e140]:
+            - img "Claude's art for its Dispatch feature, which lets you remotely control PC from a phone" [ref=e141]
+            - generic [ref=e142]: "(Credit: Anthropic)"
+          - article [ref=e144]:
+            - paragraph [ref=e145]: Anthropic has updated its Claude Cowork and Claude Code tools to let them autonomously carry out tasks on your PC. Without the need for any additional setup, these tools can interact with your screen to open files, access your browser, and complete tasks based on your prompts.
+            - paragraph [ref=e146]:
+              - text: Anthropic first introduced the capability as “
+              - link "computer use" [ref=e147] [cursor=pointer]:
+                - /url: https://www.pcmag.com/news/claude-ai-can-now-control-your-pc-prompting-concern-from-security-experts
+              - text: ” in 2024. You can now use it via Cowork and Code tabs on the macOS app if you have Anthropic’s Pro or Max
+              - link "subscription" [ref=e148] [cursor=pointer]:
+                - /url: https://claude.com/pricing
+              - text: .
+            - paragraph [ref=e149]:
+              - text: With computer use, you can get
+              - link "Claude" [ref=e150] [cursor=pointer]:
+                - /url: https://www.pcmag.com/reviews/claude
+              - text: to fill out forms on your browser, fetch and process documents, organize folders into categories, or carry out similar tasks on other apps. Note that Claude will only be able to access the files, folders, and apps you allow it to.
+            - insertion [ref=e151]:
+              - generic [ref=e152]:
+                - text: ADVERTISEMENT
+                - iframe [ref=e154]:
+                  - iframe [ref=f518e2]:
+                    - iframe [ref=f609e2]:
+                      - generic [ref=f611e10] [cursor=pointer]: LEARN MORE
+            - generic [ref=e155]:
+              - generic [ref=e156]:
+                - img "PCMag logo" [ref=e158]
+                - strong [ref=e160]: You May Also Like
+              - application "Video Player" [ref=e163]:
+                - generic [ref=e165]:
+                  - iframe [ref=e170]:
+                    
+                  - iframe [ref=e993]:
+                    
+                - generic [ref=e171]:
+                  - img [ref=e996]
+                  - generic [ref=e1000]:
+                    - generic [ref=e1001]:
+                      - button "Previous" [disabled]:
+                        - img
+                        - generic: Previous
+                      - button "Pause" [ref=e1002] [cursor=pointer]:
+                        - img [ref=e1003]
+                        - generic: Pause
+                      - button "Next" [ref=e1005] [cursor=pointer]:
+                        - img [ref=e1006]
+                        - generic: Next
+                      - button "Rewind 10 seconds" [ref=e1008] [cursor=pointer]:
+                        - img [ref=e1009]
+                        - generic: Rewind 10 seconds
+                      - button "Move forward 10 seconds" [ref=e1011] [cursor=pointer]:
+                        - img [ref=e1012]
+                        - generic: Move forward 10 seconds
+                      - button "Unmute" [ref=e1014] [cursor=pointer]:
+                        - img [ref=e1015]
+                        - generic: Unmute
+                      - generic [ref=e1020]:
+                        - generic [ref=e1021]: 0:00
+                        - generic [ref=e1022]: /
+                        - generic [ref=e1023]: 11:10
+                    - button "Full screen" [ref=e1025] [cursor=pointer]:
+                      - img [ref=e1026]
+                      - generic: Full screen
+                  - button "Keep Watching":
+                    - generic [ref=e184] [cursor=pointer]: Keep Watching
+                  - generic [ref=e188]: "RIP Galaxy Z TriFold: Why It Won’t Be Dead for Long | Lab Report"
+            - paragraph [ref=e189]:
+              - text: When you give the chatbot a command, it will first reach out to connectors like
+              - link "Slack" [ref=e190] [cursor=pointer]:
+                - /url: https://www.pcmag.com/reviews/slack
+              - text: or Google Calendar. If there isn’t a connected app for the task, Claude will “directly control your browser, mouse, keyboard, and screen to complete tasks. It will scroll, click to open, and explore as needed, always asking for your explicit permission first,” Anthropic says.
+            - iframe [ref=e194]:
+              - generic "YouTube Video Player" [ref=f427e3]:
+                - generic [ref=f427e5]:
+                  - link "Photo image of Claude" [ref=f427e8] [cursor=pointer]:
+                    - /url: https://www.youtube.com/channel/UCV03SRZXJEz-hchIAogeJOg?embeds_referring_euri=https%3A%2F%2Fwww.pcmag.com%2Fnews%2Fanthropics-claude-can-now-use-your-computer-to-complete-tasks-for-you
+                  - link "Put Claude to work on your computer, from anywhere" [ref=f427e11] [cursor=pointer]:
+                    - /url: https://www.youtube.com/watch?v=NAauIR6JFps
+                  - generic [ref=f427e12]:
+                    - button "Watch later as Kyuwon Lee" [ref=f427e13] [cursor=pointer]:
+                      - generic [ref=f427e14]:
+                        - img
+                      - generic [ref=f427e15]: Watch later
+                    - button "Share" [ref=f427e16] [cursor=pointer]:
+                      - generic [ref=f427e17]:
+                        - img
+                      - generic [ref=f427e18]: Share
+                - button "Play" [ref=f427e21] [cursor=pointer]:
+                  - img
+                - link "Watch on YouTube" [ref=f427e22] [cursor=pointer]:
+                  - /url: https://www.youtube.com/watch?v=NAauIR6JFps&embeds_referring_euri=https%3A%2F%2Fwww.pcmag.com%2Fnews%2Fanthropics-claude-can-now-use-your-computer-to-complete-tasks-for-you
+                  - generic [ref=f427e23]: Watch on
+                  - generic [ref=f427e24]:
+                    - img
+            - insertion [ref=e195]:
+              - generic [ref=e196]:
+                - text: ADVERTISEMENT
+                - iframe [ref=e198]:
+                  - generic [ref=f522e2]:
+                    - link "Advertisement" [ref=f522e4] [cursor=pointer]:
+                      - /url: https://ad.doubleclick.net/pcs/click?xai=AKAOjstVAQ-1qki3q6ifLPqdZ9s2xUOygzaU4um6ZFEgqvcE7H5AwE-bsna6UvB9lE0dnAcfPDZN_8L_r15QhUAdywbT1pScC60iquJx-Hl9EqvJhiwvV9_xxupNZ89i7MjHMrjyOMqfmig3k3l3p2Xq6LaiupvWGGf7_puyhMWpYVF7bUIJZWhbqHGO97reCS0CaoyzBbbAZmBgn6oczsuoFvfyvO-ORLeUUI41wQ2HN_kpm7gJ0pdKyqNv2r3ISrzYW8GieyRuqkwuhTXwwhsUB836h2NnrgFRgHkgdt1BQCnAhW8X6CDTikFUQLl8DZM7dDZSdkG3Z7QWRil0mAUU7gFe56dGoPPd25xemvYQ3quFFzXdICAeC2Yx5oSCmyHf2zKaGFMlHPLcB2jNhxgyqunFR9CdljSaNPbhpQ6PDVB0zIRSpcZ-vJ9aMnBKVDbT6WXhvAU0GSZGafmffFOQKI__NJ8UymEdySyLiJ6vySvCS3oIApfIrHma8-EvWN-G7ul_Uv2_ztSHU-3VmZEe77jRjqG_PdvzvGh_Y5QNPRCtXuynnAnPZE3GMRSQEdrIIN-d-Zm4ksKDWGXTVXuU5ysRrTF41yFpcIAsfGuZTZArY69-fvwZIzPwYdV_OcpDhS_lnsFdJoGUL8zCi0pgCgYEtYWmJBtp9gd8VylYV8y77Y_8ZOnTtmj2Up7E3x_WBedTt12NE9LqXDkCBKzBIQgolf03F5ZOoIDD0iSyOXVgxmL3P_WuxiMBKJpOjuaKRjnZkz_R8x2yplSwZpe6Q452ZDFVaCwhdvXR9zkBSKwbEutG3T3pYxxvlZDLW911OMOul0PML44ZSJNmXM6pq7XFOWGTzcYmPqQJzC_dL_UFBxoFtgY52ju3hqXpcK8eDlR36r2sDGoS_XprOBw8vGcZj2dzFVkcRoJrixpguv6IYEhFiU488VRJsj1Hmm-AfDpD0pnUP5i-qF7kieeDogoTFivZzPgLfFstfOcmhLIInaBBYNe5MOvOKNpPbLv1zklDGycnicNHi-PjQwJDaY9gddFY6OjY0Tp1mNiELSR4wM_4Qx9VZVazM4kknqyaEywu0nlREPyFAXY-6XEBDrkdRtUnzcjtMoSiQaWN34_uYQGKP048pO7fdyLBesrGLVtrTRqjXrIYMpaSTtZgLp21CMOh8ajhVqDQa_HumP8PfyB4Zjae3p9y4JbJwabGfqe6hwqbrbD9rexEGynt8oJrc7EnU_S_PV9B5hYRolMO4p-2liGxyG_PSLlae6AXt6rvy5tklYN7z7_AqSTIJCxfHuWrlnny7_EQlpnx-RgMI9-WbiZeTLmV5LcCfuUsQ91FJX1HaGakwZXZPAZjXeTRXbO1w9ugziISELXXqV-Aph4i8xZYQa8RCrmBBgjRM-8nl8HoQsC-qzKvnBiX-hK-_9XIlwXBf0hdyuAmsJaTe0frxDF_zh93eeAPZNAvlfDUX8vz4BXs1ZnWeinTPoH2U4hyp7lNFL_hsJfwYYPcmhZh7GL1iFyhoW5T7UorbGnWVm7TQB0F4NOA89RyUxDmBKelk-l06oVWKXDJTpDtAFc_LfO3919Xa4oFcVYitlC0VKwQaXyys6QmkU1B5aPmOuoCwtkUS5kZwmwUpZJMKjWhurYIOyIBsgchQtZUHsNadKXM0CJUhV85uWBmIb3iuFvcnJFaaZjENB-sx6q-eoPuduTnbUYYDVq0eySSDVJwaCnOKjOJv3u_8UpqiiU-93qkUr8f6daLxhdFMEdVozz3Ws6S6hcygHEmIaijCmjf2QCMZz7Wa8iHF6niQMNWnKpp5fk4Jv_UdxKZ60wjWWj1B7P4BXz7dMNTFpNhRAhlLw5vR4D1&sai=AMfl-YQvslsdzV4jJy3rRwuBFdHkPJx_X4r5O_pbKNtZuKm_ky2HnX3UzzKEtn36IXV1q7IMDrT9AdMSa89o4KXFIxSD0g0JQhtoDeMWV1uolp-bzi37RdCTssEyOF1_uxP_uaFYqprfiePY-xv8XsNrqTSgjdgr68FUdnHZl-G6mRYFPY48ll3vjDSwO2Zg5qs-C50dfICwbO01HRPxhOQh5UYfnN-nEfIKJaKSuID89fdEU44KwtIytmQPvG5QR7XmA8nMPBm5iDGFc3baJjK1_IkLO8Mma14jucq2UNex0gPSK14KEfILiFXSjqalgRSgM4I4rbWLNh0QEAjlegUkRgNiFbPsBkYJqgLbJn7nBsxvuoOPzevnS-lE2D3eK7ndUBFSgUakX_ViFQ0cda-nmb5Vrta9Dzg8FogG1umHBuRkIHMmdxpqNIXdfkx_flSgz8GaIvSpotE319W5Y6BovKYiG9zOk1h2vng2c6M3j6tatNXvVtlmQJFQDhqH7nZ7jzqQ-GJKpWGdRS94GzRsqDAMVbZrfnbDiN3KvK-dB177tqFJsf2ns-qrUjI0ZihTaMZ2BGspTRKyk9F1O8cfxawKbXbFgBAim60iJ1kFlyp_TZ4Ztso3VBZo5CEHVX8p7WzRCqwbOPvRk_tXldTQlaATDQnvQ4PDdSRtFfpImibUfeh8oGTpBEJ6C5ZpyXdsNr7b3SGXNbSU4IYqB_j7Gjshfze5hKvgyLDOJP83jdYflU0HxLBd8QWQGqZkqpQZMaUT483TmbBe7XB-cteF3P9hufYe8xQQDNWZIiB_U8cpLmGyQMu4ZxnWfCYWqdlPS4vUxRCHohgMlOPyGKgIgHQl8eBpT9oLzx_XAdaBpLJOkgCEqZiBn30-WN4&sig=Cg0ArKJSzGALPW2fByIb&fbs_aeid=%5Bgw_fbsaeid%5D&crd=aHR0cHM6Ly9jYjIuY29t&urlfix=1&adurl=https://www.cb2.com/outdoor%3Futm_source%3DDV360%26utm_medium%3Dpaid-display%26utm_campaign%3Dcb2us-crm_active%26613419748,33604737,251383512,420521923%26dclid%3D%25edclid!%26gad_source%3D7%26gad_campaignid%3D22521999554
+                      - img "Advertisement" [ref=f522e5]
+                    - generic [ref=f522e6]:
+                      - generic:
+                        - img [ref=f522e10] [cursor=pointer]
+                        - button [ref=f522e13] [cursor=pointer]:
+                          - img [ref=f522e14]
+            - paragraph [ref=e199]: Though helpful, the feature is still in its early stages and may get things wrong, the startup warns. You can end a task anytime you want, but the company recommends “starting with the apps you trust and not working with sensitive data.”
+            - paragraph [ref=e200]:
+              - text: What makes Claude’s automation more interesting is a feature called Dispatch. It lets you control your PC remotely from your phone, provided both devices are connected to the internet and awake. While
+              - link "setting it up" [ref=e201] [cursor=pointer]:
+                - /url: https://support.claude.com/en/articles/13947068-assign-tasks-to-claude-from-anywhere-in-cowork
+              - text: ", you can give Dispatch permission to access your files, folders, and apps."
+            - paragraph [ref=e202]: Once ready, the Dispatch tool can be accessed from the left pane of your mobile app. You can use it to provide Claude commands to pull data from files, check Slack messages and emails, build a presentation, or organize folders. You can also ask Claude to schedule tasks or provide daily or weekly updates.
+            - generic [ref=e204]:
+              - heading "Recommended by Our Editors" [level=3] [ref=e205]
+              - generic [ref=e206]:
+                - generic [ref=e207]:
+                  - link "Are AI Agents Actually Good? Not Yet, But That Will Likely Change" [ref=e208] [cursor=pointer]:
+                    - /url: /opinions/i-want-to-love-ai-agents-but-im-tired-of-their-shortcomings
+                    - generic [ref=e209]:
+                      - img "Are AI Agents Actually Good? Not Yet, But That Will Likely Change"
+                  - link "I Want to Love AI Agents, But I'm Tired of Their Shortcomings" [ref=e211] [cursor=pointer]:
+                    - /url: /opinions/i-want-to-love-ai-agents-but-im-tired-of-their-shortcomings
+                - generic [ref=e212]:
+                  - link "Meta logo displayed on a smartphone screen" [ref=e213] [cursor=pointer]:
+                    - /url: /news/are-ai-agents-safe-instructions-from-rogue-ai-triggered-data-leak-at-meta
+                    - generic [ref=e214]:
+                      - img "Meta logo displayed on a smartphone screen"
+                  - link "Can AI Agents Be Trusted? Rogue AI's Advice Triggers Security Alert at Meta" [ref=e216] [cursor=pointer]:
+                    - /url: /news/are-ai-agents-safe-instructions-from-rogue-ai-triggered-data-leak-at-meta
+                - generic [ref=e217]:
+                  - 'link "ChatGPT vs. Claude: I Tried Them Both, and One''s More Powerful" [ref=e218] [cursor=pointer]':
+                    - /url: /comparisons/chatgpt-vs-claude-ive-tested-them-both-and-ones-clearly-more-powerful
+                    - generic [ref=e219]:
+                      - 'img "ChatGPT vs. Claude: I Tried Them Both, and One''s More Powerful"'
+                  - 'link "ChatGPT vs. Claude: I''ve Tested Them Both, and One''s Clearly More Powerful" [ref=e221] [cursor=pointer]':
+                    - /url: /comparisons/chatgpt-vs-claude-ive-tested-them-both-and-ones-clearly-more-powerful
+            - paragraph [ref=e222]:
+              - text: Dispatch maintains a single thread for all your conversations. It remembers tasks to better understand your workflow and help you avoid repeating your requirements. You can, however, “view, edit, and delete your memory at any time,” Anthropic says in a
+              - link "support page" [ref=e223] [cursor=pointer]:
+                - /url: https://support.claude.com/en/articles/13947068-assign-tasks-to-claude-from-anywhere-in-cowork
+              - text: .
+            - paragraph [ref=e224]:
+              - text: Claude’s task automation feature arrives weeks after
+              - link "OpenClaw" [ref=e225] [cursor=pointer]:
+                - /url: https://www.pcmag.com/news/openclaw-is-the-hot-new-ai-agent-but-is-it-safe-to-use
+              - text: took the internet by storm; its creator
+              - link "later joined OpenAI" [ref=e226] [cursor=pointer]:
+                - /url: https://www.pcmag.com/news/creator-of-viral-ai-tool-openclaw-joins-openai
+              - text: . Meta’s recently acquired startup,
+              - link "Manus" [ref=e227] [cursor=pointer]:
+                - /url: https://www.pcmag.com/news/metas-manus-launches-desktop-app-with-ai-agent-for-tasks-across-files-apps
+              - text: ", also launched an app this month with an AI agent that controls your PC."
+            - insertion [ref=e228]:
+              - generic [ref=e229]:
+                - text: ADVERTISEMENT
+                - iframe [ref=e231]:
+                  - iframe [ref=f525e2]:
+                    - generic [active] [ref=f526e1]:
+                      - iframe [ref=f526e3] [cursor=pointer]:
+                        - img [ref=f632e2]
+                      - generic:
+                        - iframe
+            - region "About Our Expert" [ref=e232]:
+              - heading "About Our Expert" [level=2] [ref=e233]
+              - tooltip "Author Bio Flyout" [ref=e235]:
+                - generic [ref=e236]:
+                  - generic [ref=e237]:
+                    - img "Jibin Joseph" [ref=e238]
+                    - generic [ref=e239]:
+                      - generic [ref=e240]: Jibin Joseph
+                      - generic [ref=e241]: Contributor
+                  - generic [ref=e242]:
+                    - link "Jibin Joseph LinkedIn Profile" [ref=e243] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/in/jibin-joseph-b9587a47
+                      - img [ref=e244]
+                    - link "Jibin Joseph X Profile" [ref=e246] [cursor=pointer]:
+                      - /url: https://twitter.com/4ibin
+                      - img [ref=e247]
+                - separator [ref=e250]
+                - generic [ref=e251]:
+                  - generic [ref=e252]: Experience
+                  - paragraph [ref=e254]: Jibin is a tech news writer based out of Ahmedabad, India. Previously, he served as the editor of iGeeksBlog and is a self-proclaimed tech enthusiast who loves breaking down complex information for a broader audience.
+                - generic [ref=e255]:
+                  - generic [ref=e256]: Latest By Jibin Joseph
+                  - list [ref=e257]:
+                    - listitem [ref=e258]:
+                      - link "Mozilla Rolls Out Built-In VPN on Firefox. How to Check If You Have It" [ref=e259] [cursor=pointer]:
+                        - /url: /news/mozilla-rolls-out-built-in-vpn-on-firefox-how-to-check-if-you-have-it
+                    - listitem [ref=e260]:
+                      - link "Ads Are Coming to Apple Maps, But Apple Says It Won't Track Your Location" [ref=e261] [cursor=pointer]:
+                        - /url: /news/ads-coming-to-apple-maps-will-not-track-your-location
+                    - listitem [ref=e262]:
+                      - link "Instagram Now Lets You Rearrange Photos in a Carousel After Posting" [ref=e263] [cursor=pointer]:
+                        - /url: /news/instagram-now-lets-you-rearrange-photos-in-a-carousel-after-posting
+                    - listitem [ref=e264]:
+                      - link "Google Is Using AI to Modify Search Headlines, and It's Not Going Well" [ref=e265] [cursor=pointer]:
+                        - /url: /news/google-is-using-ai-to-modify-search-headlines-and-its-not-going-well
+                    - listitem [ref=e266]:
+                      - link "iPad 12 With Apple Intelligence May Still Launch This Year, Report Says" [ref=e267] [cursor=pointer]:
+                        - /url: /news/ipad-12-with-apple-intelligence-may-still-launch-this-year-report-says
+                    - listitem [ref=e268]:
+                      - link "Read More From Jibin Joseph" [ref=e269] [cursor=pointer]:
+                        - /url: /authors/jibin-joseph
+                        - text: More from Jibin Joseph
+                - link "Jibin Joseph 's Full Author Bio" [ref=e270] [cursor=pointer]:
+                  - /url: /authors/jibin-joseph
+                  - text: Read Full Bio
+            - region "Topic Tracker, Conversation, Pitc" [ref=e271]:
+              - iframe [ref=e275]:
+                - iframe [ref=f528e2]:
+                  - generic [active] [ref=f610e1]:
+                    - iframe [ref=f610e4] [cursor=pointer]:
+                      - img [ref=f636e2]
+                    - insertion [ref=f610e2]:
+                      - iframe [ref=f610e3]:
+                        - link "Advertisement" [ref=f614e4] [cursor=pointer]:
+                          - /url: https://adclick.g.doubleclick.net/pcs/click?xai=AKAOjsuQhLxnCNDYUbzwuk1YPUekHvqIukL5j10aETIzinZbEEopkzUCLgO_2x2YX_tPxeeFxquikmYg8u-rWNqZOZqYTfTRTklWsITj4Z8o8Uzij9pEpBvPMPlrKPVHIB4si8wRuxnH-6CnSaivLBBknH3woiPbmG5k0zhPMdz7sTp1zeBUHuQ1F-xevUqhqJ-g_IUU7MoLZYO0KZYZdZwvHrmrn5hTLs1zUhK4ybPSz8mkx4VCFD6AVh_OjO_Xj5bwPC4iKNE9CUY2GpuYIyRYijLU7rUSqHE3hq89_1QtOcPCs75fg2TxmYXesyHf3b0_eXLTM3C_rInFGCImACD-Z7yhDsE_zhO8Qd3jSMPpzg&sai=AMfl-YT4LcMM57H44dplzJcIqHvvpnbam2i5_SJSUYRCOHJaRb6fnKPGxqdakuqpsrHwyuJ1-nVuLOBUiDLgEIIQn2ehegojwnpuS2IpOiblorwKR4J2-pbPg_wgNjZhubfpGwByxJS94a0fOV0EHDan0T4n4sxlHLAMLKExkRp5R_NY-G7rH3S19TuAwLLP6dOLqcMD2z4Fr_L8rfOYr1XPsnG3IhtJcwyNiHP45GGl2NivJBVJkihjTwcsdctxNk7Z1s1UDqeAEKonkgEP9MAzThHmjODF-PmP9TX_HtaRJIa1m4Y&sig=Cg0ArKJSzOlE_BYm0Ip5&cry=1&fbs_aeid=%5Bgw_fbsaeid%5D&urlfix=1&adurl=https://insight.adsrvr.org/track/clk%3Fimp%3Df89ae976-749d-4ac1-a3ae-319243f37e2e%26ag%3D3dh0uiu%26sfe%3D1bfac211%26sig%3DikbZKZIQZd_sp-2xC7rHTiHKQ-kLZNpwIPu8zDT1Fu4.%26crid%3Dft39npf2%26cf%3D10283982%26fq%3D0%26t%3D1%26td_s%3Dwww.pcmag.com%26rcats%3De7y%26mste%3D%26mfld%3D4%26mssi%3D%26mfsi%3D%26sv%3Dcasale%26uhow%3D70%26agsa%3D%26wp%3DacNCEQAAAAAn6qBU-rlyYbHoYXi55_KyIWJjOA%26rgz%3D07024%26dt%3DPC%26osf%3DOSX%26os%3DOSX1015%26br%3DChrome%26svpid%3D184298%26rlangs%3Den,os%26mlang%3D%26did%3D%26rcxt%3DOther%26tmpc%3D3.9399999999999977%26vrtd%3D%26osi%3D%26osv%3D%26daid%3D%26dnr%3D0%26vpb%3D%26crrelr%3D%26npt%3D%26cc%3D2~KLUv_WMdqREMaAMFFQAzWFwiIqxFRVCbivACl1N0yymKygmKyum55dpuuTVRObZbjksDrK8YOqyoXkYNsBSoiWNF9RJi8HLBeeJgx46mMngCdUW58IeBrtbE1fSTBTNdKVfdW1eKJKtV-nOTVTEdViCJ2cK64ZnhiQ-kTaGsGHQBhajZ44dO8fJkPOABEBNDFwmRPl2jZs2qHpblZ_Wy_KpYVjZ6zIJeDdgFc2JVn9cXGfHW-WKzsqywWOO4mXS__po8My6Um3wGc6-xKVpPe_XF6CVVWeV-Pfk9GObT9UunsetWEzNOyQRKrMrGE2KzqlurV12Wh6bt_h3PtM7b8E_rcJxGq3mezm-dvt--zo_9DizkWLoC0aQQGDU8ik6cWOofei6GEixc3GiDCZMeCCecl9ik4Npo6NTa1Jc4PFeA4talZdjrQYhkP_92-tM2Cq2-3MhjpSnEKE3-pdB8rpQnjleDTGB2CK_LK6zs5yreFgSVejliKUheLjLWIZqALApW_EB7BwAe4-LmtRSiwKmy4wrNNobTyFJ95IzwxNxoUD0_ciNuJxjchMISndWlNxEadd7ku1EnLPkuWvyGBSA-42WngBLOsIihGrm7ppwBtRiMdHIJmvMSiH3SdJH5EgsC9sv_CNRvyRKhyRPvL3GgEI5_ffQMRZBe4iDAA_slXoIC3q7en7uItIqE34JGnG-PevRiDNoD6zvm9eLZTCVqtP61bS3jB6s66ZooXDnBX8G8SrQcGBhk9NZOhcGjhWSJIe7eIMdXNfZ3A0YmHIbv8r-9wqNS4oZil61NLweBwyQkwbx66KJ7OjDcUhX5c-y6ppGlvkT-5_5yOCc_F1qOid7YlSVHEygmIjvqsE-MO9Trth1ATHPWIciBcNserE1Qw_sDA2U2rijQ8y4.%26dur%3D1~KLUv_WMFoCgknQD1BADjRxs2i0B1wCeCC6ywlMABKwRA2WFr-kZIGg0vANytD0DSMZh_MlJyyqA3NQlgkjPeAjjazdvNmPGdMss8ofY0wy01hbSzFcrpeWepZ7XCpMCHJE8CHJQdNqglXAR1izJtR4cXAO4mqPuYbiH5_vIJD_yYDnprCw9WDXe-zuuAu_YG6x82jUgn3jQpObM87irZowaI1vc5HS8_0NgMCA..%26durs%3DVrTlST%26bdc%3D139%26idl%3DXi3007Z7OMlid-DTGbcmRzshri4UeuxC_qVP9GmgznzYBkEubpY885LHwXY1D-7KWRPDs7%26mk%3DApple%26testid%3Diavc1%2520%26fpa%3D272%26pcm%3D3%26ict%3DEthernet%26said%3De1e26dc2-e4ad-47b5-a82a-794c43552c5e_x27_4%26auct%3D1%26us_privacy%3D1YNY%26csg%3DEkdBbnRocm9waWMncyBDbGF1ZGUgQ2FuIE5vdyBVc2UgWW91ciBDb21wdXRlciB0byBDb21wbGV0ZSBUYXNrcyBmb3IgWW91IBoAIgBABVIAWgBiAA..%26tail%3D1%26r%3Dhttps://d.agkn.com/pixel/10691/%253Fche%253D684463849%2526cmid%253D34722317%2526sid%253D2724262%2526pid%253D436722764%2526cgid%253D629325777%2526cid%253D248116198%2526aid%253D1384245%2526gdpr%253D%2524%257BGDPR%257D%2526gdpr_consent%253D%2524%257BGDPR_CONSENT_468%257D%2526l1%253Dhttps://www.progressive.com/lp/auto-save/%253Fcode%253D9903620000%2526dclid%253D684463849-1384245-34722317-436722764-629325777-247843912%2526gad_source%253D7%2526gad_campaignid%253D23377973433
+                          - img "Advertisement" [ref=f614e5]
+        - complementary [ref=e276]:
+          - generic [ref=e277]:
+            - iframe [ref=e279]:
+              
+            - group [ref=e280]:
+              - generic [ref=e281]:
+                - generic [ref=e282]:
+                  - generic [ref=e283]: ADVERTISING BY LENOVO
+                  - link [ref=e284] [cursor=pointer]:
+                    - /url: https://adclick.g.doubleclick.net/pcs/click?xai=AKAOjsv8UtREA22biaS423zJRMsLK5LARPlRjc4Q9ccgfxf9WgB9JGpr1QtYnmDMb7_9kYjINYz3_IhwOuX6uTEcN3LM-JHtwiOhpR56Z4-VY5VsHcX0T9xL4OUJTjIQr32v4q2eBpIS2MVsHh6jttNysYIPwj2-AuiiPqwvlRtSsYFanQpD3Y_KEMdNDvhFUDk6T0ywqReUFSOkoOoYkvh7oG_AdlYKe5hEbaCe-XamHq9gwp-nImO_fYfk-_yj4mlZrYCA1WOO80nJm5s1b-SoXUPAXvXgQa6JBk0gXkEi_jpa2bOX7K9QGs9vJRVvBqX_y_wMdHMwwQjdeqNZPaSwRo-MMj8ZnpVkZBpCLsjIw4nGcEoH_EckgDEVlwqpif4TnBl4CZoGhkr35R3jfrgWPApH-oddNyrsazZ0x1DUFyhwWd5fACmgZv_Vbze3GrrO&sai=AMfl-YQOddXoPM2TWj8ItxDAJP5H053VJqGa8GRNnnyBTeDqpWgALgkSc1r5l3VsD-_GobU1f95WPDgGCs-6hVjVqrG5K4w0boQPJqBLFlS5urGUrrsTm12c-1OhAfjSTA34hJQqAzG5ZMp6XwYPMlyev-FSkU4lvSp2RCevqxVtINKrTpA52agRMToutGyE0kbyNtKGSkXycWiG8al-6Z23OgQfo94heNWwG_MCu_ywXmmD0Fp97iK5vaXvWt04MUhpzUg_3CnLa2gkfoeuS85ZAe9i6D6JAk-_gLg2YC7c7LhdYgZuzlz72IDa0Ao7tvmBjFbat01rX2Zyt0BTg9L_whLnuhGxuKAecWf_TBTj7-InTWTGXGQGeWa8g0qXnrQs&sig=Cg0ArKJSzPk7Hsx5ahEfEAE&fbs_aeid=%5Bgw_fbsaeid%5D&urlfix=1&adurl=https://a2.adform.net/C/%3Fbn%3D86435204
+                    - text: Get Tech Built for How You’re Built with Great Deals at Lenovo.com
+                  - link [ref=e285] [cursor=pointer]:
+                    - /url: https://adclick.g.doubleclick.net/pcs/click?xai=AKAOjsv8UtREA22biaS423zJRMsLK5LARPlRjc4Q9ccgfxf9WgB9JGpr1QtYnmDMb7_9kYjINYz3_IhwOuX6uTEcN3LM-JHtwiOhpR56Z4-VY5VsHcX0T9xL4OUJTjIQr32v4q2eBpIS2MVsHh6jttNysYIPwj2-AuiiPqwvlRtSsYFanQpD3Y_KEMdNDvhFUDk6T0ywqReUFSOkoOoYkvh7oG_AdlYKe5hEbaCe-XamHq9gwp-nImO_fYfk-_yj4mlZrYCA1WOO80nJm5s1b-SoXUPAXvXgQa6JBk0gXkEi_jpa2bOX7K9QGs9vJRVvBqX_y_wMdHMwwQjdeqNZPaSwRo-MMj8ZnpVkZBpCLsjIw4nGcEoH_EckgDEVlwqpif4TnBl4CZoGhkr35R3jfrgWPApH-oddNyrsazZ0x1DUFyhwWd5fACmgZv_Vbze3GrrO&sai=AMfl-YQOddXoPM2TWj8ItxDAJP5H053VJqGa8GRNnnyBTeDqpWgALgkSc1r5l3VsD-_GobU1f95WPDgGCs-6hVjVqrG5K4w0boQPJqBLFlS5urGUrrsTm12c-1OhAfjSTA34hJQqAzG5ZMp6XwYPMlyev-FSkU4lvSp2RCevqxVtINKrTpA52agRMToutGyE0kbyNtKGSkXycWiG8al-6Z23OgQfo94heNWwG_MCu_ywXmmD0Fp97iK5vaXvWt04MUhpzUg_3CnLa2gkfoeuS85ZAe9i6D6JAk-_gLg2YC7c7LhdYgZuzlz72IDa0Ao7tvmBjFbat01rX2Zyt0BTg9L_whLnuhGxuKAecWf_TBTj7-InTWTGXGQGeWa8g0qXnrQs&sig=Cg0ArKJSzPk7Hsx5ahEfEAE&fbs_aeid=%5Bgw_fbsaeid%5D&urlfix=1&adurl=https://a2.adform.net/C/%3Fbn%3D86435204
+                    - text: Join Lenovo Pro and receive all-around support. Get advice that keeps your biz rolling. And pricing that meets your budget. Because Lenovo Pro is more than just tech. Plus, get exclusive savings and earn up to 9% back in rewards.
+                  - link [ref=e286] [cursor=pointer]:
+                    - /url: https://adclick.g.doubleclick.net/pcs/click?xai=AKAOjsv8UtREA22biaS423zJRMsLK5LARPlRjc4Q9ccgfxf9WgB9JGpr1QtYnmDMb7_9kYjINYz3_IhwOuX6uTEcN3LM-JHtwiOhpR56Z4-VY5VsHcX0T9xL4OUJTjIQr32v4q2eBpIS2MVsHh6jttNysYIPwj2-AuiiPqwvlRtSsYFanQpD3Y_KEMdNDvhFUDk6T0ywqReUFSOkoOoYkvh7oG_AdlYKe5hEbaCe-XamHq9gwp-nImO_fYfk-_yj4mlZrYCA1WOO80nJm5s1b-SoXUPAXvXgQa6JBk0gXkEi_jpa2bOX7K9QGs9vJRVvBqX_y_wMdHMwwQjdeqNZPaSwRo-MMj8ZnpVkZBpCLsjIw4nGcEoH_EckgDEVlwqpif4TnBl4CZoGhkr35R3jfrgWPApH-oddNyrsazZ0x1DUFyhwWd5fACmgZv_Vbze3GrrO&sai=AMfl-YQOddXoPM2TWj8ItxDAJP5H053VJqGa8GRNnnyBTeDqpWgALgkSc1r5l3VsD-_GobU1f95WPDgGCs-6hVjVqrG5K4w0boQPJqBLFlS5urGUrrsTm12c-1OhAfjSTA34hJQqAzG5ZMp6XwYPMlyev-FSkU4lvSp2RCevqxVtINKrTpA52agRMToutGyE0kbyNtKGSkXycWiG8al-6Z23OgQfo94heNWwG_MCu_ywXmmD0Fp97iK5vaXvWt04MUhpzUg_3CnLa2gkfoeuS85ZAe9i6D6JAk-_gLg2YC7c7LhdYgZuzlz72IDa0Ao7tvmBjFbat01rX2Zyt0BTg9L_whLnuhGxuKAecWf_TBTj7-InTWTGXGQGeWa8g0qXnrQs&sig=Cg0ArKJSzPk7Hsx5ahEfEAE&fbs_aeid=%5Bgw_fbsaeid%5D&urlfix=1&adurl=https://a2.adform.net/C/%3Fbn%3D86435204
+                    - text: Shop Now at Lenovo.com
+                    - img [ref=e287]
+                - link [ref=e289] [cursor=pointer]:
+                  - /url: https://adclick.g.doubleclick.net/pcs/click?xai=AKAOjsv8UtREA22biaS423zJRMsLK5LARPlRjc4Q9ccgfxf9WgB9JGpr1QtYnmDMb7_9kYjINYz3_IhwOuX6uTEcN3LM-JHtwiOhpR56Z4-VY5VsHcX0T9xL4OUJTjIQr32v4q2eBpIS2MVsHh6jttNysYIPwj2-AuiiPqwvlRtSsYFanQpD3Y_KEMdNDvhFUDk6T0ywqReUFSOkoOoYkvh7oG_AdlYKe5hEbaCe-XamHq9gwp-nImO_fYfk-_yj4mlZrYCA1WOO80nJm5s1b-SoXUPAXvXgQa6JBk0gXkEi_jpa2bOX7K9QGs9vJRVvBqX_y_wMdHMwwQjdeqNZPaSwRo-MMj8ZnpVkZBpCLsjIw4nGcEoH_EckgDEVlwqpif4TnBl4CZoGhkr35R3jfrgWPApH-oddNyrsazZ0x1DUFyhwWd5fACmgZv_Vbze3GrrO&sai=AMfl-YQOddXoPM2TWj8ItxDAJP5H053VJqGa8GRNnnyBTeDqpWgALgkSc1r5l3VsD-_GobU1f95WPDgGCs-6hVjVqrG5K4w0boQPJqBLFlS5urGUrrsTm12c-1OhAfjSTA34hJQqAzG5ZMp6XwYPMlyev-FSkU4lvSp2RCevqxVtINKrTpA52agRMToutGyE0kbyNtKGSkXycWiG8al-6Z23OgQfo94heNWwG_MCu_ywXmmD0Fp97iK5vaXvWt04MUhpzUg_3CnLa2gkfoeuS85ZAe9i6D6JAk-_gLg2YC7c7LhdYgZuzlz72IDa0Ao7tvmBjFbat01rX2Zyt0BTg9L_whLnuhGxuKAecWf_TBTj7-InTWTGXGQGeWa8g0qXnrQs&sig=Cg0ArKJSzPk7Hsx5ahEfEAE&fbs_aeid=%5Bgw_fbsaeid%5D&urlfix=1&adurl=https://a2.adform.net/C/%3Fbn%3D86435204
+        - generic [ref=e293]:
+          - heading "Apple" [level=3] [ref=e295]: Apple
+          - generic [ref=e296]:
+            - button "Show Next Items" [ref=e297] [cursor=pointer]:
+              - img [ref=e298]
+            - generic [ref=e301]:
+              - generic [ref=e302]:
+                - link "I Tried the $599 MacBook Neo. Apple Just Flipped the Budget-Laptop Script Image" [ref=e305] [cursor=pointer]:
+                  - /url: /news/i-tried-the-599-macbook-neo-apple-just-flipped-the-budget-laptop-script
+                  - img "I Tried the $599 MacBook Neo. Apple Just Flipped the Budget-Laptop Script"
+                - generic [ref=e306]:
+                  - link "I Tried the $599 MacBook Neo. Apple Just Flipped the Budget-Laptop Script" [ref=e308] [cursor=pointer]:
+                    - /url: /news/i-tried-the-599-macbook-neo-apple-just-flipped-the-budget-laptop-script
+                  - generic [ref=e309]:
+                    - text: By
+                    - link "Joe Osborne" [ref=e310] [cursor=pointer]:
+                      - /url: /authors/joe-osborne
+              - generic [ref=e311]:
+                - 'link "Apple iPhone 17 vs. iPhone 17e: Read This Before Spending the Extra $200 Image" [ref=e314] [cursor=pointer]':
+                  - /url: /comparisons/apple-iphone-17e-vs-iphone-17-read-this-before-spending-extra-200-dollars
+                  - 'img "Apple iPhone 17 vs. iPhone 17e: Read This Before Spending the Extra $200"'
+                - generic [ref=e315]:
+                  - 'link "Apple iPhone 17 vs. iPhone 17e: Read This Before Spending the Extra $200" [ref=e317] [cursor=pointer]':
+                    - /url: /comparisons/apple-iphone-17e-vs-iphone-17-read-this-before-spending-extra-200-dollars
+                  - generic [ref=e318]:
+                    - text: By
+                    - link "Will Greenwald" [ref=e319] [cursor=pointer]:
+                      - /url: /authors/will-greenwald
+              - generic [ref=e320]:
+                - link "I Saw Firsthand How Apple's M4-Powered iPad Air Supercharges Workflows Image" [ref=e323] [cursor=pointer]:
+                  - /url: /news/hands-on-with-apple-m4-ipad-air
+                  - img "I Saw Firsthand How Apple's M4-Powered iPad Air Supercharges Workflows"
+                - generic [ref=e324]:
+                  - link "I Saw Firsthand How Apple's M4-Powered iPad Air Supercharges Workflows" [ref=e326] [cursor=pointer]:
+                    - /url: /news/hands-on-with-apple-m4-ipad-air
+                  - generic [ref=e327]:
+                    - text: By
+                    - link "Eric Zeman" [ref=e328] [cursor=pointer]:
+                      - /url: /authors/eric-zeman
+              - generic [ref=e329]:
+                - link "How To Pre-Order Apple's New iPad Air M4, iPhone 17e, and MacBook Neo and Air M5 Image" [ref=e332] [cursor=pointer]:
+                  - /url: /deals/how-to-pre-order-apples-new-ipad-air-m4-m5-iphone-17e-macbook-neo
+                  - img "How To Pre-Order Apple's New iPad Air M4, iPhone 17e, and MacBook Neo and Air M5"
+                - generic [ref=e333]:
+                  - link "How To Pre-Order Apple's New iPad Air M4, iPhone 17e, and MacBook Neo and Air M5" [ref=e335] [cursor=pointer]:
+                    - /url: /deals/how-to-pre-order-apples-new-ipad-air-m4-m5-iphone-17e-macbook-neo
+                  - generic [ref=e336]:
+                    - text: By
+                    - link "K. Thor Jensen" [ref=e337] [cursor=pointer]:
+                      - /url: /authors/k-thor-jensen
+              - generic [ref=e338]:
+                - link "I Went Hands On With the M5 MacBook Air. The Real Changes Are Hiding Inside Image" [ref=e341] [cursor=pointer]:
+                  - /url: /news/i-went-hands-on-with-the-m5-macbook-air-the-real-changes-are-hiding-inside
+                  - img "I Went Hands On With the M5 MacBook Air. The Real Changes Are Hiding Inside"
+                - generic [ref=e342]:
+                  - link "I Went Hands On With the M5 MacBook Air. The Real Changes Are Hiding Inside" [ref=e344] [cursor=pointer]:
+                    - /url: /news/i-went-hands-on-with-the-m5-macbook-air-the-real-changes-are-hiding-inside
+                  - generic [ref=e345]:
+                    - text: By
+                    - link "Joe Osborne" [ref=e346] [cursor=pointer]:
+                      - /url: /authors/joe-osborne
+              - generic [ref=e347]:
+                - 'link "Well, That Didn''t Last: With M5, the MacBook Air Is Back to $1,099. Why? Image" [ref=e350] [cursor=pointer]':
+                  - /url: /opinions/that-didnt-last-why-m5-apple-macbook-air-is-back-to-1099-dollars
+                  - 'img "Well, That Didn''t Last: With M5, the MacBook Air Is Back to $1,099. Why?"'
+                - generic [ref=e351]:
+                  - 'link "Well, That Didn''t Last: With M5, the MacBook Air Is Back to $1,099. Why?" [ref=e353] [cursor=pointer]':
+                    - /url: /opinions/that-didnt-last-why-m5-apple-macbook-air-is-back-to-1099-dollars
+                  - generic [ref=e354]:
+                    - text: By
+                    - link "Matthew Buzzi" [ref=e355] [cursor=pointer]:
+                      - /url: /authors/matthew-buzzi
+              - generic [ref=e356]:
+                - 'link "Apple Studio Display XDR vs. Apple Studio Display (2026): What''s the Difference? Image" [ref=e359] [cursor=pointer]':
+                  - /url: /comparisons/apple-studio-display-xdr-vs-apple-studio-display-2026-whats-the-difference
+                  - 'img "Apple Studio Display XDR vs. Apple Studio Display (2026): What''s the Difference?"'
+                - generic [ref=e360]:
+                  - 'link "Apple Studio Display XDR vs. Apple Studio Display (2026): What''s the Difference?" [ref=e362] [cursor=pointer]':
+                    - /url: /comparisons/apple-studio-display-xdr-vs-apple-studio-display-2026-whats-the-difference
+                  - generic [ref=e363]:
+                    - text: By
+                    - link "Tony Hoffman" [ref=e364] [cursor=pointer]:
+                      - /url: /authors/tony-hoffman
+              - generic [ref=e365]:
+                - link "Do You Need AppleCare+? Here's What Apple's Extended Warranty Really Covers Image" [ref=e368] [cursor=pointer]:
+                  - /url: /explainers/do-you-need-applecare-plus-what-extended-warranty-covers-costs
+                  - img "Do You Need AppleCare+? Here's What Apple's Extended Warranty Really Covers"
+                - generic [ref=e369]:
+                  - link "Do You Need AppleCare+? Here's What Apple's Extended Warranty Really Covers" [ref=e371] [cursor=pointer]:
+                    - /url: /explainers/do-you-need-applecare-plus-what-extended-warranty-covers-costs
+                  - generic [ref=e372]:
+                    - text: By
+                    - link "Jason Cohen" [ref=e373] [cursor=pointer]:
+                      - /url: /authors/jason-cohen
+              - link "All Apple Stories" [ref=e375] [cursor=pointer]:
+                - /url: /series/apple
+                - text: All
+                - text: Apple Stories
+                - img [ref=e376]
+        - generic [ref=e379]:
+          - heading "Further Reading" [level=3] [ref=e381]: Further Reading
+          - generic [ref=e382]:
+            - button "Show Next Items" [ref=e383] [cursor=pointer]:
+              - img [ref=e384]
+            - generic [ref=e387]:
+              - generic [ref=e388]:
+                - link "That Was Fast. OpenAI to Shut Down Sora Video Generator App" [ref=e391] [cursor=pointer]:
+                  - /url: /news/that-was-fast-openai-to-shut-down-sora-video-generator-app
+                  - img "That Was Fast. OpenAI to Shut Down Sora Video Generator App"
+                - generic [ref=e392]:
+                  - link "That Was Fast. OpenAI to Shut Down Sora Video Generator App" [ref=e394] [cursor=pointer]:
+                    - /url: /news/that-was-fast-openai-to-shut-down-sora-video-generator-app
+                  - generic [ref=e395]:
+                    - text: By
+                    - link "Michael Kan" [ref=e396] [cursor=pointer]:
+                      - /url: /authors/michael-kan
+              - generic [ref=e397]:
+                - 'link "Steve Wozniak: Current AI Tools Are Unimpressive, Largely Disappointing" [ref=e400] [cursor=pointer]':
+                  - /url: /news/steve-wozniak-current-ai-tools-are-unimpressive-largely-disappointing
+                  - 'img "Steve Wozniak: Current AI Tools Are Unimpressive, Largely Disappointing"'
+                - generic [ref=e401]:
+                  - 'link "Steve Wozniak: Current AI Tools Are Unimpressive, Largely Disappointing" [ref=e403] [cursor=pointer]':
+                    - /url: /news/steve-wozniak-current-ai-tools-are-unimpressive-largely-disappointing
+                  - generic [ref=e404]:
+                    - text: By
+                    - link "Jon Martindale" [ref=e405] [cursor=pointer]:
+                      - /url: /authors/jon-martindale
+              - generic [ref=e406]:
+                - 'link "\"Technology-Facilitated Harm\": How AI Chatbots Are Failing Abuse Survivors" [ref=e409] [cursor=pointer]':
+                  - /url: /news/rsac-2026-technology-facilitated-harm-how-ai-chatbots-failing-abuse-survivors
+                  - 'img "\"Technology-Facilitated Harm\": How AI Chatbots Are Failing Abuse Survivors"'
+                - generic [ref=e410]:
+                  - 'link "\"Technology-Facilitated Harm\": How AI Chatbots Are Failing Abuse Survivors" [ref=e412] [cursor=pointer]':
+                    - /url: /news/rsac-2026-technology-facilitated-harm-how-ai-chatbots-failing-abuse-survivors
+                  - generic [ref=e413]:
+                    - text: By
+                    - link "Justyn Newman" [ref=e414] [cursor=pointer]:
+                      - /url: /authors/justyn-newman
+              - generic [ref=e415]:
+                - link "Nvidia's CEO Says AGI Is Here, But Don't Get Too Excited" [ref=e418] [cursor=pointer]:
+                  - /url: /news/nvidia-ceo-jensen-huang-says-he-thinks-artificial-general-intelligence
+                  - img "Nvidia's CEO Says AGI Is Here, But Don't Get Too Excited"
+                - generic [ref=e419]:
+                  - link "Nvidia's CEO Says AGI Is Here, But Don't Get Too Excited" [ref=e421] [cursor=pointer]:
+                    - /url: /news/nvidia-ceo-jensen-huang-says-he-thinks-artificial-general-intelligence
+                  - generic [ref=e422]:
+                    - text: By
+                    - link "James Peckham" [ref=e423] [cursor=pointer]:
+                      - /url: /authors/james-peckham
+              - generic [ref=e424]:
+                - link "Google Is Using AI to Modify Search Headlines, and It's Not Going Well" [ref=e427] [cursor=pointer]:
+                  - /url: /news/google-is-using-ai-to-modify-search-headlines-and-its-not-going-well
+                  - img "Google Is Using AI to Modify Search Headlines, and It's Not Going Well"
+                - generic [ref=e428]:
+                  - link "Google Is Using AI to Modify Search Headlines, and It's Not Going Well" [ref=e430] [cursor=pointer]:
+                    - /url: /news/google-is-using-ai-to-modify-search-headlines-and-its-not-going-well
+                  - generic [ref=e431]:
+                    - text: By
+                    - link "Jibin Joseph" [ref=e432] [cursor=pointer]:
+                      - /url: /authors/jibin-joseph
+              - generic [ref=e433]:
+                - link "Musk Offers Sneak Peek at Orbiting Data Centers. They're Bigger Than the ISS" [ref=e436] [cursor=pointer]:
+                  - /url: /news/musk-offers-sneak-peek-at-orbiting-data-centers-theyre-bigger-than-iss
+                  - img "Musk Offers Sneak Peek at Orbiting Data Centers. They're Bigger Than the ISS"
+                - generic [ref=e437]:
+                  - link "Musk Offers Sneak Peek at Orbiting Data Centers. They're Bigger Than the ISS" [ref=e439] [cursor=pointer]:
+                    - /url: /news/musk-offers-sneak-peek-at-orbiting-data-centers-theyre-bigger-than-iss
+                  - generic [ref=e440]:
+                    - text: By
+                    - link "Michael Kan" [ref=e441] [cursor=pointer]:
+                      - /url: /authors/michael-kan
+              - generic [ref=e442]:
+                - link "Major Publisher Drops Horror Novel Amid AI Allegations" [ref=e445] [cursor=pointer]:
+                  - /url: /news/major-publisher-drops-horror-novel-shy-girl-amid-ai-allegations
+                  - img "Major Publisher Drops Horror Novel Amid AI Allegations"
+                - generic [ref=e446]:
+                  - link "Major Publisher Drops Horror Novel Amid AI Allegations" [ref=e448] [cursor=pointer]:
+                    - /url: /news/major-publisher-drops-horror-novel-shy-girl-amid-ai-allegations
+                  - generic [ref=e449]:
+                    - text: By
+                    - link "Will McCurdy" [ref=e450] [cursor=pointer]:
+                      - /url: /authors/will-mccurdy
+              - generic [ref=e451]:
+                - link "Supermicro Co-Founder Indicted in $2.5 Billion Nvidia GPU Smuggling Scheme" [ref=e454] [cursor=pointer]:
+                  - /url: /news/co-founder-of-us-server-maker-indicted-for-smuggling-nvidia-gpus-to-china
+                  - img "Supermicro Co-Founder Indicted in $2.5 Billion Nvidia GPU Smuggling Scheme"
+                - generic [ref=e455]:
+                  - link "Supermicro Co-Founder Indicted in $2.5 Billion Nvidia GPU Smuggling Scheme" [ref=e457] [cursor=pointer]:
+                    - /url: /news/co-founder-of-us-server-maker-indicted-for-smuggling-nvidia-gpus-to-china
+                  - generic [ref=e458]:
+                    - text: By
+                    - link "Michael Kan" [ref=e459] [cursor=pointer]:
+                      - /url: /authors/michael-kan
+    - contentinfo [ref=e460]:
+      - generic [ref=e461]:
+        - navigation "Manage Newsletters" [ref=e462]:
+          - link "Our Best Stories in Your Inbox" [ref=e463] [cursor=pointer]:
+            - /url: https://www.pcmag.com/newsletter_manage
+            - generic [ref=e464]: PCMag Newsletters
+          - generic [ref=e465]: PCMag Newsletters
+          - generic [ref=e466]:
+            - text: Our Best Stories in Your
+            - generic [ref=e467]:
+              - text: Inbox
+              - img [ref=e468]
+        - navigation "Social Network" [ref=e470]:
+          - generic [ref=e471]:
+            - generic [ref=e472]: Follow PCMag
+            - list [ref=e473]:
+              - listitem [ref=e474]:
+                - link "PCMag Facebook" [ref=e475] [cursor=pointer]:
+                  - /url: https://www.facebook.com/PCMag
+                  - img [ref=e476]
+              - listitem [ref=e478]:
+                - link "PCMag X" [ref=e479] [cursor=pointer]:
+                  - /url: https://www.twitter.com/pcmag
+                  - img [ref=e480]
+              - listitem [ref=e483]:
+                - link "PCMag Flipboard" [ref=e484] [cursor=pointer]:
+                  - /url: https://flipboard.com/@PCMag
+                  - img
+              - listitem [ref=e485]:
+                - link "PCMag Google News" [ref=e486] [cursor=pointer]:
+                  - /url: https://news.google.com/publications/CAAqBggKMIClPDCEjQc?oc=3
+                  - img
+              - listitem [ref=e487]:
+                - link "PCMag Instagram" [ref=e488] [cursor=pointer]:
+                  - /url: https://instagram.com/pcmag/
+                  - img [ref=e489]
+              - listitem [ref=e491]:
+                - link "PCMag Pinterest" [ref=e492] [cursor=pointer]:
+                  - /url: https://www.pinterest.com/pcmag/
+                  - img [ref=e493]
+      - region "Brand Statement" [ref=e495]:
+        - generic [ref=e496]:
+          - heading "Honest, Objective, Lab-Tested Reviews" [level=2] [ref=e497]
+          - paragraph [ref=e498]: PCMag.com is a leading authority on technology, delivering lab-based, independent reviews of the latest products and services. Our expert industry analysis and practical solutions help you make better buying decisions and get more from technology.
+          - generic [ref=e499]:
+            - link "How We Test Everything We Review" [ref=e500] [cursor=pointer]:
+              - /url: /about/how-we-test-everything-we-review
+              - text: How We Test
+            - link "Our Mission" [ref=e501] [cursor=pointer]:
+              - /url: /about/pcmagcom-mission-statement
+              - text: Editorial Principles
+      - region "Content Links" [ref=e502]:
+        - generic [ref=e503]:
+          - region "Best Products Links" [ref=e504]:
+            - link "Best Products" [ref=e505] [cursor=pointer]:
+              - /url: /picks
+              - heading "Best Products" [level=3] [ref=e506]
+              - separator [ref=e507]
+            - menu "Best Products Menu" [ref=e508]:
+              - list [ref=e509]:
+                - listitem [ref=e510]:
+                  - link "3D Printers" [ref=e511] [cursor=pointer]:
+                    - /url: /picks/the-best-3d-printers
+                - listitem [ref=e512]:
+                  - link "Android Phones" [ref=e513] [cursor=pointer]:
+                    - /url: /picks/the-best-android-phones
+                - listitem [ref=e514]:
+                  - link "Android Tablets" [ref=e515] [cursor=pointer]:
+                    - /url: /picks/the-best-tablets
+                - listitem [ref=e516]:
+                  - link "Antivirus Apps" [ref=e517] [cursor=pointer]:
+                    - /url: /picks/the-best-antivirus-protection
+                - listitem [ref=e518]:
+                  - link "Apple iPads" [ref=e519] [cursor=pointer]:
+                    - /url: /picks/whats-the-best-ipad-to-buy
+                - listitem [ref=e520]:
+                  - link "Apple iPhones" [ref=e521] [cursor=pointer]:
+                    - /url: /picks/whats-the-best-iphone-to-buy
+                - listitem [ref=e522]:
+                  - link "Apple Watches" [ref=e523] [cursor=pointer]:
+                    - /url: /picks/the-best-apple-watch
+                - listitem [ref=e524]:
+                  - link "Bluetooth Speakers" [ref=e525] [cursor=pointer]:
+                    - /url: /picks/the-best-wireless-and-bluetooth-speakers
+              - list [ref=e526]:
+                - listitem [ref=e527]:
+                  - link "Car Phone Mounts" [ref=e528] [cursor=pointer]:
+                    - /url: /picks/the-best-car-phone-mounts
+                - listitem [ref=e529]:
+                  - link "CPUs For Gaming" [ref=e530] [cursor=pointer]:
+                    - /url: /picks/the-best-cpus-for-gaming
+                - listitem [ref=e531]:
+                  - link "Ereaders" [ref=e532] [cursor=pointer]:
+                    - /url: /picks/the-best-ereaders
+                - listitem [ref=e533]:
+                  - link "Fastest VPNs" [ref=e534] [cursor=pointer]:
+                    - /url: /picks/the-fastest-vpns
+                - listitem [ref=e535]:
+                  - link "Fitness Trackers" [ref=e536] [cursor=pointer]:
+                    - /url: /picks/the-best-fitness-trackers
+                - listitem [ref=e537]:
+                  - link "Gaming Keyboards" [ref=e538] [cursor=pointer]:
+                    - /url: /picks/the-best-gaming-keyboards
+                - listitem [ref=e539]:
+                  - link "Gaming Laptops" [ref=e540] [cursor=pointer]:
+                    - /url: /picks/the-best-gaming-laptops
+                - listitem [ref=e541]:
+                  - link "Gaming Monitors" [ref=e542] [cursor=pointer]:
+                    - /url: /picks/the-best-gaming-monitors
+              - list [ref=e543]:
+                - listitem [ref=e544]:
+                  - link "Graphics Cards" [ref=e545] [cursor=pointer]:
+                    - /url: /picks/the-best-graphics-cards
+                - listitem [ref=e546]:
+                  - link "Headphones" [ref=e547] [cursor=pointer]:
+                    - /url: /picks/the-best-headphones
+                - listitem [ref=e548]:
+                  - link "Keyboards" [ref=e549] [cursor=pointer]:
+                    - /url: /picks/the-best-keyboards
+                - listitem [ref=e550]:
+                  - link "Laptops" [ref=e551] [cursor=pointer]:
+                    - /url: /picks/the-best-laptops
+                - listitem [ref=e552]:
+                  - link "Laptops For College Students" [ref=e553] [cursor=pointer]:
+                    - /url: /picks/the-best-laptops-for-college-students
+                - listitem [ref=e554]:
+                  - link "Media Streaming Devices" [ref=e555] [cursor=pointer]:
+                    - /url: /picks/the-best-media-streaming-devices
+                - listitem [ref=e556]:
+                  - link "Password Managers" [ref=e557] [cursor=pointer]:
+                    - /url: /picks/the-best-password-managers
+                - listitem [ref=e558]:
+                  - link "Photo Printers" [ref=e559] [cursor=pointer]:
+                    - /url: /picks/the-best-photo-printers
+              - list [ref=e560]:
+                - listitem [ref=e561]:
+                  - link "Robot Vacuums" [ref=e562] [cursor=pointer]:
+                    - /url: /picks/the-best-robot-vacuums
+                - listitem [ref=e563]:
+                  - link "Smart Thermostats" [ref=e564] [cursor=pointer]:
+                    - /url: /picks/the-best-smart-thermostats
+                - listitem [ref=e565]:
+                  - link "Smartwatches" [ref=e566] [cursor=pointer]:
+                    - /url: /picks/the-best-smartwatches
+                - listitem [ref=e567]:
+                  - link "Soundbars" [ref=e568] [cursor=pointer]:
+                    - /url: /picks/the-best-soundbars
+                - listitem [ref=e569]:
+                  - link "Tablets" [ref=e570] [cursor=pointer]:
+                    - /url: /picks/the-best-tablets
+                - listitem [ref=e571]:
+                  - link "Tax Software" [ref=e572] [cursor=pointer]:
+                    - /url: /picks/the-best-tax-software
+                - listitem [ref=e573]:
+                  - link "TVs" [ref=e574] [cursor=pointer]:
+                    - /url: /picks/the-best-tvs
+                - listitem [ref=e575]:
+                  - link "Video Editing Software" [ref=e576] [cursor=pointer]:
+                    - /url: /picks/the-best-video-editing-software
+              - list [ref=e577]:
+                - listitem [ref=e578]:
+                  - link "VPN Services" [ref=e579] [cursor=pointer]:
+                    - /url: /picks/the-best-vpn-services
+                - listitem [ref=e580]:
+                  - link "VPNs for Android" [ref=e581] [cursor=pointer]:
+                    - /url: /picks/the-best-android-vpns
+                - listitem [ref=e582]:
+                  - link "VPNs for iPhones" [ref=e583] [cursor=pointer]:
+                    - /url: /picks/the-best-iphone-vpns
+                - listitem [ref=e584]:
+                  - link "VPNs for Mac" [ref=e585] [cursor=pointer]:
+                    - /url: /picks/the-best-mac-vpns
+                - listitem [ref=e586]:
+                  - link "VPNs for Pornhub" [ref=e587] [cursor=pointer]:
+                    - /url: /picks/the-best-vpns-for-pornhub
+                - listitem [ref=e588]:
+                  - link "VPNs for TikTok" [ref=e589] [cursor=pointer]:
+                    - /url: /picks/best-vpns-for-tiktok
+                - listitem [ref=e590]:
+                  - link "VR Headsets" [ref=e591] [cursor=pointer]:
+                    - /url: /picks/the-best-vr-headsets
+          - region "Popular Reviews Links" [ref=e592]:
+            - link "Popular Reviews" [ref=e593] [cursor=pointer]:
+              - /url: /reviews
+              - heading "Popular Reviews" [level=3] [ref=e594]
+              - separator [ref=e595]
+            - menu "Popular Reviews Menu" [ref=e596]:
+              - list [ref=e597]:
+                - listitem [ref=e598]:
+                  - link "Acer Swift X 14 Review" [ref=e599] [cursor=pointer]:
+                    - /url: /reviews/acer-swift-x-14
+                - listitem [ref=e600]:
+                  - link "Alienware Gaming Monitor (AW2725QF) Review" [ref=e601] [cursor=pointer]:
+                    - /url: /reviews/alienware-27-inch-4k-dual-resolution-gaming-monitor-aw2725qf
+                - listitem [ref=e602]:
+                  - link "AMD Ryzen 7 7700X Review" [ref=e603] [cursor=pointer]:
+                    - /url: /reviews/amd-ryzen-7-7700x
+                - listitem [ref=e604]:
+                  - link "Beats Studio Buds + Review" [ref=e605] [cursor=pointer]:
+                    - /url: /reviews/beats-studio-buds-plus
+                - listitem [ref=e606]:
+                  - link "Blink Outdoor 4 Review" [ref=e607] [cursor=pointer]:
+                    - /url: /reviews/blink-outdoor-4
+              - list [ref=e608]:
+                - listitem [ref=e609]:
+                  - link "Ecobee Smart Thermostat Review" [ref=e610] [cursor=pointer]:
+                    - /url: /reviews/ecobee-smart-thermostat-premium
+                - listitem [ref=e611]:
+                  - link "FreshBooks Review" [ref=e612] [cursor=pointer]:
+                    - /url: /reviews/freshbooks
+                - listitem [ref=e613]:
+                  - link "Google Pixel 9 Review" [ref=e614] [cursor=pointer]:
+                    - /url: /reviews/google-pixel-9
+                - listitem [ref=e615]:
+                  - link "H&R Block 2025 Review" [ref=e616] [cursor=pointer]:
+                    - /url: /reviews/hr-block
+                - listitem [ref=e617]:
+                  - link "Intuit TurboTax 2025 Review" [ref=e618] [cursor=pointer]:
+                    - /url: /reviews/intuit-turbotax
+              - list [ref=e619]:
+                - listitem [ref=e620]:
+                  - link "Lenovo Legion Go Review" [ref=e621] [cursor=pointer]:
+                    - /url: /reviews/lenovo-legion-go
+                - listitem [ref=e622]:
+                  - link "NordVPN Review" [ref=e623] [cursor=pointer]:
+                    - /url: /reviews/nordvpn
+                - listitem [ref=e624]:
+                  - link "Nvidia GeForce RTX 5080 Founders Edition Review" [ref=e625] [cursor=pointer]:
+                    - /url: /reviews/nvidia-geforce-rtx-5080-founders-edition
+                - listitem [ref=e626]:
+                  - link "ProtonVPN Review" [ref=e627] [cursor=pointer]:
+                    - /url: /reviews/protonvpn
+                - listitem [ref=e628]:
+                  - link "Samsung Galaxy S25 Review" [ref=e629] [cursor=pointer]:
+                    - /url: /reviews/samsung-galaxy-s25
+              - list [ref=e630]:
+                - listitem [ref=e631]:
+                  - link "Samsung Galaxy S25+ Review" [ref=e632] [cursor=pointer]:
+                    - /url: /reviews/samsung-galaxy-s25-plus
+                - listitem [ref=e633]:
+                  - link "Samsung Galaxy S25 Ultra Review" [ref=e634] [cursor=pointer]:
+                    - /url: /reviews/samsung-galaxy-s25-ultra
+                - listitem [ref=e635]:
+                  - link "Samsung Galaxy Watch 7 Review" [ref=e636] [cursor=pointer]:
+                    - /url: /reviews/samsung-galaxy-watch-7
+                - listitem [ref=e637]:
+                  - link "Samsung Galaxy Watch Ultra Review" [ref=e638] [cursor=pointer]:
+                    - /url: /reviews/samsung-galaxy-watch-ultra
+              - list [ref=e639]:
+                - listitem [ref=e640]:
+                  - link "Samsung Galaxy Z Fold 6 Review" [ref=e641] [cursor=pointer]:
+                    - /url: /reviews/samsung-galaxy-z-fold-6
+                - listitem [ref=e642]:
+                  - link "SimpliSafe Home Security System Review" [ref=e643] [cursor=pointer]:
+                    - /url: /reviews/simplisafe-home-security-system
+                - listitem [ref=e644]:
+                  - link "Surfshark VPN Review" [ref=e645] [cursor=pointer]:
+                    - /url: /reviews/surfshark-vpn
+                - listitem [ref=e646]:
+                  - link "Windscribe VPN Review" [ref=e647] [cursor=pointer]:
+                    - /url: /reviews/windscribe-vpn
+          - region "Popular Product Comparisons Links" [ref=e648]:
+            - link "Popular Product Comparisons" [ref=e649] [cursor=pointer]:
+              - /url: /comparisons
+              - heading "Popular Product Comparisons" [level=3] [ref=e650]
+              - separator [ref=e651]
+            - menu "Popular Product Comparisons Menu" [ref=e652]:
+              - list [ref=e653]:
+                - listitem [ref=e654]:
+                  - link "Apple AirPods 4 vs. AirPods Pro 2" [ref=e655] [cursor=pointer]:
+                    - /url: /comparisons/apple-airpods-4-vs-airpods-pro-2-whats-the-difference
+                - listitem [ref=e656]:
+                  - link "Apple iPhone 16e vs. iPhone 16" [ref=e657] [cursor=pointer]:
+                    - /url: /comparisons/apple-iphone-16e-vs-iphone-16-whats-the-difference
+                - listitem [ref=e658]:
+                  - link "Apple Watch Series 10 vs. Series 9" [ref=e659] [cursor=pointer]:
+                    - /url: /comparisons/apple-watch-series-10-vs-series-9
+              - list [ref=e660]:
+                - listitem [ref=e661]:
+                  - link "FreshBooks vs. QuickBooks" [ref=e662] [cursor=pointer]:
+                    - /url: /comparisons/freshbooks-vs-quickbooks-which-is-best-for-your-small-business
+                - listitem [ref=e663]:
+                  - link "Mac vs. Windows" [ref=e664] [cursor=pointer]:
+                    - /url: /news/macos-vs-windows-which-os-really-is-the-best
+                - listitem [ref=e665]:
+                  - link "Meta Quest 3 vs. 3S" [ref=e666] [cursor=pointer]:
+                    - /url: /comparisons/meta-quest-3-vs-meta-quest-3s-whats-the-difference
+              - list [ref=e667]:
+                - listitem [ref=e668]:
+                  - link "Nest vs. Ring" [ref=e669] [cursor=pointer]:
+                    - /url: /news/nest-vs-ring-which-video-doorbell-is-right-for-you
+                - listitem [ref=e670]:
+                  - link "OLED vs. QLED" [ref=e671] [cursor=pointer]:
+                    - /url: /comparisons/oled-vs-qled-whats-the-difference
+                - listitem [ref=e672]:
+                  - link "Proton VPN vs. NordVPN" [ref=e673] [cursor=pointer]:
+                    - /url: /comparisons/proton-vpn-vs-nordvpn-which-service-is-better
+              - list [ref=e674]:
+                - listitem [ref=e675]:
+                  - link "Sony PlayStation 5 vs. PlayStation 5 Pro" [ref=e676] [cursor=pointer]:
+                    - /url: /comparisons/sony-playstation-5-vs-ps5-pro-should-you-upgrade
+                - listitem [ref=e677]:
+                  - link "SSD vs. Hard Drive" [ref=e678] [cursor=pointer]:
+                    - /url: /comparisons/ssd-vs-hdd-whats-the-difference
+              - list [ref=e679]:
+                - listitem [ref=e680]:
+                  - link "Wi-Fi Extender vs. Mesh" [ref=e681] [cursor=pointer]:
+                    - /url: /how-to/wi-fi-range-extender-vs-mesh-network-whats-the-difference
+                - listitem [ref=e682]:
+                  - link "Windows 11 Home vs. Pro" [ref=e683] [cursor=pointer]:
+                    - /url: /comparisons/windows-11-home-vs-pro
+          - region "Top Explainers Links" [ref=e684]:
+            - link "Top Explainers" [ref=e685] [cursor=pointer]:
+              - /url: /how-to
+              - heading "Top Explainers" [level=3] [ref=e686]
+              - separator [ref=e687]
+            - menu "Top Explainers Menu" [ref=e688]:
+              - list [ref=e689]:
+                - listitem [ref=e690]:
+                  - link "How Do Airtags Work?" [ref=e691] [cursor=pointer]:
+                    - /url: /how-to/apple-airtag-tips
+                - listitem [ref=e692]:
+                  - link "How Does Starlink Work?" [ref=e693] [cursor=pointer]:
+                    - /url: /explainers/what-is-starlink-spacex-satellite-internet-service-explained
+                - listitem [ref=e694]:
+                  - link "How to Organize Tax Documents" [ref=e695] [cursor=pointer]:
+                    - /url: /explainers/how-to-organize-tax-documents
+                - listitem [ref=e696]:
+                  - link "How to Set Up a VPN" [ref=e697] [cursor=pointer]:
+                    - /url: /how-to/how-to-set-up-and-use-a-vpn
+              - list [ref=e698]:
+                - listitem [ref=e699]:
+                  - link "How to Unblock Netflix With a VPN" [ref=e700] [cursor=pointer]:
+                    - /url: /how-to/how-to-unblock-netflix-with-a-vpn
+                - listitem [ref=e701]:
+                  - link "Is Google Password Manager Safe?" [ref=e702] [cursor=pointer]:
+                    - /url: /how-to/how-to-master-google-password-manager
+                - listitem [ref=e703]:
+                  - link "What Is a Proxy Server?" [ref=e704] [cursor=pointer]:
+                    - /url: /explainers/what-is-a-proxy-server-and-do-you-need-one
+              - list [ref=e705]:
+                - listitem [ref=e706]:
+                  - link "What Is Agentic AI?" [ref=e707] [cursor=pointer]:
+                    - /url: /explainers/what-is-agentic-ai-white-collar-robots-are-here-for-better-or-worse
+                - listitem [ref=e708]:
+                  - link "What Is an AI PC?" [ref=e709] [cursor=pointer]:
+                    - /url: /explainers/what-is-an-ai-pc
+                - listitem [ref=e710]:
+                  - link "What Is an eSim Card?" [ref=e711] [cursor=pointer]:
+                    - /url: /explainers/what-is-an-esim-card
+                - listitem [ref=e712]:
+                  - link "What Is Discord?" [ref=e713] [cursor=pointer]:
+                    - /url: /explainers/what-is-discord-and-how-do-you-use-it
+              - list [ref=e714]:
+                - listitem [ref=e715]:
+                  - link "What Is Microsoft Copilot?" [ref=e716] [cursor=pointer]:
+                    - /url: /explainers/what-is-microsoft-copilot
+                - listitem [ref=e717]:
+                  - link "What Is the Best Browser?" [ref=e718] [cursor=pointer]:
+                    - /url: /picks/chrome-edge-firefox-opera-or-safari-which-browser-is-best
+                - listitem [ref=e719]:
+                  - link "What Is USB-C?" [ref=e720] [cursor=pointer]:
+                    - /url: /how-to/what-is-usb-c-an-explainer
+                - listitem [ref=e721]:
+                  - link "What Is Wi-Fi 6E?" [ref=e722] [cursor=pointer]:
+                    - /url: /news/what-is-wi-fi-6e
+              - list [ref=e723]:
+                - listitem [ref=e724]:
+                  - link "What Is Wi-Fi 7?" [ref=e725] [cursor=pointer]:
+                    - /url: /how-to/wi-fi-7-explained-everything-to-know-about-tomorrows-fastest-wireless-spec
+                - listitem [ref=e726]:
+                  - link "What To Stream This Weekend" [ref=e727] [cursor=pointer]:
+                    - /url: /news/what-to-watch-this-weekend
+                - listitem [ref=e728]:
+                  - link "Why You Need a VPN" [ref=e729] [cursor=pointer]:
+                    - /url: /how-to/what-is-a-vpn-and-why-you-need-one
+          - region "Popular Brands Links" [ref=e730]:
+            - link "Popular Brands" [ref=e731] [cursor=pointer]:
+              - /url: /brands
+              - heading "Popular Brands" [level=3] [ref=e732]
+              - separator [ref=e733]
+            - menu "Popular Brands Menu" [ref=e734]:
+              - list [ref=e735]:
+                - listitem [ref=e736]:
+                  - link "Acer" [ref=e737] [cursor=pointer]:
+                    - /url: /brands/acer
+                - listitem [ref=e738]:
+                  - link "Adobe" [ref=e739] [cursor=pointer]:
+                    - /url: /brands/adobe
+                - listitem [ref=e740]:
+                  - link "AMD" [ref=e741] [cursor=pointer]:
+                    - /url: /brands/amd
+                - listitem [ref=e742]:
+                  - link "Apple" [ref=e743] [cursor=pointer]:
+                    - /url: /brands/apple
+                - listitem [ref=e744]:
+                  - link "Asus" [ref=e745] [cursor=pointer]:
+                    - /url: /brands/asus
+                - listitem [ref=e746]:
+                  - link "Bitdefender" [ref=e747] [cursor=pointer]:
+                    - /url: /brands/bitdefender
+              - list [ref=e748]:
+                - listitem [ref=e749]:
+                  - link "Dell" [ref=e750] [cursor=pointer]:
+                    - /url: /brands/dell
+                - listitem [ref=e751]:
+                  - link "Facebook" [ref=e752] [cursor=pointer]:
+                    - /url: /brands/facebook
+                - listitem [ref=e753]:
+                  - link "Google" [ref=e754] [cursor=pointer]:
+                    - /url: /brands/google
+                - listitem [ref=e755]:
+                  - link "HP" [ref=e756] [cursor=pointer]:
+                    - /url: /brands/hp
+                - listitem [ref=e757]:
+                  - link "Instagram" [ref=e758] [cursor=pointer]:
+                    - /url: /brands/instagram
+                - listitem [ref=e759]:
+                  - link "Intel" [ref=e760] [cursor=pointer]:
+                    - /url: /brands/intel
+              - list [ref=e761]:
+                - listitem [ref=e762]:
+                  - link "Lenovo" [ref=e763] [cursor=pointer]:
+                    - /url: /brands/lenovo
+                - listitem [ref=e764]:
+                  - link "LG" [ref=e765] [cursor=pointer]:
+                    - /url: /brands/lg
+                - listitem [ref=e766]:
+                  - link "Microsoft" [ref=e767] [cursor=pointer]:
+                    - /url: /brands/microsoft
+                - listitem [ref=e768]:
+                  - link "Motorola" [ref=e769] [cursor=pointer]:
+                    - /url: /brands/motorola
+                - listitem [ref=e770]:
+                  - link "MSI" [ref=e771] [cursor=pointer]:
+                    - /url: /brands/msi
+                - listitem [ref=e772]:
+                  - link "Netflix" [ref=e773] [cursor=pointer]:
+                    - /url: /brands/netflix
+              - list [ref=e774]:
+                - listitem [ref=e775]:
+                  - link "NordVPN" [ref=e776] [cursor=pointer]:
+                    - /url: /brands/nordvpn
+                - listitem [ref=e777]:
+                  - link "Nvidia" [ref=e778] [cursor=pointer]:
+                    - /url: /brands/nvidia
+                - listitem [ref=e779]:
+                  - link "OpenAI" [ref=e780] [cursor=pointer]:
+                    - /url: /brands/openai
+                - listitem [ref=e781]:
+                  - link "Qualcomm" [ref=e782] [cursor=pointer]:
+                    - /url: /brands/qualcomm
+                - listitem [ref=e783]:
+                  - link "Samsung" [ref=e784] [cursor=pointer]:
+                    - /url: /brands/samsung
+                - listitem [ref=e785]:
+                  - link "Sony" [ref=e786] [cursor=pointer]:
+                    - /url: /brands/sony
+              - list [ref=e787]:
+                - listitem [ref=e788]:
+                  - link "SpaceX" [ref=e789] [cursor=pointer]:
+                    - /url: /brands/spacex
+                - listitem [ref=e790]:
+                  - link "Tesla" [ref=e791] [cursor=pointer]:
+                    - /url: /brands/tesla
+                - listitem [ref=e792]:
+                  - link "X/Twitter" [ref=e793] [cursor=pointer]:
+                    - /url: /brands/twitter
+          - generic [ref=e794]:
+            - region "Series Links" [ref=e795]:
+              - link "Series" [ref=e796] [cursor=pointer]:
+                - /url: /series
+                - heading "Series" [level=3] [ref=e797]
+                - separator [ref=e798]
+              - menu "Series Menu" [ref=e799]:
+                - list [ref=e800]:
+                  - listitem [ref=e801]:
+                    - link "All About AI" [ref=e802] [cursor=pointer]:
+                      - /url: /series/all-about-artificial-intelligence
+                  - listitem [ref=e803]:
+                    - link "Android" [ref=e804] [cursor=pointer]:
+                      - /url: /series/android
+                  - listitem [ref=e805]:
+                    - link "Apple" [ref=e806] [cursor=pointer]:
+                      - /url: /series/apple
+                  - listitem [ref=e807]:
+                    - link "Back to School Tech" [ref=e808] [cursor=pointer]:
+                      - /url: /series/back-to-school-tech
+                  - listitem [ref=e809]:
+                    - link "Best ISPs" [ref=e810] [cursor=pointer]:
+                      - /url: /series/fastest-isps
+                  - listitem [ref=e811]:
+                    - link "Connected Traveler" [ref=e812] [cursor=pointer]:
+                      - /url: /series/connected-traveler
+                  - listitem [ref=e813]:
+                    - link "Get Organized" [ref=e814] [cursor=pointer]:
+                      - /url: /series/get-organized
+                - list [ref=e815]:
+                  - listitem [ref=e816]:
+                    - link "Holiday Gift Guide" [ref=e817] [cursor=pointer]:
+                      - /url: /series/holiday-gift-guide
+                  - listitem [ref=e818]:
+                    - link "NextCar" [ref=e819] [cursor=pointer]:
+                      - /url: /series/nextcar
+                  - listitem [ref=e820]:
+                    - link "Readers' Choice" [ref=e821] [cursor=pointer]:
+                      - /url: /series/readers-choice
+                  - listitem [ref=e822]:
+                    - link "Rigged Up" [ref=e823] [cursor=pointer]:
+                      - /url: /series/rigged-up
+                  - listitem [ref=e824]:
+                    - link "SecurityWatch" [ref=e825] [cursor=pointer]:
+                      - /url: /series/securitywatch
+                  - listitem [ref=e826]:
+                    - link "Weekend Project" [ref=e827] [cursor=pointer]:
+                      - /url: /series/weekend-project
+                  - listitem [ref=e828]:
+                    - link "Windows 11" [ref=e829] [cursor=pointer]:
+                      - /url: /series/windows-11
+            - region "Events Links" [ref=e830]:
+              - link "Events" [ref=e831] [cursor=pointer]:
+                - /url: /events
+                - heading "Events" [level=3] [ref=e832]
+                - separator [ref=e833]
+              - menu "Events Menu" [ref=e834]:
+                - list [ref=e835]:
+                  - listitem [ref=e836]:
+                    - link "Amazon Prime Day" [ref=e837] [cursor=pointer]:
+                      - /url: /events/amazon-prime-day
+                  - listitem [ref=e838]:
+                    - link "Apple WWDC" [ref=e839] [cursor=pointer]:
+                      - /url: /events/apple-wwdc
+                  - listitem [ref=e840]:
+                    - link "Black Friday" [ref=e841] [cursor=pointer]:
+                      - /url: /events/black-friday
+                  - listitem [ref=e842]:
+                    - link "Black Hat" [ref=e843] [cursor=pointer]:
+                      - /url: /events/black-hat
+                  - listitem [ref=e844]:
+                    - link "CES" [ref=e845] [cursor=pointer]:
+                      - /url: /events/ces
+                  - listitem [ref=e846]:
+                    - link "Computex" [ref=e847] [cursor=pointer]:
+                      - /url: /events/computex
+                - list [ref=e848]:
+                  - listitem [ref=e849]:
+                    - link "Cyber Monday" [ref=e850] [cursor=pointer]:
+                      - /url: /events/cyber-monday
+                  - listitem [ref=e851]:
+                    - link "IFA" [ref=e852] [cursor=pointer]:
+                      - /url: /events/ifa
+                  - listitem [ref=e853]:
+                    - link "Mobile World Congress" [ref=e854] [cursor=pointer]:
+                      - /url: /events/mwc
+                  - listitem [ref=e855]:
+                    - link "RSAC" [ref=e856] [cursor=pointer]:
+                      - /url: /events/rsac
+                  - listitem [ref=e857]:
+                    - link "Samsung Unpacked" [ref=e858] [cursor=pointer]:
+                      - /url: /events/samsung-unpacked
+      - generic [ref=e860]:
+        - navigation "Footer Main Menu" [ref=e861]:
+          - list [ref=e862]:
+            - listitem [ref=e863]:
+              - link "PCMag Reviews" [ref=e864] [cursor=pointer]:
+                - /url: https://www.pcmag.com/reviews
+                - text: Reviews
+            - listitem [ref=e865]:
+              - link "PCMag Best Products" [ref=e866] [cursor=pointer]:
+                - /url: https://www.pcmag.com/picks
+                - text: Best Products
+            - listitem [ref=e867]:
+              - link "PCMag Categories" [ref=e868] [cursor=pointer]:
+                - /url: https://www.pcmag.com/categories
+                - text: Categories
+            - listitem [ref=e869]:
+              - link "PCMag Brands" [ref=e870] [cursor=pointer]:
+                - /url: https://www.pcmag.com/brands
+                - text: Brands
+            - listitem [ref=e871]:
+              - link "PCMag Events" [ref=e872] [cursor=pointer]:
+                - /url: https://www.pcmag.com/events
+                - text: Events
+            - listitem [ref=e873]:
+              - link "PCMag Series" [ref=e874] [cursor=pointer]:
+                - /url: https://www.pcmag.com/series
+                - text: Series
+            - listitem [ref=e875]:
+              - link "Newsletters" [ref=e876] [cursor=pointer]:
+                - /url: https://www.pcmag.com/newsletter_manage
+            - listitem [ref=e877]:
+              - link "PCMag Encyclopedia" [ref=e878] [cursor=pointer]:
+                - /url: https://www.pcmag.com/encyclopedia
+                - text: Encyclopedia
+            - listitem [ref=e879]:
+              - link "PCMag Sitemap" [ref=e880] [cursor=pointer]:
+                - /url: https://www.pcmag.com/sitemap
+                - text: Sitemap
+          - list [ref=e881]:
+            - listitem [ref=e882]:
+              - link "Learn More About PCMag" [ref=e883] [cursor=pointer]:
+                - /url: https://www.pcmag.com/about
+                - text: About PCMag
+            - listitem [ref=e884]:
+              - link "PCMag Careers" [ref=e885] [cursor=pointer]:
+                - /url: https://www.j2global.com/careers/
+                - text: Careers
+            - listitem [ref=e886]:
+              - link "Contact PCMag" [ref=e887] [cursor=pointer]:
+                - /url: https://www.pcmag.com/about/contact-pcmag
+                - text: Contact Us
+            - listitem [ref=e888]:
+              - link "PCMag Press Center" [ref=e889] [cursor=pointer]:
+                - /url: https://www.pcmag.com/press
+                - text: Press Center
+        - navigation "Ziff Davis Brands" [ref=e890]:
+          - link "Ziff Davis Logo" [ref=e892] [cursor=pointer]:
+            - /url: https://www.ziffdavis.com
+            - img [ref=e893]
+          - list [ref=e913]:
+            - listitem [ref=e914]:
+              - link "CNET Logo" [ref=e915] [cursor=pointer]:
+                - /url: https://www.cnet.com
+                - img [ref=e916]
+            - listitem [ref=e921]:
+              - link "ZDNET Logo" [ref=e922] [cursor=pointer]:
+                - /url: https://www.zdnet.com
+                - img [ref=e923]
+            - listitem [ref=e929]:
+              - link "Mashable Logo" [ref=e930] [cursor=pointer]:
+                - /url: https://www.mashable.com
+                - img [ref=e931]
+            - listitem [ref=e933]:
+              - link "Lifehacker Logo" [ref=e934] [cursor=pointer]:
+                - /url: https://www.lifehacker.com
+                - img [ref=e935]
+            - listitem [ref=e941]:
+              - link "ExtremeTech Logo" [ref=e942] [cursor=pointer]:
+                - /url: https://www.extremetech.com
+                - img [ref=e943]
+            - listitem [ref=e948]:
+              - link "IGN Logo" [ref=e949] [cursor=pointer]:
+                - /url: https://www.ign.com
+                - img [ref=e950]
+            - listitem [ref=e953]:
+              - link "Speedtest Logo" [ref=e954] [cursor=pointer]:
+                - /url: https://www.speedtest.net
+                - img [ref=e955]
+        - region "Ziff Davis Copyright & Company Info" [ref=e961]:
+          - paragraph [ref=e962]: © 1996-2026 Ziff Davis, LLC., a Ziff Davis company. All Rights Reserved.
+          - paragraph [ref=e963]: PCMag, PCMag.com and PC Magazine are among the federally registered trademarks of Ziff Davis and may not be used by third parties without explicit permission. The display of third-party trademarks and trade names on this site does not necessarily indicate any affiliation or the endorsement of PCMag. If you click an affiliate link and buy a product or service, we may be paid a fee by that merchant.
+          - navigation "Ziff Davis Info Links" [ref=e964]:
+            - list [ref=e965]:
+              - listitem [ref=e966]:
+                - link "Find out more about Ziff Davis" [ref=e967] [cursor=pointer]:
+                  - /url: https://www.ziffdavis.com/about
+                  - text: About Ziff Davis
+              - listitem [ref=e968]:
+                - link "View our Privacy Policy" [ref=e969] [cursor=pointer]:
+                  - /url: https://www.ziffdavis.com/ztg-privacy-policy
+                  - text: Privacy Policy
+              - listitem [ref=e970]:
+                - link "View our Terms of Use" [ref=e971] [cursor=pointer]:
+                  - /url: https://www.ziffdavis.com/about/terms
+                  - text: Terms of Use
+              - listitem [ref=e972]:
+                - link "Advertise" [ref=e973] [cursor=pointer]:
+                  - /url: https://www.ziffmedia.com#contact
+              - listitem [ref=e974]:
+                - link "View the Ziff Davis Accessibility Policy" [ref=e975] [cursor=pointer]:
+                  - /url: https://www.ziffdavis.com/accessibility
+                  - text: Accessibility
+              - listitem [ref=e976]:
+                - link "Do Not Sell My Personal Information" [ref=e977] [cursor=pointer]:
+                  - /url: https://dsar.pcmag.com
+            - list [ref=e978]:
+              - listitem [ref=e979]:
+                - button "AdChoices image pixel AdChoices" [ref=e980] [cursor=pointer]:
+                  - img "AdChoices image pixel" [ref=e981]
+                  - text: AdChoices
+              - listitem [ref=e982]:
+                - link "TRUSTe Privacy Certification" [ref=e983] [cursor=pointer]:
+                  - /url: //privacy.truste.com/privacy-seal/validation?rid=ce211316-dfd0-4abb-8bfb-9cb70de1e37c
+                  - img "TRUSTe Logo" [ref=e984]
+              - listitem [ref=e985]:
+                - link "BBB Business Review" [ref=e986] [cursor=pointer]:
+                  - /url: https://www.bbb.org/us/ny/new-york/profile/digital-media/ziff-davis-llc-0121-531/#sealclick
+                  - img "Better Business Bureau (BBB) Logo" [ref=e987]
+  - img [ref=e989] [cursor=pointer]
+  - img "Transparent audience pixel"
+  - img "Transparent audience pixel"
+  - img "Transparent audience pixel" [ref=e1028]
+  - img "Transparent audience pixel"
+  - img "Transparent audience pixel" [ref=e1029]
+  - img "Transparent audience pixel" [ref=e1030]
+  - img "Transparent audience pixel" [ref=e1031]

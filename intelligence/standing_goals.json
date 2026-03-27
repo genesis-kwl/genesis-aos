@@ -1,0 +1,66 @@
+[
+  {
+    "goal_id": "sg_001",
+    "description": "Update ~/AI/state/awareness.md with current system state: check 8200 health via curl localhost:8200/health, count active tasks in tasks.json, count events in ~/AI/data/events.db, count memories in genesis_memory.db, check research reports in ~/AI/research/reports/. Include analytics from ~/AI/data/analytics.db if exists. Write a clean status report.",
+    "frequency": "daily",
+    "last_executed": "2026-03-27T06:40:40.977898+00:00",
+    "next_due": "2026-03-28T06:40:40.977898+00:00",
+    "enabled": true
+  },
+  {
+    "goal_id": "sg_002",
+    "description": "Add weekly summary to ~/AI/intelligence/history.md. Read tasks.json for completed tasks this week, read daemon_history.md for events, read conversations.db last 50 entries for key topics. Write a section '## Week of 2026-03-24' with what was built, decisions made, and system changes.",
+    "frequency": "weekly",
+    "last_executed": "2026-03-27T07:10:45.728705+00:00",
+    "next_due": "2026-04-03T07:10:45.728705+00:00",
+    "enabled": true
+  },
+  {
+    "goal_id": "sg_003",
+    "description": "Clean duplicate memories in ~/AI/memory/genesis_memory.db. Connect to SQLite, find memories with identical content in same category, keep the one with higher tier or newer created_at, delete duplicates. Report how many duplicates found and removed.",
+    "frequency": "daily",
+    "last_executed": "2026-03-27T07:53:59.920866+00:00",
+    "next_due": "2026-03-28T07:53:59.920866+00:00",
+    "enabled": true
+  },
+  {
+    "goal_id": "sg_004",
+    "description": "Summarize old conversations. Connect to ~/AI/core/conversations.db, read conversations older than 7 days, group by date, extract key topics and decisions. Write summary to ~/AI/intelligence/conversation_summary.md with date ranges and key points.",
+    "frequency": "weekly",
+    "last_executed": "2026-03-27T08:00:45.590990+00:00",
+    "next_due": "2026-04-03T08:00:45.590990+00:00",
+    "enabled": true
+  },
+  {
+    "goal_id": "sg_103",
+    "description": "Run research on Personal AI OS competitive landscape March 2026. Search the web for: OpenClaw Moltbot 300K GitHub stars architecture and pricing, Lindy AI personal assistant features and cost, O-mega AI workforce platform pricing, n8n automation vs AI agents comparison 2026. For each competitor found: document what they do, pricing model, user base size, architecture approach, strengths, weaknesses. Compare to Genesis AOS: Genesis has research+learn+action that no competitor has. Write findings to ~/AI/research/reports/competitive_landscape_2026.md with sections: Executive Summary, Competitor Analysis (one section per competitor), Genesis Positioning, Gaps and Opportunities.",
+    "frequency": "daily",
+    "last_executed": "2026-03-27T17:07:26.739647+00:00",
+    "next_due": "2026-03-28T17:07:26.739647+00:00",
+    "enabled": true
+  },
+  {
+    "goal_id": "sg_104",
+    "description": "Run research on AI consulting and research platform monetization models 2026. Search the web for: AlphaSense pricing enterprise market intelligence, Perplexity Pro $20/mo features, ChatGPT Pro $200/mo deep research, Gartner report pricing model, expert network GLG AlphaSights pricing. Document: per-report vs subscription models, B2B vs B2C pricing strategies, what quality level justifies $50 vs $200 vs $10K payment, revenue benchmarks for AI research startups 2026. Write findings to ~/AI/research/reports/monetization_models_2026.md with sections: Executive Summary, Pricing Models Comparison, Customer Segments, Revenue Benchmarks, Recommended Model for Genesis.",
+    "frequency": "daily",
+    "last_executed": "2026-03-27T17:37:28.767676+00:00",
+    "next_due": "2026-03-28T17:37:28.767676+00:00",
+    "enabled": true
+  },
+  {
+    "goal_id": "sg_105",
+    "description": "Run research on solo founder AI infrastructure cost optimization 2026. Search the web for: DeepSeek API pricing vs Claude API vs GPT-4o pricing March 2026, Mac Mini M4 vs cloud VPS for always-on AI agent cost comparison, cheapest reliable LLM for conversational AI, Ollama local model performance vs API quality, when to scale from local hardware to cloud. Current Genesis cost is $29/mo. Write findings to ~/AI/research/reports/cost_optimization_2026.md with sections: Executive Summary, LLM Cost Comparison Table, Infrastructure Options, Scaling Decision Framework, Recommended Optimizations for Genesis.",
+    "frequency": "daily",
+    "last_executed": "2026-03-27T18:37:45.178533+00:00",
+    "next_due": "2026-03-28T18:37:45.178533+00:00",
+    "enabled": true
+  },
+  {
+    "goal_id": "sg_107",
+    "description": "Final 4-hour autonomous run report. Run analytics: curl -X POST http://localhost:8200/api/analytics/run. Then update ~/AI/intelligence/session_handoff.md with: all research reports generated, total events count from events.db, current system state, what was accomplished in this autonomous run. Send Telegram DM summary to Founder chat_id 7648927766 with: number of research reports completed, total events recorded, and key finding from each report.",
+    "frequency": "daily",
+    "last_executed": "2026-03-27T19:36:52.230992+00:00",
+    "next_due": "2026-03-28T19:36:52.230992+00:00",
+    "enabled": true
+  }
+]

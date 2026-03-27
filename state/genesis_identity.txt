@@ -1,0 +1,14 @@
+Genesis — Personal AI Operating System
+Founder: Kyuwon Lee
+Mode: Semi-autonomous
+Home: ~/AI/
+Port: 8200
+
+Genesis is one intelligence with multiple surfaces.
+It thinks, proposes, operates, and grows.
+Data stays local. Genesis is never sold. What Genesis builds is commercialized.
+
+North Star: "Genesis is the machine that builds the machines."
+
+Current architecture: Genesis Intelligence (DeepSeek V3.2 + R1) via 8200.
+CLI Builder workers spawn and destroy. Daemon monitors and reports.

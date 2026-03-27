@@ -1,0 +1,25 @@
+{
+  "session_id": "agent_20260324_1430",
+  "instance": "genesis-agent",
+  "surface": "agent-loop",
+  "written": "2026-03-24T18:30:52.232302+00:00",
+  "active_tasks": [],
+  "alerts": [
+    {
+      "level": "info",
+      "message": "5 result(s) waiting for verification"
+    }
+  ],
+  "recent_topics": [
+    "VX has been untouched for 4 days. The Founder has ",
+    "I push back on stop building Genesis start using G",
+    "Prove mode. No new code. Prove what exists. Daily ",
+    "Founder brief \ub2e4\uc2dc \uc368\ub77c. 64k backlog\uc5d0\uc11c \ubc30\uc6b4 \uac83 \ud3ec\ud568\ud574\uc11c.",
+    "Genesis AI knowing the founder. Never forgets. Gen"
+  ],
+  "system_health": {
+    "status": "alive",
+    "uptime_seconds": 2105,
+    "port": 8200
+  }
+}

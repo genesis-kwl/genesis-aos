@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Genesis AOS — X-Ray</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap');
+:root{
+  --bg:#faf8f4;--card:#fff;--text:#2c2c2a;--muted:#73726c;--hint:#9c9a92;--border:rgba(0,0,0,.07);
+  --ok:#2e7d32;--ok-bg:#e8f5e9;--ok-border:#a5d6a7;
+  --warn:#f57f17;--warn-bg:#fff8e1;--warn-border:#ffe082;
+  --err:#c62828;--err-bg:#fce4ec;--err-border:#f48fb1;
+  --off:#9e9e9e;--off-bg:#f5f5f5;--off-border:#e0e0e0;
+  --blue:#1565c0;--blue-bg:#e3f2fd;
+  --purple:#6a1b9a;--purple-bg:#ede7f6;
+  --r:14px;--rs:8px;
+  --ease:all .3s cubic-bezier(.4,0,.2,1);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'IBM Plex Sans',-apple-system,sans-serif;background:var(--bg);color:var(--text);min-height:100vh;font-size:14px}
+
+.bar{padding:14px 24px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--border);background:var(--card);position:sticky;top:0;z-index:50}
+.bar h1{font-size:16px;font-weight:500}
+.bar h1 span{color:var(--muted);font-weight:300}
+.live{display:flex;align-items:center;gap:10px;font-size:14px;font-family:'IBM Plex Mono',monospace;color:var(--muted)}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--ok);animation:b 2s ease-in-out infinite}
+.dot.dead{background:var(--err);animation:none}
+@keyframes b{0%,100%{opacity:1}50%{opacity:.3}}
+
+.bc{padding:10px 24px;font-size:14px;color:var(--hint);display:flex;gap:6px;align-items:center}
+.bc span{cursor:pointer;transition:color .2s}.bc span:hover{color:var(--ok)}.bc .s{cursor:default}
+
+.w{max-width:740px;margin:0 auto;padding:20px 24px 60px}
+
+/* ═══ ALERTS BAR ═══ */
+.alerts{margin-bottom:16px}
+.alert-item{display:flex;align-items:center;gap:8px;padding:8px 14px;border-radius:var(--rs);font-size:14px;margin-bottom:6px;animation:fadeIn .3s ease}
+.alert-item.err{background:var(--err-bg);border:1px solid var(--err-border);color:var(--err)}
+.alert-item.warn{background:var(--warn-bg);border:1px solid var(--warn-border);color:var(--warn)}
+.alert-item .a-dot{width:6px;height:6px;border-radius:50%;flex-shrink:0}
+.alert-item.err .a-dot{background:var(--err)}.alert-item.warn .a-dot{background:var(--warn)}
+@keyframes fadeIn{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:translateY(0)}}
+
+/* ═══ BIRD VIEW ═══ */
+.bird{display:flex;flex-direction:column;align-items:center;gap:0}
+.layer{width:100%;border-radius:var(--r);padding:16px 18px;cursor:pointer;transition:var(--ease);position:relative;margin-bottom:14px;border:1.5px solid}
+.layer:hover{transform:translateY(-2px);box-shadow:0 4px 16px rgba(0,0,0,.08)}
+.lt{font-size:14px;font-weight:500;text-align:center;margin-bottom:2px}
+.ls{font-size:14px;text-align:center;margin-bottom:10px}
+.chips{display:flex;flex-wrap:wrap;gap:5px;justify-content:center}
+.chip{border-radius:var(--rs);padding:5px 10px;font-size:14px;font-weight:500;border:1px solid;transition:var(--ease);position:relative}
+.chip .sub{font-size:14px;font-weight:400;display:block;margin-top:1px;font-family:'IBM Plex Mono',monospace}
+
+/* Chip health colors */
+.chip.ok{background:var(--ok-bg);border-color:var(--ok-border);color:var(--ok)}
+.chip.warn{background:var(--warn-bg);border-color:var(--warn-border);color:var(--warn)}
+.chip.err{background:var(--err-bg);border-color:var(--err-border);color:var(--err)}
+.chip.off{background:var(--off-bg);border-color:var(--off-border);color:var(--off)}
+.chip.blue{background:var(--blue-bg);border-color:#90caf9;color:var(--blue)}
+
+/* Layer colors */
+.layer.ok-l{background:var(--ok-bg);border-color:var(--ok-border)}.layer.ok-l .lt{color:var(--ok)}
+.layer.warn-l{background:var(--warn-bg);border-color:var(--warn-border)}.layer.warn-l .lt{color:var(--warn)}
+.layer.err-l{background:var(--err-bg);border-color:var(--err-border)}.layer.err-l .lt{color:var(--err)}
+.layer.off-l{background:var(--off-bg);border-color:var(--off-border)}.layer.off-l .lt{color:var(--off)}
+
+/* Health badge */
+.hb{position:absolute;top:10px;right:12px;font-size:14px;font-family:'IBM Plex Mono',monospace;padding:2px 8px;border-radius:10px}
+.hb.ok{background:var(--ok-bg);color:var(--ok)}
+.hb.warn{background:var(--warn-bg);color:var(--warn)}
+.hb.err{background:var(--err-bg);color:var(--err)}
+.hb.off{background:var(--off-bg);color:var(--off)}
+
+.conn{width:2px;height:16px;background:var(--border);margin:0 auto}
+
+/* Progress bar in layer */
+.progress{height:3px;background:var(--border);border-radius:2px;margin-top:10px;overflow:hidden}
+.progress-fill{height:100%;border-radius:2px;transition:width .5s ease}
+.progress-fill.ok{background:var(--ok)}.progress-fill.warn{background:var(--warn)}.progress-fill.err{background:var(--err)}
+.progress-label{font-size:14px;font-family:'IBM Plex Mono',monospace;color:var(--hint);text-align:right;margin-top:2px}
+
+/* ═══ DETAIL ═══ */
+.det{display:none}.det.on{display:block;animation:fadeIn .25s ease}
+.dh{margin-bottom:14px}.dh h2{font-size:17px;font-weight:500}.dh p{font-size:14px;color:var(--muted);margin-top:2px}
+.back{display:inline-flex;align-items:center;gap:5px;font-size:14px;color:var(--muted);cursor:pointer;padding:5px 10px;border-radius:var(--rs);border:1px solid var(--border);background:var(--card);margin-bottom:12px;transition:var(--ease)}
+.back:hover{border-color:var(--ok);color:var(--ok)}
+
+/* Issues panel */
+.issues{background:var(--err-bg);border:1px solid var(--err-border);border-radius:var(--r);padding:14px 16px;margin-bottom:12px}
+.issues h3{font-size:14px;font-weight:500;color:var(--err);margin-bottom:8px;display:flex;align-items:center;gap:6px}
+.issue{font-size:14px;padding:4px 0;border-bottom:1px solid rgba(198,40,40,.1);color:#8e2424;display:flex;align-items:flex-start;gap:6px}
+.issue:last-child{border-bottom:none}
+.issue::before{content:'⚠';font-size:14px;flex-shrink:0;margin-top:1px}
+
+/* Roadmap */
+.roadmap{background:var(--card);border:1px solid var(--border);border-radius:var(--r);padding:14px 16px;margin-bottom:12px;box-shadow:0 1px 4px rgba(0,0,0,.04)}
+.roadmap h3{font-size:14px;font-weight:500;margin-bottom:8px;color:var(--muted)}
+.rm-item{display:flex;align-items:center;gap:8px;padding:5px 0;font-size:14px;border-bottom:1px solid var(--border)}
+.rm-item:last-child{border-bottom:none}
+.rm-dot{width:8px;height:8px;border-radius:50%;flex-shrink:0}
+.rm-dot.done{background:var(--ok)}.rm-dot.wip{background:var(--warn)}.rm-dot.todo{background:var(--off)}
+.rm-label{flex:1}.rm-status{font-family:'IBM Plex Mono',monospace;font-size:14px;padding:1px 6px;border-radius:6px}
+.rm-status.done{background:var(--ok-bg);color:var(--ok)}
+.rm-status.wip{background:var(--warn-bg);color:var(--warn)}
+.rm-status.todo{background:var(--off-bg);color:var(--off)}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:var(--r);padding:14px 16px;transition:var(--ease);box-shadow:0 1px 4px rgba(0,0,0,.04);cursor:pointer;position:relative}
+.card:hover{box-shadow:0 4px 14px rgba(0,0,0,.06);transform:translateY(-1px)}
+.card h3{font-size:14px;font-weight:500;margin-bottom:4px;display:flex;align-items:center;gap:6px}
+.card .p{font-family:'IBM Plex Mono',monospace;font-size:14px;color:var(--hint);margin-bottom:6px;word-break:break-all}
+.row{display:flex;justify-content:space-between;padding:2px 0;font-size:14px}
+.row .k{color:var(--muted)}.row .v{font-family:'IBM Plex Mono',monospace;font-weight:500}
+.row .v.ok{color:var(--ok)}.row .v.warn{color:var(--warn)}.row .v.err{color:var(--err)}
+.tag{font-size:14px;padding:1px 6px;border-radius:6px;font-family:'IBM Plex Mono',monospace;font-weight:500}
+
+/* Health indicator on card */
+.card::before{content:'';position:absolute;left:0;top:0;bottom:0;width:3px;border-radius:var(--r) 0 0 var(--r)}
+.card.c-ok::before{background:var(--ok)}.card.c-warn::before{background:var(--warn)}.card.c-err::before{background:var(--err)}.card.c-off::before{background:var(--off)}
+
+/* Deep view */
+.dp{display:none}.dp.on{display:block;animation:fadeIn .25s ease}
+.sec{background:var(--card);border:1px solid var(--border);border-radius:var(--r);padding:14px 16px;margin-bottom:10px;box-shadow:0 1px 4px rgba(0,0,0,.04)}
+.sec h3{font-size:14px;font-weight:500;margin-bottom:8px;display:flex;align-items:center;gap:6px}
+.livedot{display:inline-flex;align-items:center;gap:3px;font-size:14px;font-family:'IBM Plex Mono',monospace;color:var(--ok);text-transform:uppercase;letter-spacing:.04em}
+.livedot::before{content:'';width:5px;height:5px;border-radius:50%;background:var(--ok);animation:b 2s ease-in-out infinite}
+.log{font-family:'IBM Plex Mono',monospace;font-size:14px;padding:3px 0;border-bottom:1px solid var(--border);color:var(--muted);display:flex;gap:8px}
+.log:last-child{border-bottom:none}
+.log .t{color:var(--hint);min-width:65px}.log .r{font-weight:500;min-width:50px}
+.log .r.founder{color:var(--warn)}.log .r.genesis{color:var(--ok)}
+.tr{padding:5px 0;border-bottom:1px solid var(--border);display:flex;align-items:center;gap:8px;font-size:14px}
+.tr:last-child{border-bottom:none}
+.st{width:7px;height:7px;border-radius:50%;flex-shrink:0}
+.st.done{background:var(--ok)}.st.dispatched,.st.queued{background:var(--warn)}.st.in_progress{background:var(--blue)}.st.timeout,.st.failed{background:var(--err)}
+.ti{font-family:'IBM Plex Mono',monospace;color:var(--hint);min-width:105px;font-size:14px}
+
+.foot{text-align:center;padding:14px;font-size:14px;color:var(--hint);font-family:'IBM Plex Mono',monospace;border-top:1px solid var(--border)}
+</style>
+</head>
+<body>
+<div class="bar">
+  <h1>Genesis AOS <span>— X-Ray</span></h1>
+  <div class="live"><div class="dot" id="hd"></div><span id="ht">...</span><span>|</span><span id="ut">—</span></div>
+</div>
+<div class="bc" id="bc"><span onclick="goBird()">Genesis AOS</span></div>
+<div class="w">
+  <div class="alerts" id="alerts"></div>
+  <div class="bird" id="bv"></div>
+  <div class="det" id="dv"><div class="back" onclick="goBird()">← overview</div><div id="dc"></div></div>
+  <div class="dp" id="dpv"><div class="back" id="dpb">← back</div><div id="dpc"></div></div>
+</div>
+<div class="foot">Genesis AOS X-Ray — polls localhost:8200 every 5s — <span id="last-poll">—</span></div>
+
+<script>
+const A='http://localhost:8200';
+let S={h:null,w:null,t:null,c:null,ctx:null};
+let view='bird',curLayer=null;
+
+async function f(p){try{const r=await fetch(A+p,{signal:AbortSignal.timeout(3000)});return await r.json()}catch{return null}}
+
+async function poll(){
+  const[h,w,t,c,ctx]=await Promise.all([f('/health'),f('/api/workers'),f('/api/tasks'),f('/api/conversations/recent?n=20&surface=telegram'),f('/api/context')]);
+  S={h,w,t,c,ctx};
+  document.getElementById('last-poll').textContent=new Date().toLocaleTimeString();
+  updHeader();
+  updAlerts();
+  if(view==='bird')renderBird();
+  if(view==='detail')renderDetail(curLayer);
+}
+
+function updHeader(){
+  const h=S.h,dot=document.getElementById('hd'),ht=document.getElementById('ht'),ut=document.getElementById('ut');
+  if(h){dot.className='dot';ht.textContent='8200 alive';const hr=Math.floor(h.uptime_seconds/3600),mn=Math.floor((h.uptime_seconds%3600)/60);ut.textContent=hr+'h '+mn+'m'}
+  else{dot.className='dot dead';ht.textContent='8200 DEAD';ut.textContent='—'}
+}
+
+function updAlerts(){
+  const el=document.getElementById('alerts');
+  const alerts=[];
+  if(!S.h)alerts.push({lv:'err',msg:'Genesis Intelligence (8200) is unreachable'});
+  if(S.t?.tasks){
+    const stuck=S.t.tasks.filter(t=>['dispatched','in_progress'].includes(t.status));
+    stuck.forEach(t=>{
+      const mins=Math.floor((Date.now()-new Date(t.created).getTime())/60000);
+      if(mins>15)alerts.push({lv:'warn',msg:`Task ${t.task_id} stuck (${t.status}) for ${mins}min — ${(t.description||'').substring(0,50)}`});
+    });
+  }
+  if(S.w?.active_count>=3)alerts.push({lv:'warn',msg:'All 3 worker slots occupied — new tasks will queue'});
+  el.innerHTML=alerts.map(a=>`<div class="alert-item ${a.lv}"><div class="a-dot"></div>${a.msg}</div>`).join('');
+}
+
+// ═══ LAYER HEALTH ASSESSMENT ═══
+function assessIntel(){
+  const items=[
+    {name:'8200 server',status:S.h?'ok':'err',detail:S.h?`uptime ${Math.floor(S.h.uptime_seconds/3600)}h`:'DEAD'},
+    {name:'DeepSeek V3.2',status:S.h?'ok':'err',detail:'$0.27/M chat'},
+    {name:'DeepSeek R1',status:S.h?'ok':'warn',detail:'$0.55/M validate'},
+    {name:'Orchestrator',status:'ok',detail:'Pure Python $0'},
+    {name:'Daemon (30-min)',status:S.h?'ok':'err',detail:'Status + goals + webhook'},
+    {name:'Memory (13.6K)',status:S.h?.modules?.memory?'ok':'err',detail:'genesis_memory.db'},
+    {name:'Conversation store',status:S.h?.modules?.conversation_store?'ok':'err',detail:'conversations.db'},
+  ];
+  const worst=items.some(i=>i.status==='err')?'err':items.some(i=>i.status==='warn')?'warn':'ok';
+  const pct=Math.round(items.filter(i=>i.status==='ok').length/items.length*100);
+  return{items,worst,pct};
+}
+
+function assessSurf(){
+  const hasRecent=S.c&&S.c.length>0;
+  const lastMsg=hasRecent?S.c[0]:null;
+  const lastAge=lastMsg?Math.floor((Date.now()-new Date(lastMsg.created_at).getTime())/60000):999;
+  const items=[
+    {name:'Telegram DM',status:lastAge<60?'ok':lastAge<180?'warn':'err',detail:lastAge<999?`last msg ${lastAge}min ago`:'no data'},
+    {name:'genesis CLI',status:'ok',detail:'~/AI/scripts/genesis'},
+    {name:'Claude Code',status:'ok',detail:'cd ~/AI && claude'},
+    {name:'Voice',status:'off',detail:'planned'},
+    {name:'App',status:'off',detail:'planned'},
+  ];
+  const active=items.filter(i=>i.status!=='off');
+  const worst=active.some(i=>i.status==='err')?'err':active.some(i=>i.status==='warn')?'warn':'ok';
+  const pct=Math.round(active.filter(i=>i.status==='ok').length/active.length*100);
+  return{items,worst,pct};
+}
+
+function assessWorkers(){
+  const w=S.w;
+  const items=[
+    {name:'Worker pool',status:w?'ok':'err',detail:w?`${w.active_count}/${w.max_concurrent} active`:'unavailable'},
+    {name:'Queue',status:w?.queue_length>0?'warn':'ok',detail:w?`${w.queue_length} queued`:'—'},
+  ];
+  if(w?.recent_history?.length){
+    const last5=w.recent_history.slice(-5);
+    const fails=last5.filter(h=>h.status==='timeout'||h.status==='failed');
+    items.push({name:'Recent success rate',status:fails.length>2?'err':fails.length>0?'warn':'ok',detail:`${last5.length-fails.length}/${last5.length} succeeded`});
+  }
+  const worst=items.some(i=>i.status==='err')?'err':items.some(i=>i.status==='warn')?'warn':'ok';
+  const pct=Math.round(items.filter(i=>i.status==='ok').length/items.length*100);
+  return{items,worst,pct};
+}
+
+function assessCap(){
+  const items=[
+    {name:'Research',status:'ok',detail:'McKinsey 5-stage, quality 0.79'},
+    {name:'Learn (Events)',status:'ok',detail:'events.db append-only'},
+    {name:'Analytics',status:'ok',detail:'Daily batch → awareness.md'},
+    {name:'Code (Workers)',status:S.w?'ok':'err',detail:'claude -p dispatch'},
+    {name:'Comms (Telegram)',status:'ok',detail:'DM notifications'},
+    {name:'Design',status:'off',detail:'not started'},
+  ];
+  const active=items.filter(i=>i.status!=='off');
+  const worst=active.some(i=>i.status==='err')?'err':active.some(i=>i.status==='warn')?'warn':'ok';
+  const pct=Math.round(items.filter(i=>['ok'].includes(i.status)).length/items.length*100);
+  return{items,worst,pct};
+}
+
+function assessProd(){
+  const items=[
+    {name:'Research-as-a-Service',status:'off',detail:'Pipeline designed, not active'},
+    {name:'Design-as-a-Service',status:'off',detail:'Depends on Design capability'},
+    {name:'Dev-as-a-Service',status:'off',detail:'Foundation exists (workers)'},
+  ];
+  return{items,worst:'off',pct:0};
+}
+
+function assessRev(){
+  const items=[
+    {name:'Research → identify pain points',status:'off',detail:'First research reports done'},
+    {name:'Outreach → Thread 30days',status:'off',detail:'Content not started'},
+    {name:'Sales → inbound',status:'off',detail:'No pipeline'},
+    {name:'Deliver → Genesis output',status:'off',detail:'Capability exists'},
+    {name:'Bill → Stripe/manual',status:'off',detail:'Not configured'},
+  ];
+  return{items,worst:'off',pct:0};
+}
+
+const L={
+  intel:{title:'Genesis Intelligence (8200)',sub:'the intelligence — always on, one process',assess:assessIntel,
+    roadmap:[
+      {item:'8200 FastAPI server',s:'done'},{item:'DeepSeek V3.2 chat',s:'done'},{item:'R1 validation',s:'done'},
+      {item:'Orchestrator (task decompose)',s:'done'},{item:'Daemon (30-min loop)',s:'done'},
+      {item:'Auto-learn from conversations',s:'done'},{item:'Event emit on all actions',s:'done'},
+      {item:'Sprint contracts',s:'todo'},{item:'Skill templates for workers',s:'todo'},
+      {item:'Context carry-forward',s:'todo'},{item:'Hooks (pre/post dispatch)',s:'todo'},
+    ],
+    issues:()=>{
+      const is=[];
+      if(!S.h)is.push('8200 is down — launchd should auto-restart');
+      if(S.t?.tasks){
+        const zombies=S.t.tasks.filter(t=>['dispatched','in_progress'].includes(t.status));
+        zombies.forEach(t=>{const m=Math.floor((Date.now()-new Date(t.created).getTime())/60000);if(m>15)is.push(`Zombie task: ${t.task_id} (${m}min, ${t.status})`)});
+      }
+      return is;
+    },
+    cards:()=>[
+      {t:'DeepSeek V3.2',h:'ok',p:'Conversation model',rows:[{k:'Cost',v:'$0.27/M'},{k:'Max tokens',v:'512'},{k:'Temp',v:'0.5'}]},
+      {t:'DeepSeek R1',h:'ok',p:'Build validator',rows:[{k:'Cost',v:'$0.55/M'},{k:'Fail-open',v:'yes'}]},
+      {t:'Orchestrator',h:'ok',p:'genesis_orchestrator.py',rows:[{k:'Method',v:'Pure Python'},{k:'Cost',v:'$0/mo'}]},
+      {t:'System prompt',h:'ok',p:'_build_system_prompt()',rows:[{k:'Layers',v:'8'},{k:'Sources',v:'identity+memory+state+tasks'}]},
+      {t:'Daemon',h:S.h?'ok':'err',p:'Background loop',rows:[{k:'Cycle',v:'30 min'},{k:'Reports',v:'8am + 11pm'},{k:'Webhook',v:'Re-register'}]},
+      {t:'Workers',h:S.w?'ok':'warn',p:'claude -p, max 3',rows:()=>[{k:'Active',v:String(S.w?.active_count||0),c:S.w?.active_count>0?'ok':''},{k:'Queued',v:String(S.w?.queue_length||0)},{k:'History',v:`${S.w?.recent_history?.length||0} recorded`}]},
+    ]
+  },
+  surf:{title:'Surfaces',sub:'how Founder talks to Genesis — all share the same intelligence',assess:assessSurf,
+    roadmap:[
+      {item:'Telegram DM (@genesis_AI001_bot)',s:'done'},{item:'genesis CLI (~/AI/scripts/genesis)',s:'done'},
+      {item:'Claude Code (cd ~/AI && claude)',s:'done'},{item:'Voice surface',s:'todo'},{item:'Mobile app',s:'todo'},
+    ],
+    issues:()=>{
+      const is=[];
+      const lastAge=S.c?.[0]?Math.floor((Date.now()-new Date(S.c[0].created_at).getTime())/60000):999;
+      if(lastAge>60)is.push(`No Telegram activity for ${lastAge}min — check Funnel`);
+      return is;
+    },
+    cards:()=>[
+      {t:'Telegram DM',h:S.c?.[0]?'ok':'warn',p:'webhook → Tailscale → 8200',rows:[{k:'Bot',v:'@genesis_AI001_bot'},{k:'Chat ID',v:'7648927766'},{k:'Model',v:'DeepSeek V3.2'}]},
+      {t:'genesis CLI',h:'ok',p:'~/AI/scripts/genesis',rows:[{k:'Endpoint',v:'/intelligence/chat'},{k:'Model',v:'DeepSeek V3.2'}]},
+      {t:'Claude Code',h:'ok',p:'cd ~/AI && claude',rows:[{k:'Context',v:'CLAUDE.md + /api/context'},{k:'Model',v:'Claude sonnet/opus'}]},
+      {t:'CC1 Desktop',h:'ok',p:'External consultant (not Genesis)',rows:[{k:'Access',v:'MCP filesystem'},{k:'Role',v:'Strategy + oversight'}]},
+    ]
+  },
+  work:{title:'Worker pool',sub:'Claude CLI workers — claude -p — max 3 concurrent',assess:assessWorkers,
+    roadmap:[
+      {item:'Worker spawn + semaphore',s:'done'},{item:'Auto-retry on timeout',s:'done'},
+      {item:'Task lifecycle events',s:'done'},{item:'Model routing (sonnet/opus)',s:'done'},
+      {item:'Sprint contracts (acceptance criteria)',s:'todo'},{item:'Skill templates (per task type)',s:'todo'},
+      {item:'Context carry-forward',s:'todo'},
+    ],
+    issues:()=>{
+      const is=[];
+      if(S.w?.active_count>=3)is.push('All worker slots full — tasks will queue');
+      const fails=S.w?.recent_history?.filter(h=>h.status==='timeout'||h.status==='failed')||[];
+      if(fails.length>0)is.push(`${fails.length} recent failures in worker history`);
+      return is;
+    },
+    cards:()=>{
+      const cards=[{t:'Pool config',h:'ok',p:'_spawn_worker()',rows:[{k:'Max concurrent',v:'3'},{k:'Active',v:String(S.w?.active_count||0),c:S.w?.active_count>0?'ok':''},{k:'Queue',v:String(S.w?.queue_length||0)}]}];
+      (S.w?.active||[]).forEach(a=>cards.push({t:`PID ${a.pid}`,h:'ok',p:a.description?.substring(0,50)||'',rows:[{k:'Model',v:a.model},{k:'Started',v:new Date(a.started).toLocaleTimeString()}]}));
+      (S.w?.recent_history?.slice(-5)||[]).forEach(h=>cards.push({t:h.task_id,h:h.status==='done'?'ok':h.status==='timeout'?'err':'warn',p:h.description?.substring(0,50)||'',rows:[{k:'Status',v:h.status,c:h.status==='done'?'ok':'err'},{k:'Duration',v:h.duration_s+'s'},{k:'Model',v:h.model}]}));
+      return cards;
+    }
+  },
+  cap:{title:'Capabilities',sub:'what Genesis can do — Intelligence calls these when needed',assess:assessCap,
+    roadmap:[
+      {item:'Research (McKinsey 5-stage)',s:'done'},{item:'Learn (event store)',s:'done'},
+      {item:'Analytics (daily batch)',s:'done'},{item:'Code (worker dispatch)',s:'done'},
+      {item:'Comms (Telegram notifications)',s:'done'},
+      {item:'Research intent from Telegram',s:'done'},
+      {item:'Source reliability tracking',s:'todo'},{item:'Task pattern optimization',s:'todo'},
+      {item:'Conversation quality scoring',s:'todo'},{item:'Design capability',s:'todo'},
+    ],
+    issues:()=>{const is=[];return is},
+    cards:()=>[
+      {t:'Research',h:'ok',p:'genesis_research.py',rows:[{k:'Method',v:'McKinsey 5-stage'},{k:'Quality',v:'0.79'},{k:'Trigger',v:'"리서치해"'}]},
+      {t:'Learn (Events)',h:'ok',p:'genesis_events.py → events.db',rows:[{k:'Store',v:'SQLite append-only'},{k:'Types',v:'conversation, task, research'}]},
+      {t:'Analytics',h:'ok',p:'genesis_analytics.py',rows:[{k:'Schedule',v:'11pm ET daily'},{k:'Output',v:'awareness.md'}]},
+      {t:'Code',h:S.w?'ok':'err',p:'Claude CLI workers',rows:[{k:'Engine',v:'claude -p'},{k:'Max',v:'3 concurrent'}]},
+      {t:'Comms',h:'ok',p:'Telegram DM',rows:[{k:'Telegram',v:'Active',c:'ok'},{k:'Email',v:'Not started',c:'warn'}]},
+      {t:'Design',h:'off',p:'Not started',rows:[{k:'Status',v:'Planned',c:'warn'}]},
+    ]
+  },
+  prod:{title:'Products',sub:'what clients pay for — Capabilities packaged for external value',assess:assessProd,
+    roadmap:[
+      {item:'Research-as-a-Service pricing',s:'todo'},{item:'First paid research report',s:'todo'},
+      {item:'Design-as-a-Service',s:'todo'},{item:'Dev-as-a-Service',s:'todo'},
+    ],
+    issues:()=>['No products launched yet — research capability exists but not packaged'],
+    cards:()=>[
+      {t:'Research-as-a-Service',h:'off',p:'Genesis research → client deliverable',rows:[{k:'Pricing',v:'$50/$200/$500+'},{k:'Foundation',v:'quality 0.79'}]},
+      {t:'Design-as-a-Service',h:'off',p:'Depends on Design capability',rows:[{k:'Blocker',v:'Design not started',c:'err'}]},
+      {t:'Dev-as-a-Service',h:'off',p:'AI-augmented development',rows:[{k:'Foundation',v:'Workers active',c:'ok'}]},
+    ]
+  },
+  rev:{title:'Revenue pipeline',sub:'how Genesis makes money — $0 current revenue',assess:assessRev,
+    roadmap:[
+      {item:'Market research (identify pain)',s:'wip'},{item:'Content creation (Thread 30days)',s:'todo'},
+      {item:'Outreach + sales pipeline',s:'todo'},{item:'Client onboarding',s:'todo'},
+      {item:'Delivery workflow',s:'todo'},{item:'Billing (Stripe/manual)',s:'todo'},
+    ],
+    issues:()=>['$0 revenue — Genesis is primary goal, but needs to sustain itself','No outreach pipeline active'],
+    cards:()=>[
+      {t:'Pipeline',h:'off',p:'Research → Outreach → Sales → Deliver → Bill',rows:[{k:'Current revenue',v:'$0',c:'err'},{k:'Cost',v:'~$29/mo'}]},
+      {t:'Cost structure',h:'ok',p:'~$29/month total',rows:[{k:'Claude Pro',v:'$20'},{k:'DeepSeek',v:'~$4'},{k:'Power',v:'~$5'}]},
+      {t:'Infrastructure',h:'ok',p:'Mac Mini M4, self-hosted',rows:[{k:'Tunnel',v:'Tailscale Funnel'},{k:'launchd',v:'intelligence + funnel'}]},
+    ]
+  }
+};
+
+const layerOrder=['intel','surf','work','cap','prod','rev'];
+
+function renderBird(){
+  const el=document.getElementById('bv');
+  el.innerHTML=layerOrder.map((id,i)=>{
+    const l=L[id];
+    const a=l.assess();
+    const cls=a.worst==='ok'?'ok-l':a.worst==='warn'?'warn-l':a.worst==='err'?'err-l':'off-l';
+    const hcls=a.worst==='ok'?'ok':a.worst==='warn'?'warn':a.worst==='err'?'err':'off';
+    return`
+      ${i>0?'<div class="conn"></div>':''}
+      <div class="layer ${cls}" onclick="goLayer('${id}')">
+        <span class="hb ${hcls}">${a.pct}% healthy</span>
+        <div class="lt">${l.title}</div>
+        <div class="ls" style="color:var(--${hcls})">${l.sub}</div>
+        <div class="chips">${a.items.map(it=>`<div class="chip ${it.status}"><span>${it.name}</span><span class="sub">${it.detail}</span></div>`).join('')}</div>
+        <div class="progress"><div class="progress-fill ${hcls}" style="width:${a.pct}%"></div></div>
+        <div class="progress-label">${a.items.filter(x=>x.status==='ok').length}/${a.items.length} operational</div>
+      </div>`;
+  }).join('');
+}
+
+function goLayer(id){
+  view='detail';curLayer=id;
+  document.getElementById('bv').style.display='none';
+  document.getElementById('dpv').className='dp';
+  document.getElementById('dv').className='det on';
+  document.getElementById('bc').innerHTML=`<span onclick="goBird()">Genesis AOS</span><span class="s">›</span><span>${L[id].title}</span>`;
+  renderDetail(id);
+}
+
+function renderDetail(id){
+  const l=L[id];
+  const a=l.assess();
+  const issues=l.issues();
+  const rm=l.roadmap;
+  const cards=typeof l.cards==='function'?l.cards():l.cards;
+  const done=rm.filter(r=>r.s==='done').length;
+  const total=rm.length;
+
+  let html=`<div class="dh"><h2>${l.title}</h2><p>${l.sub}</p></div>`;
+
+  if(issues.length)html+=`<div class="issues"><h3>⚠ Issues (${issues.length})</h3>${issues.map(i=>`<div class="issue">${i}</div>`).join('')}</div>`;
+
+  html+=`<div class="roadmap"><h3>Roadmap — ${done}/${total} complete (${Math.round(done/total*100)}%)</h3>
+    <div class="progress" style="margin-bottom:8px"><div class="progress-fill ${a.worst}" style="width:${Math.round(done/total*100)}%"></div></div>
+    ${rm.map(r=>`<div class="rm-item"><div class="rm-dot ${r.s}"></div><span class="rm-label">${r.item}</span><span class="rm-status ${r.s}">${r.s}</span></div>`).join('')}</div>`;
+
+  html+=`<div class="grid">${cards.map((c,i)=>{
+    const rows=typeof c.rows==='function'?c.rows():c.rows;
+    const hc=c.h==='ok'?'c-ok':c.h==='warn'?'c-warn':c.h==='err'?'c-err':'c-off';
+    return`<div class="card ${hc}" onclick="goDeep('${id}',${i})"><h3>${c.t} <span class="tag" style="background:var(--${c.h==='ok'?'ok':c.h==='warn'?'warn':c.h==='err'?'err':'off'}-bg);color:var(--${c.h==='ok'?'ok':c.h==='warn'?'warn':c.h==='err'?'err':'off'})">${c.h}</span></h3><div class="p">${c.p}</div>${rows.map(r=>`<div class="row"><span class="k">${r.k}</span><span class="v ${r.c||''}">${r.v}</span></div>`).join('')}</div>`;
+  }).join('')}</div>`;
+
+  document.getElementById('dc').innerHTML=html;
+}
+
+function goDeep(ln,ci){
+  view='deep';
+  const l=L[ln];const cards=typeof l.cards==='function'?l.cards():l.cards;const c=cards[ci];
+  document.getElementById('bv').style.display='none';
+  document.getElementById('dv').className='det';
+  document.getElementById('dpv').className='dp on';
+  document.getElementById('bc').innerHTML=`<span onclick="goBird()">Genesis AOS</span><span class="s">›</span><span onclick="goLayer('${ln}')">${l.title}</span><span class="s">›</span><span>${c.t}</span>`;
+  document.getElementById('dpb').onclick=()=>goLayer(ln);
+  const rows=typeof c.rows==='function'?c.rows():c.rows;
+  let html=`<div class="sec"><h3>${c.t} <span class="tag" style="background:var(--${c.h||'off'}-bg);color:var(--${c.h||'off'})">${c.h||'—'}</span></h3><div class="p">${c.p}</div>${rows.map(r=>`<div class="row"><span class="k">${r.k}</span><span class="v ${r.c||''}">${r.v}</span></div>`).join('')}</div>`;
+  if(['surf','intel'].includes(ln))html+=renderConvos();
+  if(['work','cap'].includes(ln))html+=renderTasks();
+  document.getElementById('dpc').innerHTML=html;
+}
+
+function goBird(){
+  view='bird';curLayer=null;
+  document.getElementById('bv').style.display='';
+  document.getElementById('dv').className='det';
+  document.getElementById('dpv').className='dp';
+  document.getElementById('bc').innerHTML='<span onclick="goBird()">Genesis AOS</span>';
+  renderBird();
+}
+
+function renderConvos(){
+  if(!S.c?.length)return'';
+  return`<div class="sec"><h3>Recent conversations <span class="livedot">live</span></h3>${S.c.slice(0,12).map(c=>`<div class="log"><span class="t">${new Date(c.created_at).toLocaleTimeString()}</span><span class="r ${c.role}">${c.role}</span><span>${(c.content||'').substring(0,70)}${(c.content||'').length>70?'...':''}</span></div>`).join('')}</div>`;
+}
+
+function renderTasks(){
+  if(!S.t?.tasks)return'';
+  const ts=S.t.tasks.slice(-12).reverse();
+  return`<div class="sec"><h3>Recent tasks <span class="livedot">live</span></h3>${ts.map(t=>`<div class="tr"><div class="st ${t.status}"></div><span class="ti">${t.task_id}</span><span style="flex:1;font-size:14px">${(t.description||'').substring(0,50)}</span><span class="tag" style="background:var(--${t.status==='done'?'ok':t.status==='timeout'?'err':'off'}-bg);color:var(--${t.status==='done'?'ok':t.status==='timeout'?'err':'off'})">${t.status}</span></div>`).join('')}</div>`;
+}
+
+poll();setInterval(poll,5000);
+</script>
+</body>
+</html>

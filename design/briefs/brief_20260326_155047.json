@@ -1,0 +1,27 @@
+{
+  "raw": "A clean SaaS dashboard for fintech founders with dark mode and mobile-first responsive design",
+  "industry": [
+    "fintech",
+    "saas",
+    "creative"
+  ],
+  "audience": [
+    "founders"
+  ],
+  "tone": [
+    "minimal"
+  ],
+  "constraints": [
+    "mobile-first",
+    "dark-mode"
+  ],
+  "matched_references": [
+    "Stripe",
+    "Anthropic",
+    "Linear",
+    "Notion",
+    "Figma",
+    "Midjourney"
+  ],
+  "parsed_at": "2026-03-26T15:50:47.115379+00:00"
+}

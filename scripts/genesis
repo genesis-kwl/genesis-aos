@@ -1,0 +1,21 @@
+#!/bin/bash
+# Genesis CLI Chat — talk to Genesis from terminal
+# Usage: genesis "안녕" or just: genesis (interactive mode)
+
+if [ -n "$1" ]; then
+  curl -s -X POST http://localhost:8200/intelligence/chat \
+    -H 'Content-Type: application/json' \
+    -d "{\"message\": \"$*\", \"chat_id\": \"cli\"}" | python3 -c "import sys,json; print(json.load(sys.stdin).get('reply','[no reply]'))"
+else
+  echo "Genesis CLI — type 'q' to quit"
+  while true; do
+    printf "\n\033[1;33mYou:\033[0m "
+    read -r msg
+    [ "$msg" = "q" ] && break
+    [ -z "$msg" ] && continue
+    escaped=$(echo "$msg" | python3 -c "import sys,json; print(json.dumps(sys.stdin.read().strip()))")
+    curl -s -X POST http://localhost:8200/intelligence/chat \
+      -H 'Content-Type: application/json' \
+      -d "{\"message\": $escaped, \"chat_id\": \"cli\"}" | python3 -c "import sys,json; print('\n\033[1;36mGenesis:\033[0m', json.load(sys.stdin).get('reply','[no reply]'))"
+  done
+fi

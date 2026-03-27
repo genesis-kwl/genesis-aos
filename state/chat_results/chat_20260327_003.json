@@ -1,0 +1,13 @@
+{
+  "task_id": "chat_20260327_003",
+  "dispatch_task_id": "t_20260327_004",
+  "status": "done",
+  "summary": "Added build-start Telegram notification to check_chat_dispatch() in genesis_agent.py. After a worker is successfully dispatched via the OS API, _send_council_telegram() is called with the format '\ud83d\udd27 \ube4c\ub4dc \uc2dc\uc791: {task_id} \u2014 {description[:80]}'. This pairs with the existing completion notification in check_worker_results(), giving Council group both start and end signals for every build.",
+  "output_path": "~/AI/core/genesis_agent.py",
+  "changes": [
+    "~/AI/core/genesis_agent.py"
+  ],
+  "needs_attention": false,
+  "completed": "2026-03-27T00:00:00+00:00",
+  "bridged_at": "2026-03-27T00:14:28.556045+00:00"
+}

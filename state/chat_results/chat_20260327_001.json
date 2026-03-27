@@ -1,0 +1,13 @@
+{
+  "task_id": "chat_20260327_001",
+  "dispatch_task_id": "t_20260327_012",
+  "status": "done",
+  "summary": "DM routing logic verified already implemented in genesis_os_v2.py POST /webhook/telegram: private chat_type \u2192 _forward_dm_to_chat() \u2192 tmux send-keys -t genesis-chat using <channel> tag format (Telegram plugin compatible), group/supergroup \u2192 Council DB + tmux routing. Curl DM test passed (confirmed in logs). Webhook registered and verified: https://kyuwons-mac-mini.tailfe2393.ts.net/webhook/telegram with IP 209.177.145.97 via Tailscale Funnel, pending_update_count 0. 8200 was already running, no restart needed. Reported to Council Telegram (-5230527343).",
+  "output_path": "/Users/genesis/AI/8200/genesis_os_v2.py",
+  "changes": [
+    "/Users/genesis/AI/8200/genesis_os_v2.py (verified existing DM routing logic \u2014 no changes required, already implemented)"
+  ],
+  "needs_attention": false,
+  "completed": "2026-03-26T20:50:00+00:00",
+  "bridged_at": "2026-03-27T00:50:25.890838+00:00"
+}

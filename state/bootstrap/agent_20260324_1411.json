@@ -1,0 +1,25 @@
+{
+  "session_id": "agent_20260324_1411",
+  "instance": "genesis-agent",
+  "surface": "agent-loop",
+  "written": "2026-03-24T18:30:49.891501+00:00",
+  "active_tasks": [],
+  "alerts": [
+    {
+      "level": "info",
+      "message": "5 result(s) waiting for verification"
+    }
+  ],
+  "recent_topics": [
+    "Thinking engine Python if/else\ub97c \ubc84\ub824\ub77c. \uc0dd\uac01\uc740 LLM\uc774 \ud55c\ub2e4.",
+    "I push back on stop building Genesis start using G",
+    "Wrote second brief. Included: Korea to US Army, ba",
+    "Next 3 phases: Overnight Autonomy, Consultant Revi",
+    "Prove mode. No new code. Prove what exists. Daily "
+  ],
+  "system_health": {
+    "status": "alive",
+    "uptime_seconds": 2102,
+    "port": 8200
+  }
+}

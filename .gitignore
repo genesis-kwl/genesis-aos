@@ -1,0 +1,40 @@
+# Secrets and credentials
+.env
+core/genesis_secrets.py
+.machine_lock
+.machine_uuid_cache
+
+# Databases (runtime data, not source)
+**/*.db
+**/*.db-shm
+**/*.db-wal
+data/
+memory/genesis_memory.db
+
+# Logs
+logs/
+*.log
+nohup.out
+
+# Temporary files
+tmp/
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# macOS
+.DS_Store
+**/.DS_Store
+
+# State / runtime
+state/results/
+.claude/
+8200/
+
+# Archives
+archive/
+
+# Personal/private data
+personal/

@@ -1,0 +1,25 @@
+{
+  "session_id": "agent_20260324_1349",
+  "instance": "genesis-agent",
+  "surface": "agent-loop",
+  "written": "2026-03-24T18:11:18.617899+00:00",
+  "active_tasks": [],
+  "alerts": [
+    {
+      "level": "info",
+      "message": "5 result(s) waiting for verification"
+    }
+  ],
+  "recent_topics": [
+    "\uacc4\uc18d \uc9c4\ud589\ud574 \ubaa8\ub450\ub2e4",
+    "\ub9de\uc2b5\ub2c8\ub2e4. \uc81c\uac00 \uc798\ubabb\ud588\uc2b5\ub2c8\ub2e4.\n\n\ud30c\uc6b4\ub354\uac00 \"go\"\ub77c\uace0 \ud558\uc168\uc744 \ub54c \ud50c\ub79c \uc804\uccb4\ub97c \uc2b9\uc778\ud558\uc2e0 \uac70\uc600",
+    "\uc138 \uc791\uc5c5 \ub2e4 \ub05d\ub0ac\uc2b5\ub2c8\ub2e4.\n\n\uc2a4\ud0a4\ub9c8 \ub9c8\uc774\uadf8\ub808\uc774\uc158:\n- 2,317\uac1c \uba54\ubaa8\ub9ac \uc804\ubd80 \uc0c8 \ud0c0\uc785\uc73c\ub85c ",
+    "\uc138 \uc791\uc5c5 \ub2e4 \ub05d\ub0ac\uc2b5\ub2c8\ub2e4.\n\n**\uc2a4\ud0a4\ub9c8 \ub9c8\uc774\uadf8\ub808\uc774\uc158:**\n- 2,317\uac1c \uba54\ubaa8\ub9ac \uc804\ubd80 \uc0c8 \ud0c0",
+    "Ok build it"
+  ],
+  "system_health": {
+    "status": "alive",
+    "uptime_seconds": 931,
+    "port": 8200
+  }
+}

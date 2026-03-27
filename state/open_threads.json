@@ -1,0 +1,43 @@
+{
+  "_meta": {
+    "version": "1.0",
+    "created": "2026-03-25T00:00:00Z",
+    "last_updated": "2026-03-25T00:00:00Z",
+    "description": "Tracks unfinished conversation threads that should be resurfaced organically across sessions."
+  },
+  "threads": [
+    {
+      "thread_id": "th_001",
+      "topic": "3-day milestone case study",
+      "type": "active_project",
+      "context": "Proving Genesis relationship persistence capability. Deadline 2026-03-27. Day 1: build H1-H3, test. Day 2: iterate + cross-surface tests. Day 3: write case study.",
+      "urgency": "high",
+      "created": "2026-03-25T00:00:00Z",
+      "last_touched": "2026-03-25T00:00:00Z",
+      "surface_when": "every session until deadline",
+      "resolved": false
+    },
+    {
+      "thread_id": "th_002",
+      "topic": "Genesis as the machine that builds the machines",
+      "type": "philosophical",
+      "context": "The Founder's north star vision. Genesis is not sold — what Genesis builds reaches the world. The path: Ship VX → learn → build companion → reach households.",
+      "urgency": "low",
+      "created": "2026-03-22T00:00:00Z",
+      "last_touched": "2026-03-24T00:00:00Z",
+      "surface_when": "during strategic or philosophical conversations",
+      "resolved": false
+    },
+    {
+      "thread_id": "th_003",
+      "topic": "VX product — session capture for AI power users",
+      "type": "active_project",
+      "context": "SwiftUI, local SQLite. Current priority product. Paused while milestone takes precedence.",
+      "urgency": "medium",
+      "created": "2026-03-22T00:00:00Z",
+      "last_touched": "2026-03-24T00:00:00Z",
+      "surface_when": "after milestone deadline passes or when Founder brings it up",
+      "resolved": false
+    }
+  ]
+}

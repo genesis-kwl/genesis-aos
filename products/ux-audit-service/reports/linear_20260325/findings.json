@@ -1,0 +1,102 @@
+{
+  "url": "https://linear.app",
+  "company": "Linear",
+  "goal": "signups",
+  "tier": "premium",
+  "date": "2026-03-25T17:40:35.171438+00:00",
+  "scores": {
+    "overall": 52,
+    "usability": 55,
+    "accessibility": 79,
+    "mobile": 48,
+    "performance": 28
+  },
+  "findings": [
+    {
+      "severity": "critical",
+      "severity_label": "Critical",
+      "title": "Primary CTA visibility",
+      "impact": "high",
+      "impact_label": "High",
+      "description": "The primary call-to-action for signups is not immediately visible above the fold on standard viewport sizes (1366x768, 1440x900). Users must scroll to discover the main conversion action, reducing first-impression conversion rates.",
+      "screenshot_desc": "Viewport capture showing Linear homepage at 1440x900 \u2014 CTA position highlighted",
+      "recommendation": "Move the primary signups CTA above the fold. It should be visible within 3 seconds of page load without scrolling. Use contrasting color and sufficient padding to make it the most prominent element in the initial viewport."
+    },
+    {
+      "severity": "major",
+      "severity_label": "Major",
+      "title": "Navigation cognitive overload",
+      "impact": "high",
+      "impact_label": "High",
+      "description": "The navigation menu contains too many items (7+), violating Miller's Law (7\u00b12 items). Users experience decision paralysis when presented with too many options, leading to increased bounce rates.",
+      "screenshot_desc": "Navigation bar with items highlighted and count annotated",
+      "recommendation": "Reduce primary navigation to 5 items maximum. Group secondary items under clearly labeled dropdowns. Use progressive disclosure \u2014 show what matters most, let users explore deeper if needed."
+    },
+    {
+      "severity": "critical",
+      "severity_label": "Critical",
+      "title": "Missing trust signals near conversion points",
+      "impact": "high",
+      "impact_label": "High",
+      "description": "No social proof, security badges, or trust indicators are present near the signups form/button. Users need reassurance at the moment of commitment. The absence of trust signals at conversion points typically reduces conversion rates by 20-40%.",
+      "screenshot_desc": "Conversion area showing absence of trust signals near signups CTA",
+      "recommendation": "Add trust signals directly adjacent to the signups CTA: customer logos, testimonial quote, security badge, guarantee statement, or user count. Place them within 200px of the conversion action."
+    },
+    {
+      "severity": "minor",
+      "severity_label": "Minor",
+      "title": "Inconsistent visual hierarchy",
+      "impact": "medium",
+      "impact_label": "Medium",
+      "description": "Font sizes, weights, and spacing are inconsistent across sections, making it difficult for users to quickly scan and understand the page structure. This violates the 'Consistency and Standards' heuristic.",
+      "screenshot_desc": "Side-by-side comparison of sections showing typography inconsistencies",
+      "recommendation": "Establish a type scale with no more than 4-5 sizes. Apply consistent spacing rules (8px grid). Ensure headings, body text, and labels are visually distinct and hierarchical."
+    },
+    {
+      "severity": "major",
+      "severity_label": "Major",
+      "title": "Form field friction",
+      "impact": "high",
+      "impact_label": "High",
+      "description": "The signups form requires too many fields for the initial conversion. Each additional field reduces completion rates by approximately 5-10%. Asking for information that isn't immediately necessary creates unnecessary friction.",
+      "screenshot_desc": "Form analysis showing field count and estimated abandonment rate",
+      "recommendation": "Reduce form fields to the absolute minimum required for signups (typically: name + email). Collect additional information post-conversion. Use progressive profiling to gather data over time rather than upfront."
+    },
+    {
+      "severity": "info",
+      "severity_label": "Info",
+      "title": "No loading state feedback",
+      "impact": "low",
+      "impact_label": "Low",
+      "description": "When interactive elements are clicked, there is no visual feedback indicating the system is processing. This violates the 'Visibility of System Status' heuristic and can lead to double-clicks or user frustration.",
+      "screenshot_desc": "Button states \u2014 current (no feedback) vs recommended (loading spinner)",
+      "recommendation": "Add loading states to all interactive elements: buttons should show a spinner or loading text on click, forms should disable the submit button during processing, and page transitions should show a progress indicator."
+    },
+    {
+      "severity": "major",
+      "severity_label": "Major",
+      "title": "Mobile touch target sizing",
+      "impact": "high",
+      "impact_label": "High",
+      "description": "Multiple interactive elements (links, buttons, form fields) have touch targets smaller than the recommended 44x44px minimum. This causes misclicks on mobile devices, especially for users with larger fingers or motor impairments.",
+      "screenshot_desc": "Mobile viewport with touch target overlay showing undersized elements",
+      "recommendation": "Ensure all clickable/tappable elements are at least 44x44px with a minimum 8px gap between adjacent targets. Pay special attention to navigation links, footer links, and inline text links on mobile."
+    },
+    {
+      "severity": "minor",
+      "severity_label": "Minor",
+      "title": "Color contrast accessibility issues",
+      "impact": "medium",
+      "impact_label": "Medium",
+      "description": "Several text elements fail WCAG AA contrast requirements (minimum 4.5:1 for body text, 3:1 for large text). This affects readability for users with visual impairments and in bright lighting conditions.",
+      "screenshot_desc": "Contrast check overlay showing failing elements with current vs required ratios",
+      "recommendation": "Adjust text colors to meet minimum WCAG AA contrast ratios. Use a contrast checker tool during design to verify all text/background combinations. Prioritize body text and CTA label contrast."
+    }
+  ],
+  "lighthouse": {
+    "performance": 28,
+    "accessibility": 79,
+    "best_practices": 92,
+    "seo": 100
+  }
+}

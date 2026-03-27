@@ -1,0 +1,11 @@
+{
+  "task_id": "chat_20260326_009",
+  "dispatch_task_id": "t_20260326_015",
+  "status": "failed",
+  "summary": "Worker timed out after 300s",
+  "output_path": "",
+  "changes": [],
+  "needs_attention": true,
+  "completed": "2026-03-26T04:45:32.968346+00:00",
+  "bridged_at": "2026-03-26T05:07:56.902277+00:00"
+}

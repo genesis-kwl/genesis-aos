@@ -1,0 +1,14 @@
+{
+  "task_id": "chat_20260326_019",
+  "dispatch_task_id": "t_20260326_026",
+  "status": "done",
+  "summary": "Created ~/AI/core/council.py \u2014 SQLite message queue replacing file-based IPC (consultant_to_chat.md polling). Implements messages table with id/role/content/thread_id/timestamp/status, post_message() and get_messages() functions, role definitions (chat=executor, consultant=reviewer, builder=builder, agent=router), thread tracking, priority support, and message expiration. Integrated check_council_messages() into genesis_agent.py main loop to process council messages every 30s cycle.",
+  "output_path": "~/AI/core/council.py",
+  "changes": [
+    "~/AI/core/council.py (created \u2014 SQLite council message queue module)",
+    "~/AI/core/genesis_agent.py (modified \u2014 added check_council_messages() function and main loop integration)"
+  ],
+  "needs_attention": false,
+  "completed": "2026-03-26T14:32:00+00:00",
+  "bridged_at": "2026-03-26T18:44:50.597130+00:00"
+}

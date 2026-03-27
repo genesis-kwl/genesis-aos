@@ -1,0 +1,10 @@
+#!/bin/bash
+# genesis-cli — Genesis AOS CLI Surface Client
+# Connects to surfaces bridge automatically (WebSocket 8201 → HTTP 8200 fallback)
+#
+# Usage:
+#   genesis-cli               # interactive mode
+#   genesis-cli "message"     # one-shot
+#   genesis-cli --status      # bridge + intel status
+
+exec python3 "$(dirname "$0")/cli_client.py" "$@"

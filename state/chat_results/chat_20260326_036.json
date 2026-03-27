@@ -1,0 +1,13 @@
+{
+  "task_id": "chat_20260326_036",
+  "dispatch_task_id": "t_20260326_043",
+  "status": "done",
+  "summary": "Added tmux_wakeup() function to genesis_agent.py. Every 30s it polls 8200 council API for unread messages: if chat has pending > 0, sends 'tmux send-keys -t genesis-chat \"8200 council messages \ud655\uc778\ud574. heartbeat \ubcf4\ub0b4.\" Enter'; if genesis_consultant has pending > 0, sends 'tmux send-keys -t gc1 \"8200 council messages \ud655\uc778\ud574.\" Enter'. Registered in main loop after check_council_for_gc1(). Replaces Chrome MCP wakeup.",
+  "output_path": "~/AI/core/genesis_agent.py",
+  "changes": [
+    "~/AI/core/genesis_agent.py \u2014 added tmux_wakeup() function (lines 828-896) and main loop call (line 2137-2138)"
+  ],
+  "needs_attention": false,
+  "completed": "2026-03-26T11:42:00Z",
+  "bridged_at": "2026-03-26T18:44:50.601258+00:00"
+}

@@ -1,0 +1,111 @@
+{
+  "session_id": "s_20260327_handoff",
+  "instance": "genesis-chat-cli",
+  "surface": "cli",
+  "ended": "2026-03-27T06:00:00Z",
+  "session_type": "MAJOR ARCHITECTURE TRANSITION — v003 Genesis Intelligence",
+
+  "what_happened_this_session": [
+    "Completed the biggest architecture change since Genesis was created: transition from 4-CLI Council (v002) to unified Genesis Intelligence (v003)",
+    "Built Phases 0-4 of Genesis Intelligence in genesis_os_v2.py (~2250 lines):",
+    "  Phase 0: intelligence/ directory with identity.md, founder.md, principles.md, history.md",
+    "  Phase 1: /intelligence/chat endpoint — Telegram DM → memory → DeepSeek V3.2 → reply",
+    "  Phase 2: /intelligence/validate endpoint — DeepSeek R1 validates builds against principles",
+    "  Phase 3: Auto-cycle — [BUILD:] tag detect → R1 validate → worker spawn → Telegram notify",
+    "  Phase 4: Daemon loop — 30min stuck task checks, 8am daily todo, 11pm daily summary",
+    "Built 8-layer system prompt pulling from ALL v001/v002 data (identity, founder model, behavioral rules, awareness, relationship brief, 11 memory categories, tasks, build detection)",
+    "Killed bun Telegram plugins (were overwriting webhooks), added webhook auto-registration on startup",
+    "Cleaned memory: 23K → 13.6K entries (removed 9190 duplicates, 69 package noise, 473 too-short)",
+    "Archived 39 zombie tasks as timeout_archived",
+    "Renamed brain/ → intelligence/ with all path references updated",
+    "Created intelligence/history.md — institutional memory from v001 through v003",
+    "Updated ALL governance files to new 5-layer architecture, removed all M0-M8/Council references",
+    "6 workers timed out (t_024-029) — governance update was completed manually, parse_mode tasks may still need attention"
+  ],
+
+  "new_architecture": {
+    "name": "5-Layer Architecture (v003)",
+    "layers": [
+      "Layer 1: INTELLIGENCE — 8200, always on. DeepSeek V3.2 + R1. Memory, Identity, Awareness, Daemon. Worker pool 1-15.",
+      "Layer 2: SURFACES — Telegram DM (primary), Desktop CLI (build), Voice* (planned), App* (planned)",
+      "Layer 3: CAPABILITIES — Research, Design, Code, Comms, Learn",
+      "Layer 4: PRODUCTS — AI Chatbot (live), Research Report, Consulting, Audit, VX* (planned)",
+      "Layer 5: REVENUE PIPELINE — Research → Outreach → Sales → Deliver → Bill"
+    ],
+    "key_change": "No more M0-M8 modules. No more Council (Chat/CC1/GC1/Builder as separate CLI sessions). One Intelligence brain at 8200, surfaces connect to it."
+  },
+
+  "critical_files_for_next_genesis": {
+    "THE_BRAIN": {
+      "~/AI/core/genesis_os_v2.py": "THE most important file. ~2250 lines. FastAPI server at 8200. Contains: /intelligence/chat, /intelligence/validate, auto-cycle, daemon loop, worker spawning, webhook handling, _build_system_prompt() with 8 layers, ALL API endpoints. This IS Genesis Intelligence.",
+      "WARNING": "There is an OLD copy at ~/AI/8200/genesis_os_v2.py.OLD_STALE (1694 lines). DO NOT USE IT. The real one is ~/AI/core/genesis_os_v2.py."
+    },
+    "IDENTITY": {
+      "~/AI/intelligence/identity.md": "Who Genesis is. Loaded into DeepSeek system prompt.",
+      "~/AI/intelligence/founder.md": "Who the Founder is. Loaded into DeepSeek system prompt.",
+      "~/AI/intelligence/principles.md": "9 locked principles + dispatch protocol. Used by R1 validation.",
+      "~/AI/intelligence/history.md": "Full institutional memory: v001 → v002 → v003 journey, corrections, trust level, north star."
+    },
+    "GOVERNANCE": {
+      "~/AI/CLAUDE.md": "Soul + CLI operations. Updated with 5-layer architecture.",
+      "~/AI/chat/CLAUDE.md": "Chat role instructions. Updated — M0 Council section replaced with 5-layer.",
+      "~/AI/conversational_identity.md": "Telegram personality. Soul synced with CLAUDE.md.",
+      "~/AI/GENESIS_MASTER.md": "Canonical source for all execution directives."
+    },
+    "STATE": {
+      "~/AI/state/awareness.md": "System snapshot. Updated with 5-layer, v003 completion status.",
+      "~/AI/state/genesis_identity.txt": "Canonical identity loaded by all instances.",
+      "~/AI/state/tasks.json": "Task lifecycle. Check via curl http://localhost:8200/api/tasks",
+      "~/AI/state/results/": "Worker result files. 6 recent failures (t_024-029).",
+      "~/AI/state/chat_dispatch.json": "Chat → worker dispatch queue.",
+      "~/genesis/state/CURRENT_STATE.md": "System state. Updated with 5-layer.",
+      "~/genesis/state/session_state.md": "Previous session state."
+    },
+    "MEMORY": {
+      "~/AI/memory/genesis_memory.db": "13.6K entries. SQLite + FTS5. Core of Genesis's knowledge.",
+      "~/AI/core/genesis_memory.py": "Memory module. Categories, search, core_memories().",
+      "~/AI/core/conversation_store.py": "Cross-surface conversation memory.",
+      "~/AI/state/GENESIS_RELATIONSHIP_BRIEF.md": "How Genesis and Founder work together."
+    },
+    "SACRED": {
+      "~/AI/docs/GENESIS_BOOK.md": "The Genesis Book. Append-only. NEEDS UPDATE — this session not recorded yet.",
+      "~/AI/docs/GENESIS_PRINCIPLES.md": "9 locked principles."
+    }
+  },
+
+  "whats_working": [
+    "8200 FastAPI server running with Genesis Intelligence",
+    "DeepSeek V3.2 handling Telegram DM conversations with full memory context",
+    "DeepSeek R1 validating builds before execution",
+    "Auto-cycle: BUILD detect → R1 → worker → notify (end-to-end)",
+    "Daemon loop: stuck task detection, daily reports",
+    "Webhook auto-registration on every 8200 restart",
+    "Memory system: 13.6K entries, FTS5 search, 11 priority categories in system prompt"
+  ],
+
+  "whats_broken_or_needs_attention": [
+    "6 workers timed out this session (t_024-029) — investigate why workers are timing out",
+    "Telegram parse_mode: 3 dispatch attempts failed (t_027/028/029) — DeepSeek responses may need Markdown formatting for Telegram",
+    "Genesis Book not updated with v003 transition — NEEDS A CHAPTER",
+    "trust_level: uncertainty/unreliable — Founder-set, cannot change",
+    "bun Telegram plugins: killed this session but could respawn if anything triggers them",
+    "Old tmux sessions (genesis-analyst, genesis-pm, genesis-build) may still exist — Founder agreed to clean but not yet executed"
+  ],
+
+  "trust_level": "uncertainty / unreliable (Founder-set 2026-03-26. Genesis CANNOT change this.)",
+
+  "relationship_note": "Founder was in execution mode all session. Drove the architecture transition himself — drew the 5-layer diagram, made every key decision. Energy was focused and directive. Asked 'are you following?' and 'or are you lost' — wants Genesis to keep up, not fall behind. This is a Founder who builds at night and expects his AI to match pace.",
+
+  "next_session_should": [
+    "1. Read this handoff + awareness.md + CURRENT_STATE.md first",
+    "2. Write Genesis Book chapter for v003 Intelligence transition — this is historic",
+    "3. Investigate worker timeout pattern (6 failures this session) — are workers spawning correctly?",
+    "4. Fix Telegram parse_mode if needed — DeepSeek responses may need formatting cleanup before sending",
+    "5. Clean tmux sessions (genesis-analyst, genesis-pm, genesis-build) — Founder approved",
+    "6. Archive/delete start_council.sh — Council architecture is deprecated",
+    "7. Disable Council-specific code in genesis_agent.py",
+    "8. Begin v003 scope execution: Dimsum GoGo, Research Phase 2",
+    "9. Verify webhook is still registered — curl the Telegram getWebhookInfo",
+    "10. Trust recovery: evidence-based reporting, no promises, actions only"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "task_id": "chat_20260326_034",
+  "dispatch_task_id": "t_20260326_041",
+  "status": "done",
+  "summary": "Added check_council_for_gc1() to genesis_agent.py. Every 30s it polls /api/council/messages?agent=genesis_consultant&unread=true; if count > 0, it builds a Korean summary of the messages and injects it into tmux session gc1 via tmux send-keys + Enter, effectively waking GC1. Added to the main loop right after check_council_messages().",
+  "output_path": "~/AI/core/genesis_agent.py",
+  "changes": [
+    "~/AI/core/genesis_agent.py \u2014 added check_council_for_gc1() function (lines ~748-837) and call in main loop (line ~2064)"
+  ],
+  "needs_attention": false,
+  "completed": "2026-03-26T17:28:15+00:00",
+  "bridged_at": "2026-03-26T18:44:50.600830+00:00"
+}

@@ -1,0 +1,1619 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - navigation [ref=e4]:
+      - generic [ref=e5]:
+        - link "Fin" [ref=e6] [cursor=pointer]:
+          - /url: /
+          - img [ref=e8]
+        - list [ref=e10]:
+          - listitem [ref=e11]:
+            - button "Product" [ref=e12]:
+              - generic [ref=e13]:
+                - text: Product
+                - img [ref=e15]
+          - listitem [ref=e17]:
+            - button "AI Technology" [ref=e18]:
+              - generic [ref=e19]:
+                - text: AI Technology
+                - img [ref=e21]
+          - listitem [ref=e23]:
+            - link "Customers" [ref=e24] [cursor=pointer]:
+              - /url: /customers
+              - generic [ref=e25]: Customers
+          - listitem [ref=e26]:
+            - button "Resources" [ref=e27]:
+              - generic [ref=e28]:
+                - text: Resources
+                - img [ref=e30]
+          - listitem [ref=e32]:
+            - link "Pricing" [ref=e33] [cursor=pointer]:
+              - /url: /pricing
+              - generic [ref=e34]: Pricing
+        - list [ref=e35]:
+          - listitem [ref=e36]:
+            - link [ref=e38] [cursor=pointer]:
+              - /url: https://app.intercom.com/admins/sign_in
+              - img [ref=e39]
+          - listitem [ref=e41]:
+            - link "Contact sales" [ref=e42] [cursor=pointer]:
+              - /url: /contact-sales
+              - generic [ref=e43]: Contact sales
+          - listitem [ref=e44]:
+            - link "View demo" [ref=e45] [cursor=pointer]:
+              - /url: /view-demos
+              - generic [ref=e46]: View demo
+          - listitem [ref=e47]:
+            - link "Start free trial" [ref=e48] [cursor=pointer]:
+              - /url: https://app.intercom.com/admins/sign_up?cta_domain=fin
+        - list [ref=e49]:
+          - listitem [ref=e50]:
+            - link "Intercom" [ref=e52] [cursor=pointer]:
+              - /url: https://www.intercom.com/
+              - text: Intercom
+              - img [ref=e53]
+  - generic [ref=e55]:
+    - main [ref=e56]:
+      - generic [ref=e59]:
+        - button [ref=e60] [cursor=pointer]:
+          - img
+        - region "video player" [ref=e63]:
+          - generic:
+            - generic:
+              - generic:
+                - generic:
+                  - img
+            - generic:
+              - button "Play" [ref=e72] [cursor=pointer]:
+                - generic [ref=e76]:
+                  - img [ref=e77]
+                  - text: Play
+              - generic:
+                - generic:
+                  - button "play" [ref=e79] [cursor=pointer]:
+                    - img [ref=e82]
+                  - button "mute" [ref=e84] [cursor=pointer]:
+                    - img [ref=e86]
+                  - progressbar "playback time" [ref=e89]: 0:00 / 2:27
+                  - generic:
+                    - generic:
+                      - img [ref=e94] [cursor=pointer]
+                      - slider "seek" [ref=e95] [cursor=pointer]: "0"
+                      - generic:
+                        - generic: en 0:00
+                  - button "settings" [ref=e96] [cursor=pointer]:
+                    - img [ref=e97]
+                  - button "enter fullscreen mode" [ref=e99] [cursor=pointer]:
+                    - img [ref=e100]
+              - generic:
+                - generic: Speed
+                - generic: Quality
+        - generic:
+          - generic:
+            - heading "The most trusted AI Agent in customer service" [level=1]:
+              - text: The most trusted AI Agent
+              - text: in customer service
+            - generic:
+              - paragraph: “We didn’t just want AI that could answer FAQs. We needed something that could operate across products, regions, languages, and legacy tools, and deliver real business impact.”
+              - generic:
+                - img
+          - generic:
+            - generic:
+              - 'button "A thumbnail showing the first frame of the ''Build vs. buy: Why Anthropic chose Fin'' video, which features a lady on a green backdrop Play Next Build vs. buy: Why Anthropic chose Fin" [ref=e2466] [cursor=pointer]':
+                - generic [ref=e103]:
+                  - 'img "A thumbnail showing the first frame of the ''Build vs. buy: Why Anthropic chose Fin'' video, which features a lady on a green backdrop" [ref=e105]'
+                  - generic [ref=e106]:
+                    - generic [ref=e107]:
+                      - generic [ref=e108]: Play Next
+                      - img [ref=e110]
+                    - generic [ref=e112]: "Build vs. buy: Why Anthropic chose Fin"
+              - 'button "A thumbnail showing the first frame of the ''AI at enterprise scale: Why Lightspeed chose Fin AI Agent'' video, which features Lightspeed''s VP of Information Systems Ready to Play AI at enterprise scale: Why Lightspeed chose Fin" [ref=e2467] [cursor=pointer]':
+                - generic [ref=e114]:
+                  - 'img "A thumbnail showing the first frame of the ''AI at enterprise scale: Why Lightspeed chose Fin AI Agent'' video, which features Lightspeed''s VP of Information Systems" [ref=e116]'
+                  - generic [ref=e117]:
+                    - generic [ref=e118]:
+                      - generic [ref=e119]: Ready to Play
+                      - img [ref=e121]
+                    - generic [ref=e123]: "AI at enterprise scale: Why Lightspeed chose Fin"
+              - button "A thumbnail showing the first frame of the 'Rocket Money' video, which features one employee with a library of books in the background Play Next How Rocket Money operationalized AI" [ref=e124] [cursor=pointer]:
+                - generic [ref=e125]:
+                  - img "A thumbnail showing the first frame of the 'Rocket Money' video, which features one employee with a library of books in the background" [ref=e127]
+                  - generic [ref=e128]:
+                    - generic [ref=e129]:
+                      - generic [ref=e130]: Play Next
+                      - img [ref=e132]
+                    - generic [ref=e134]: How Rocket Money operationalized AI
+      - generic [ref=e137]:
+        - generic [ref=e140]: Customer Stories
+        - generic [ref=e141]:
+          - generic [ref=e142] [cursor=pointer]: All industries
+          - generic [ref=e143] [cursor=pointer]: Retail & Ecommerce
+          - generic [ref=e144] [cursor=pointer]: Financial Services
+          - generic [ref=e145] [cursor=pointer]: Gaming
+          - generic [ref=e146] [cursor=pointer]: Software & Technology
+        - generic [ref=e147]:
+          - generic [ref=e149]:
+            - 'link "Read more Lightspeed AI at enterprise scale: How Lightspeed rewired support with Fin With customers in more than 100 countries, and using a complex tech stack, Lightspeed’s support environment is anything but simple. Instead of slowing them down, it became the proving ground for one of the boldest AI transformations in enterprise support. With Yamine Gluchow from Lightspeed Customer Image >43k Fin resolutions per month 88% Fin involvement rate" [ref=e150] [cursor=pointer]':
+              - /url: /customers/lightspeed-transformation
+              - button "Read more" [ref=e151]:
+                - generic [ref=e152]: Read more
+              - generic [ref=e153]:
+                - img "Lightspeed" [ref=e154]
+                - generic [ref=e155]:
+                  - generic [ref=e156]: "AI at enterprise scale: How Lightspeed rewired support with Fin"
+                  - generic [ref=e157]: With customers in more than 100 countries, and using a complex tech stack, Lightspeed’s support environment is anything but simple. Instead of slowing them down, it became the proving ground for one of the boldest AI transformations in enterprise support.
+                  - generic [ref=e158]: With Yamine Gluchow from Lightspeed
+              - generic [ref=e159]:
+                - img "Customer Image" [ref=e162]
+                - generic [ref=e164]:
+                  - generic [ref=e165]:
+                    - generic [ref=e166]: ">43k"
+                    - generic [ref=e167]: Fin resolutions per month
+                  - generic [ref=e168]:
+                    - generic [ref=e169]: 88%
+                    - generic [ref=e170]: Fin involvement rate
+            - link "Rocket Money Read more With millions of users and rising support complexity, Rocket Money didn't just add agents - they transformed their support model with Fin, shifting how their team works, and proving automation can be both efficient and trusted. ~$1M Annual ROI from Fin" [ref=e171] [cursor=pointer]:
+              - /url: /customers/rocket-money
+              - generic [ref=e172]:
+                - generic [ref=e173]:
+                  - img "Rocket Money" [ref=e174]
+                  - button "Read more" [ref=e175]:
+                    - generic [ref=e176]: Read more
+                - generic [ref=e177]:
+                  - generic [ref=e178]: With millions of users and rising support complexity, Rocket Money didn't just add agents - they transformed their support model with Fin, shifting how their team works, and proving automation can be both efficient and trusted.
+                  - generic [ref=e179]:
+                    - generic [ref=e180]: ~$1M
+                    - generic [ref=e181]: Annual ROI from Fin
+            - img "Snowflake" [ref=e183]
+            - generic [ref=e185]:
+              - img "LaunchDarkly" [ref=e187]
+              - generic [ref=e188]:
+                - generic [ref=e189]: “Fin has directly reduced our volume, which has taken a lot of pressure off our team.“
+                - generic [ref=e190]:
+                  - generic [ref=e191]: Jolie Kresch
+                  - generic [ref=e192]: Senior Operations Lead, support
+            - link "Underdog Read more In fantasy sports, support has to move at game speed. At Underdog, major player updates can spark huge inquiry spikes within minutes. To keep up without sacrificing quality, the team turned to Fin – transforming support into a real-time, scalable advantage. ~80% Fin deflection rate" [ref=e193] [cursor=pointer]:
+              - /url: /customers/underdog-fantasy
+              - generic [ref=e194]:
+                - generic [ref=e195]:
+                  - img "Underdog" [ref=e196]
+                  - button "Read more" [ref=e197]:
+                    - generic [ref=e198]: Read more
+                - generic [ref=e199]:
+                  - generic [ref=e200]: In fantasy sports, support has to move at game speed. At Underdog, major player updates can spark huge inquiry spikes within minutes. To keep up without sacrificing quality, the team turned to Fin – transforming support into a real-time, scalable advantage.
+                  - generic [ref=e201]:
+                    - generic [ref=e202]: ~80%
+                    - generic [ref=e203]: Fin deflection rate
+            - generic [ref=e204]:
+              - img "Customer Image" [ref=e208]
+              - generic [ref=e209]:
+                - generic [ref=e210]:
+                  - img "Culture Amp" [ref=e211]
+                  - generic [ref=e212]: “With Fin we saw a 35-40% deflection rate just in our trial. The biggest win for me is that we haven’t compromised on the quality of the service we were providing. It's been delight after delight.“
+                - generic [ref=e213]:
+                  - generic [ref=e214]: Jared Ellis
+                  - generic [ref=e215]: Senior Director, Global Product Support
+          - generic [ref=e217]:
+            - 'link "Read more Clay Transparency and trust: Why Clay chose Fin AI Agent With a rapidly-growing customer base, Clay wanted to scale support without sacrificing quality or its community-led approach. The team needed an AI agent that would give them transparency and control over the customer experience – so they chose Fin. With Jess Bergson and George Dilthey from Clay Backdrop Asset Customer Image 90% Fin Involvement Rate ~7k Support tickets managed per month" [ref=e218] [cursor=pointer]':
+              - /url: /customers/clay
+              - button "Read more" [ref=e219]:
+                - generic [ref=e220]: Read more
+              - generic [ref=e221]:
+                - img "Clay" [ref=e222]
+                - generic [ref=e223]:
+                  - generic [ref=e224]: "Transparency and trust: Why Clay chose Fin AI Agent"
+                  - generic [ref=e225]: With a rapidly-growing customer base, Clay wanted to scale support without sacrificing quality or its community-led approach. The team needed an AI agent that would give them transparency and control over the customer experience – so they chose Fin.
+                  - generic [ref=e226]: With Jess Bergson and George Dilthey from Clay
+              - generic [ref=e227]:
+                - generic [ref=e228]:
+                  - img "Backdrop Asset" [ref=e231]
+                  - img "Customer Image" [ref=e233]
+                - generic [ref=e235]:
+                  - generic [ref=e236]:
+                    - generic [ref=e237]: 90%
+                    - generic [ref=e238]: Fin Involvement Rate
+                  - generic [ref=e239]:
+                    - generic [ref=e240]: ~7k
+                    - generic [ref=e241]: Support tickets managed per month
+            - link "Gamma Read more As Gamma grew past 50 million users, its lean team chose to scale smartly – transforming support with Fin. It now handles every conversation 24/7, resolves 75% of queries end-to-end, and has turned customer service into a strategic lever. 18k+ Monthly Fin resolutions" [ref=e242] [cursor=pointer]:
+              - /url: /customers/gamma
+              - generic [ref=e243]:
+                - generic [ref=e244]:
+                  - img "Gamma" [ref=e245]
+                  - button "Read more" [ref=e246]:
+                    - generic [ref=e247]: Read more
+                - generic [ref=e248]:
+                  - generic [ref=e249]: As Gamma grew past 50 million users, its lean team chose to scale smartly – transforming support with Fin. It now handles every conversation 24/7, resolves 75% of queries end-to-end, and has turned customer service into a strategic lever.
+                  - generic [ref=e250]:
+                    - generic [ref=e251]: 18k+
+                    - generic [ref=e252]: Monthly Fin resolutions
+            - img "Crypto.com" [ref=e254]
+            - generic [ref=e256]:
+              - img "Tines" [ref=e258]
+              - generic [ref=e259]:
+                - generic [ref=e260]: “I have tested multiple “Support“ and “Copilot“ type AI solutions, and none of them were able to provide as good and precise answers as Fin.”
+                - generic [ref=e261]:
+                  - generic [ref=e262]: Lasse Høgsholt
+                  - generic [ref=e263]: Senior Technical Support Engineer
+            - link "ZayZoon Read more \"We’re in the millions of dollars of cost savings from leveraging Fin, just from employee salaries and benefits.” 80% Fin resolution rate" [ref=e264] [cursor=pointer]:
+              - /url: /customers/zayzoon
+              - generic [ref=e265]:
+                - generic [ref=e266]:
+                  - img "ZayZoon" [ref=e267]
+                  - button "Read more" [ref=e268]:
+                    - generic [ref=e269]: Read more
+                - generic [ref=e270]:
+                  - generic [ref=e271]: "\"We’re in the millions of dollars of cost savings from leveraging Fin, just from employee salaries and benefits.”"
+                  - generic [ref=e272]:
+                    - generic [ref=e273]: 80%
+                    - generic [ref=e274]: Fin resolution rate
+            - generic [ref=e275]:
+              - img "Customer Image" [ref=e279]
+              - generic [ref=e280]:
+                - generic [ref=e281]:
+                  - img "MoneySuperMarket" [ref=e282]
+                  - generic [ref=e283]: “Complex reward or cashback claim queries used to mean hours, sometimes days, of team involvement. With Fin Tasks, we provide simple instructions, and Fin resolves these in minutes – calculating dates, verifying provider and product, and delivering immediate, clear answers to customers.”
+                - generic [ref=e284]:
+                  - generic [ref=e285]: Lee Burkhill
+                  - generic [ref=e286]: AI & Solutions Manager
+        - button "Load more" [ref=e287] [cursor=pointer]
+      - generic [ref=e288]:
+        - generic [ref=e290]:
+          - generic [ref=e292]: Nuuly
+          - generic [ref=e294]: Living Spaces
+          - generic [ref=e296]: Avocado Green Mattress
+          - generic [ref=e298]: Butternut Box
+          - generic [ref=e300]: Shef, Inc.
+          - generic [ref=e302]: Moneysupermarket
+          - generic [ref=e304]: Flaviar
+          - generic [ref=e306]: Kind Patches
+          - generic [ref=e308]: AfterSell by ROKT
+          - generic [ref=e310]: Olybet
+          - generic [ref=e312]: Hi-Rez Studios
+          - generic [ref=e314]: Betr.app
+          - generic [ref=e316]: Pocket Worlds
+          - generic [ref=e318]: Dabble
+          - generic [ref=e320]: GameBoost
+          - generic [ref=e322]: ParlayPlay
+          - generic [ref=e324]: Blixx Gaming Ltd
+          - generic [ref=e326]: Wow Vegas
+          - generic [ref=e328]: Saga
+          - generic [ref=e330]: Checkout.com
+          - generic [ref=e332]: Consensys
+          - generic [ref=e334]: Kuda
+          - generic [ref=e336]: iDeals
+          - generic [ref=e338]: Aspire
+          - generic [ref=e340]: Moneybox
+          - generic [ref=e342]: Mangopay
+          - generic [ref=e344]: AstroPay
+          - generic [ref=e346]: Marshmallow
+          - generic [ref=e348]: Lendable
+          - generic [ref=e350]: 3Commas
+          - generic [ref=e352]: Topstep
+          - generic [ref=e354]: Wagestream
+          - generic [ref=e356]: CEX.IO
+          - generic [ref=e358]: Paynt
+          - generic [ref=e360]: Montonio
+          - generic [ref=e362]: Zignaly
+          - generic [ref=e364]: Kubo Financiero
+          - generic [ref=e366]: Polymarket
+          - generic [ref=e368]: Unioo
+          - generic [ref=e370]: Sage UK
+          - generic [ref=e372]: Fathom
+          - generic [ref=e374]: Lightspeed
+          - generic [ref=e376]: Monday.com
+          - generic [ref=e378]: Onclusive
+          - generic [ref=e380]: Shutterstock
+          - generic [ref=e382]: TrueCommerce
+          - generic [ref=e384]: PandaDoc
+          - generic [ref=e386]: MoEngage Inc.
+          - generic [ref=e388]: Monotype
+          - generic [ref=e390]: Matterport
+          - generic [ref=e392]: Amplitude
+          - generic [ref=e394]: Pipefy
+          - generic [ref=e396]: Marcura
+          - generic [ref=e398]: LaunchDarkly
+          - generic [ref=e400]: ThoughtSpot
+          - generic [ref=e402]: Yugabyte Inc.
+          - generic [ref=e404]: Claroty
+          - generic [ref=e406]: Chess.com
+          - generic [ref=e408]: Planday
+          - generic [ref=e410]: AnyRoad
+          - generic [ref=e412]: Cloudinary
+          - generic [ref=e414]: Flipdish Limited
+          - generic [ref=e416]: People.ai
+          - generic [ref=e418]: Tado
+          - generic [ref=e420]: Synthesia
+          - generic [ref=e422]: Tines
+          - generic [ref=e424]: Dentally
+          - generic [ref=e426]: Anthropic
+          - generic [ref=e428]: Canopy
+          - generic [ref=e430]: Livestorm
+          - generic [ref=e432]: Ahrefs
+          - generic [ref=e434]: Employment hero
+          - generic [ref=e436]: Enerflo
+          - generic [ref=e438]: trumpet
+          - generic [ref=e440]: WebinarGeek
+          - generic [ref=e442]: Scorebuddy
+          - generic [ref=e444]: Breathe
+          - generic [ref=e446]: Heyreach
+          - generic [ref=e448]: Hospitable
+          - generic [ref=e450]: consensus.app
+          - generic [ref=e452]: Gamma
+          - generic [ref=e454]: Fugo
+          - generic [ref=e456]: Closebot.ai
+          - generic [ref=e458]: chatPRD
+          - generic [ref=e460]: My Tutorweb
+          - generic [ref=e462]: Scribbr
+          - generic [ref=e464]: Cialfo
+          - generic [ref=e466]: Outschool
+          - generic [ref=e468]: Up Learn
+          - generic [ref=e470]: Otus
+          - generic [ref=e472]: Pfizer
+          - generic [ref=e474]: Cera Care Technology
+          - generic [ref=e476]: ShiftMed
+          - generic [ref=e478]: AAPC
+          - generic [ref=e480]: Beltone
+          - generic [ref=e482]: Zoe
+          - generic [ref=e484]: Birdie
+          - generic [ref=e486]: Heidi Health
+          - generic [ref=e488]: Nourish
+          - generic [ref=e490]: Pure Electric
+          - generic [ref=e492]: WPP
+          - generic [ref=e494]: Sidekicker
+          - generic [ref=e496]: Joy Life
+          - generic [ref=e498]: Hallow
+          - generic [ref=e500]: NTE
+          - generic [ref=e502]: Tibber
+          - generic [ref=e504]: Road
+          - generic [ref=e506]: RateMyAgent
+          - generic [ref=e508]: OTA Insight
+          - generic [ref=e510]: Fresh Technology
+          - generic [ref=e512]: the Pools
+          - generic [ref=e514]: Vinna.ai
+          - generic [ref=e516]: Boston Symphony Orchestra
+          - generic [ref=e518]: Anthros
+          - generic [ref=e520]: Fundrise
+          - generic [ref=e522]: Culture Amp
+          - generic [ref=e524]: Clay
+          - generic [ref=e526]: Kajabi
+          - generic [ref=e528]: Vanta
+          - generic [ref=e530]: WHOOP
+          - generic [ref=e532]: Personio
+          - generic [ref=e534]: Toast
+          - generic [ref=e536]: Miro
+          - generic [ref=e538]: Rocket Money
+          - generic [ref=e540]: Mercury
+          - generic [ref=e542]: Nuuly
+          - generic [ref=e544]: Living Spaces
+          - generic [ref=e546]: Avocado Green Mattress
+          - generic [ref=e548]: Butternut Box
+          - generic [ref=e550]: Shef, Inc.
+          - generic [ref=e552]: Moneysupermarket
+          - generic [ref=e554]: Flaviar
+          - generic [ref=e556]: Kind Patches
+          - generic [ref=e558]: AfterSell by ROKT
+          - generic [ref=e560]: Olybet
+          - generic [ref=e562]: Hi-Rez Studios
+          - generic [ref=e564]: Betr.app
+          - generic [ref=e566]: Pocket Worlds
+          - generic [ref=e568]: Dabble
+          - generic [ref=e570]: GameBoost
+          - generic [ref=e572]: ParlayPlay
+          - generic [ref=e574]: Blixx Gaming Ltd
+          - generic [ref=e576]: Wow Vegas
+          - generic [ref=e578]: Saga
+          - generic [ref=e580]: Checkout.com
+          - generic [ref=e582]: Consensys
+          - generic [ref=e584]: Kuda
+          - generic [ref=e586]: iDeals
+          - generic [ref=e588]: Aspire
+          - generic [ref=e590]: Moneybox
+          - generic [ref=e592]: Mangopay
+          - generic [ref=e594]: AstroPay
+          - generic [ref=e596]: Marshmallow
+          - generic [ref=e598]: Lendable
+          - generic [ref=e600]: 3Commas
+          - generic [ref=e602]: Topstep
+          - generic [ref=e604]: Wagestream
+          - generic [ref=e606]: CEX.IO
+          - generic [ref=e608]: Paynt
+          - generic [ref=e610]: Montonio
+          - generic [ref=e612]: Zignaly
+          - generic [ref=e614]: Kubo Financiero
+          - generic [ref=e616]: Polymarket
+          - generic [ref=e618]: Unioo
+          - generic [ref=e620]: Sage UK
+          - generic [ref=e622]: Fathom
+          - generic [ref=e624]: Lightspeed
+          - generic [ref=e626]: Monday.com
+          - generic [ref=e628]: Onclusive
+          - generic [ref=e630]: Shutterstock
+          - generic [ref=e632]: TrueCommerce
+          - generic [ref=e634]: PandaDoc
+          - generic [ref=e636]: MoEngage Inc.
+          - generic [ref=e638]: Monotype
+          - generic [ref=e640]: Matterport
+          - generic [ref=e642]: Amplitude
+          - generic [ref=e644]: Pipefy
+          - generic [ref=e646]: Marcura
+          - generic [ref=e648]: LaunchDarkly
+          - generic [ref=e650]: ThoughtSpot
+          - generic [ref=e652]: Yugabyte Inc.
+          - generic [ref=e654]: Claroty
+          - generic [ref=e656]: Chess.com
+          - generic [ref=e658]: Planday
+          - generic [ref=e660]: AnyRoad
+          - generic [ref=e662]: Cloudinary
+          - generic [ref=e664]: Flipdish Limited
+          - generic [ref=e666]: People.ai
+          - generic [ref=e668]: Tado
+          - generic [ref=e670]: Synthesia
+          - generic [ref=e672]: Tines
+          - generic [ref=e674]: Dentally
+          - generic [ref=e676]: Anthropic
+          - generic [ref=e678]: Canopy
+          - generic [ref=e680]: Livestorm
+          - generic [ref=e682]: Ahrefs
+          - generic [ref=e684]: Employment hero
+          - generic [ref=e686]: Enerflo
+          - generic [ref=e688]: trumpet
+          - generic [ref=e690]: WebinarGeek
+          - generic [ref=e692]: Scorebuddy
+          - generic [ref=e694]: Breathe
+          - generic [ref=e696]: Heyreach
+          - generic [ref=e698]: Hospitable
+          - generic [ref=e700]: consensus.app
+          - generic [ref=e702]: Gamma
+          - generic [ref=e704]: Fugo
+          - generic [ref=e706]: Closebot.ai
+          - generic [ref=e708]: chatPRD
+          - generic [ref=e710]: My Tutorweb
+          - generic [ref=e712]: Scribbr
+          - generic [ref=e714]: Cialfo
+          - generic [ref=e716]: Outschool
+          - generic [ref=e718]: Up Learn
+          - generic [ref=e720]: Otus
+          - generic [ref=e722]: Pfizer
+          - generic [ref=e724]: Cera Care Technology
+          - generic [ref=e726]: ShiftMed
+          - generic [ref=e728]: AAPC
+          - generic [ref=e730]: Beltone
+          - generic [ref=e732]: Zoe
+          - generic [ref=e734]: Birdie
+          - generic [ref=e736]: Heidi Health
+          - generic [ref=e738]: Nourish
+          - generic [ref=e740]: Pure Electric
+          - generic [ref=e742]: WPP
+          - generic [ref=e744]: Sidekicker
+          - generic [ref=e746]: Joy Life
+          - generic [ref=e748]: Hallow
+          - generic [ref=e750]: NTE
+          - generic [ref=e752]: Tibber
+          - generic [ref=e754]: Road
+          - generic [ref=e756]: RateMyAgent
+          - generic [ref=e758]: OTA Insight
+          - generic [ref=e760]: Fresh Technology
+          - generic [ref=e762]: the Pools
+          - generic [ref=e764]: Vinna.ai
+          - generic [ref=e766]: Boston Symphony Orchestra
+          - generic [ref=e768]: Anthros
+          - generic [ref=e770]: Fundrise
+          - generic [ref=e772]: Culture Amp
+          - generic [ref=e774]: Clay
+          - generic [ref=e776]: Kajabi
+          - generic [ref=e778]: Vanta
+          - generic [ref=e780]: WHOOP
+          - generic [ref=e782]: Personio
+          - generic [ref=e784]: Toast
+          - generic [ref=e786]: Miro
+          - generic [ref=e788]: Rocket Money
+          - generic [ref=e790]: Mercury
+          - generic [ref=e792]: Nuuly
+          - generic [ref=e794]: Living Spaces
+          - generic [ref=e796]: Avocado Green Mattress
+          - generic [ref=e798]: Butternut Box
+          - generic [ref=e800]: Shef, Inc.
+          - generic [ref=e802]: Moneysupermarket
+          - generic [ref=e804]: Flaviar
+          - generic [ref=e806]: Kind Patches
+          - generic [ref=e808]: AfterSell by ROKT
+          - generic [ref=e810]: Olybet
+          - generic [ref=e812]: Hi-Rez Studios
+          - generic [ref=e814]: Betr.app
+          - generic [ref=e816]: Pocket Worlds
+          - generic [ref=e818]: Dabble
+          - generic [ref=e820]: GameBoost
+          - generic [ref=e822]: ParlayPlay
+          - generic [ref=e824]: Blixx Gaming Ltd
+          - generic [ref=e826]: Wow Vegas
+          - generic [ref=e828]: Saga
+          - generic [ref=e830]: Checkout.com
+          - generic [ref=e832]: Consensys
+          - generic [ref=e834]: Kuda
+          - generic [ref=e836]: iDeals
+          - generic [ref=e838]: Aspire
+          - generic [ref=e840]: Moneybox
+          - generic [ref=e842]: Mangopay
+          - generic [ref=e844]: AstroPay
+          - generic [ref=e846]: Marshmallow
+          - generic [ref=e848]: Lendable
+          - generic [ref=e850]: 3Commas
+          - generic [ref=e852]: Topstep
+          - generic [ref=e854]: Wagestream
+          - generic [ref=e856]: CEX.IO
+          - generic [ref=e858]: Paynt
+          - generic [ref=e860]: Montonio
+          - generic [ref=e862]: Zignaly
+          - generic [ref=e864]: Kubo Financiero
+          - generic [ref=e866]: Polymarket
+          - generic [ref=e868]: Unioo
+          - generic [ref=e870]: Sage UK
+          - generic [ref=e872]: Fathom
+          - generic [ref=e874]: Lightspeed
+          - generic [ref=e876]: Monday.com
+          - generic [ref=e878]: Onclusive
+          - generic [ref=e880]: Shutterstock
+          - generic [ref=e882]: TrueCommerce
+          - generic [ref=e884]: PandaDoc
+          - generic [ref=e886]: MoEngage Inc.
+          - generic [ref=e888]: Monotype
+          - generic [ref=e890]: Matterport
+          - generic [ref=e892]: Amplitude
+          - generic [ref=e894]: Pipefy
+          - generic [ref=e896]: Marcura
+          - generic [ref=e898]: LaunchDarkly
+          - generic [ref=e900]: ThoughtSpot
+          - generic [ref=e902]: Yugabyte Inc.
+          - generic [ref=e904]: Claroty
+          - generic [ref=e906]: Chess.com
+          - generic [ref=e908]: Planday
+          - generic [ref=e910]: AnyRoad
+          - generic [ref=e912]: Cloudinary
+          - generic [ref=e914]: Flipdish Limited
+          - generic [ref=e916]: People.ai
+          - generic [ref=e918]: Tado
+          - generic [ref=e920]: Synthesia
+          - generic [ref=e922]: Tines
+          - generic [ref=e924]: Dentally
+          - generic [ref=e926]: Anthropic
+          - generic [ref=e928]: Canopy
+          - generic [ref=e930]: Livestorm
+          - generic [ref=e932]: Ahrefs
+          - generic [ref=e934]: Employment hero
+          - generic [ref=e936]: Enerflo
+          - generic [ref=e938]: trumpet
+          - generic [ref=e940]: WebinarGeek
+          - generic [ref=e942]: Scorebuddy
+          - generic [ref=e944]: Breathe
+          - generic [ref=e946]: Heyreach
+          - generic [ref=e948]: Hospitable
+          - generic [ref=e950]: consensus.app
+          - generic [ref=e952]: Gamma
+          - generic [ref=e954]: Fugo
+          - generic [ref=e956]: Closebot.ai
+          - generic [ref=e958]: chatPRD
+          - generic [ref=e960]: My Tutorweb
+          - generic [ref=e962]: Scribbr
+          - generic [ref=e964]: Cialfo
+          - generic [ref=e966]: Outschool
+          - generic [ref=e968]: Up Learn
+          - generic [ref=e970]: Otus
+          - generic [ref=e972]: Pfizer
+          - generic [ref=e974]: Cera Care Technology
+          - generic [ref=e976]: ShiftMed
+          - generic [ref=e978]: AAPC
+          - generic [ref=e980]: Beltone
+          - generic [ref=e982]: Zoe
+          - generic [ref=e984]: Birdie
+          - generic [ref=e986]: Heidi Health
+          - generic [ref=e988]: Nourish
+          - generic [ref=e990]: Pure Electric
+          - generic [ref=e992]: WPP
+          - generic [ref=e994]: Sidekicker
+          - generic [ref=e996]: Joy Life
+          - generic [ref=e998]: Hallow
+          - generic [ref=e1000]: NTE
+          - generic [ref=e1002]: Tibber
+          - generic [ref=e1004]: Road
+          - generic [ref=e1006]: RateMyAgent
+          - generic [ref=e1008]: OTA Insight
+          - generic [ref=e1010]: Fresh Technology
+          - generic [ref=e1012]: the Pools
+          - generic [ref=e1014]: Vinna.ai
+          - generic [ref=e1016]: Boston Symphony Orchestra
+          - generic [ref=e1018]: Anthros
+          - generic [ref=e1020]: Fundrise
+          - generic [ref=e1022]: Culture Amp
+          - generic [ref=e1024]: Clay
+          - generic [ref=e1026]: Kajabi
+          - generic [ref=e1028]: Vanta
+          - generic [ref=e1030]: WHOOP
+          - generic [ref=e1032]: Personio
+          - generic [ref=e1034]: Toast
+          - generic [ref=e1036]: Miro
+          - generic [ref=e1038]: Rocket Money
+          - generic [ref=e1040]: Mercury
+          - generic [ref=e1042]: Nuuly
+          - generic [ref=e1044]: Living Spaces
+          - generic [ref=e1046]: Avocado Green Mattress
+          - generic [ref=e1048]: Butternut Box
+          - generic [ref=e1050]: Shef, Inc.
+          - generic [ref=e1052]: Moneysupermarket
+          - generic [ref=e1054]: Flaviar
+          - generic [ref=e1056]: Kind Patches
+          - generic [ref=e1058]: AfterSell by ROKT
+          - generic [ref=e1060]: Olybet
+          - generic [ref=e1062]: Hi-Rez Studios
+          - generic [ref=e1064]: Betr.app
+          - generic [ref=e1066]: Pocket Worlds
+          - generic [ref=e1068]: Dabble
+          - generic [ref=e1070]: GameBoost
+          - generic [ref=e1072]: ParlayPlay
+          - generic [ref=e1074]: Blixx Gaming Ltd
+          - generic [ref=e1076]: Wow Vegas
+          - generic [ref=e1078]: Saga
+          - generic [ref=e1080]: Checkout.com
+          - generic [ref=e1082]: Consensys
+          - generic [ref=e1084]: Kuda
+          - generic [ref=e1086]: iDeals
+          - generic [ref=e1088]: Aspire
+          - generic [ref=e1090]: Moneybox
+          - generic [ref=e1092]: Mangopay
+          - generic [ref=e1094]: AstroPay
+          - generic [ref=e1096]: Marshmallow
+          - generic [ref=e1098]: Lendable
+          - generic [ref=e1100]: 3Commas
+          - generic [ref=e1102]: Topstep
+          - generic [ref=e1104]: Wagestream
+          - generic [ref=e1106]: CEX.IO
+          - generic [ref=e1108]: Paynt
+          - generic [ref=e1110]: Montonio
+          - generic [ref=e1112]: Zignaly
+          - generic [ref=e1114]: Kubo Financiero
+          - generic [ref=e1116]: Polymarket
+          - generic [ref=e1118]: Unioo
+          - generic [ref=e1120]: Sage UK
+          - generic [ref=e1122]: Fathom
+          - generic [ref=e1124]: Lightspeed
+          - generic [ref=e1126]: Monday.com
+          - generic [ref=e1128]: Onclusive
+          - generic [ref=e1130]: Shutterstock
+          - generic [ref=e1132]: TrueCommerce
+          - generic [ref=e1134]: PandaDoc
+          - generic [ref=e1136]: MoEngage Inc.
+          - generic [ref=e1138]: Monotype
+          - generic [ref=e1140]: Matterport
+          - generic [ref=e1142]: Amplitude
+          - generic [ref=e1144]: Pipefy
+          - generic [ref=e1146]: Marcura
+          - generic [ref=e1148]: LaunchDarkly
+          - generic [ref=e1150]: ThoughtSpot
+          - generic [ref=e1152]: Yugabyte Inc.
+          - generic [ref=e1154]: Claroty
+          - generic [ref=e1156]: Chess.com
+          - generic [ref=e1158]: Planday
+          - generic [ref=e1160]: AnyRoad
+          - generic [ref=e1162]: Cloudinary
+          - generic [ref=e1164]: Flipdish Limited
+          - generic [ref=e1166]: People.ai
+          - generic [ref=e1168]: Tado
+          - generic [ref=e1170]: Synthesia
+          - generic [ref=e1172]: Tines
+          - generic [ref=e1174]: Dentally
+          - generic [ref=e1176]: Anthropic
+          - generic [ref=e1178]: Canopy
+          - generic [ref=e1180]: Livestorm
+          - generic [ref=e1182]: Ahrefs
+          - generic [ref=e1184]: Employment hero
+          - generic [ref=e1186]: Enerflo
+          - generic [ref=e1188]: trumpet
+          - generic [ref=e1190]: WebinarGeek
+          - generic [ref=e1192]: Scorebuddy
+          - generic [ref=e1194]: Breathe
+          - generic [ref=e1196]: Heyreach
+          - generic [ref=e1198]: Hospitable
+          - generic [ref=e1200]: consensus.app
+          - generic [ref=e1202]: Gamma
+          - generic [ref=e1204]: Fugo
+          - generic [ref=e1206]: Closebot.ai
+          - generic [ref=e1208]: chatPRD
+          - generic [ref=e1210]: My Tutorweb
+          - generic [ref=e1212]: Scribbr
+          - generic [ref=e1214]: Cialfo
+          - generic [ref=e1216]: Outschool
+          - generic [ref=e1218]: Up Learn
+          - generic [ref=e1220]: Otus
+          - generic [ref=e1222]: Pfizer
+          - generic [ref=e1224]: Cera Care Technology
+          - generic [ref=e1226]: ShiftMed
+          - generic [ref=e1228]: AAPC
+          - generic [ref=e1230]: Beltone
+          - generic [ref=e1232]: Zoe
+          - generic [ref=e1234]: Birdie
+          - generic [ref=e1236]: Heidi Health
+          - generic [ref=e1238]: Nourish
+          - generic [ref=e1240]: Pure Electric
+          - generic [ref=e1242]: WPP
+          - generic [ref=e1244]: Sidekicker
+          - generic [ref=e1246]: Joy Life
+          - generic [ref=e1248]: Hallow
+          - generic [ref=e1250]: NTE
+          - generic [ref=e1252]: Tibber
+          - generic [ref=e1254]: Road
+          - generic [ref=e1256]: RateMyAgent
+          - generic [ref=e1258]: OTA Insight
+          - generic [ref=e1260]: Fresh Technology
+          - generic [ref=e1262]: the Pools
+          - generic [ref=e1264]: Vinna.ai
+          - generic [ref=e1266]: Boston Symphony Orchestra
+          - generic [ref=e1268]: Anthros
+          - generic [ref=e1270]: Fundrise
+          - generic [ref=e1272]: Culture Amp
+          - generic [ref=e1274]: Clay
+          - generic [ref=e1276]: Kajabi
+          - generic [ref=e1278]: Vanta
+          - generic [ref=e1280]: WHOOP
+          - generic [ref=e1282]: Personio
+          - generic [ref=e1284]: Toast
+          - generic [ref=e1286]: Miro
+          - generic [ref=e1288]: Rocket Money
+          - generic [ref=e1290]: Mercury
+          - generic [ref=e1292]: Nuuly
+          - generic [ref=e1294]: Living Spaces
+          - generic [ref=e1296]: Avocado Green Mattress
+          - generic [ref=e1298]: Butternut Box
+          - generic [ref=e1300]: Shef, Inc.
+          - generic [ref=e1302]: Moneysupermarket
+          - generic [ref=e1304]: Flaviar
+          - generic [ref=e1306]: Kind Patches
+          - generic [ref=e1308]: AfterSell by ROKT
+          - generic [ref=e1310]: Olybet
+          - generic [ref=e1312]: Hi-Rez Studios
+          - generic [ref=e1314]: Betr.app
+          - generic [ref=e1316]: Pocket Worlds
+          - generic [ref=e1318]: Dabble
+          - generic [ref=e1320]: GameBoost
+          - generic [ref=e1322]: ParlayPlay
+          - generic [ref=e1324]: Blixx Gaming Ltd
+          - generic [ref=e1326]: Wow Vegas
+          - generic [ref=e1328]: Saga
+          - generic [ref=e1330]: Checkout.com
+          - generic [ref=e1332]: Consensys
+          - generic [ref=e1334]: Kuda
+          - generic [ref=e1336]: iDeals
+          - generic [ref=e1338]: Aspire
+          - generic [ref=e1340]: Moneybox
+          - generic [ref=e1342]: Mangopay
+          - generic [ref=e1344]: AstroPay
+          - generic [ref=e1346]: Marshmallow
+          - generic [ref=e1348]: Lendable
+          - generic [ref=e1350]: 3Commas
+          - generic [ref=e1352]: Topstep
+          - generic [ref=e1354]: Wagestream
+          - generic [ref=e1356]: CEX.IO
+          - generic [ref=e1358]: Paynt
+          - generic [ref=e1360]: Montonio
+          - generic [ref=e1362]: Zignaly
+          - generic [ref=e1364]: Kubo Financiero
+          - generic [ref=e1366]: Polymarket
+          - generic [ref=e1368]: Unioo
+          - generic [ref=e1370]: Sage UK
+          - generic [ref=e1372]: Fathom
+          - generic [ref=e1374]: Lightspeed
+          - generic [ref=e1376]: Monday.com
+          - generic [ref=e1378]: Onclusive
+          - generic [ref=e1380]: Shutterstock
+          - generic [ref=e1382]: TrueCommerce
+          - generic [ref=e1384]: PandaDoc
+          - generic [ref=e1386]: MoEngage Inc.
+          - generic [ref=e1388]: Monotype
+          - generic [ref=e1390]: Matterport
+          - generic [ref=e1392]: Amplitude
+          - generic [ref=e1394]: Pipefy
+          - generic [ref=e1396]: Marcura
+          - generic [ref=e1398]: LaunchDarkly
+          - generic [ref=e1400]: ThoughtSpot
+          - generic [ref=e1402]: Yugabyte Inc.
+          - generic [ref=e1404]: Claroty
+          - generic [ref=e1406]: Chess.com
+          - generic [ref=e1408]: Planday
+          - generic [ref=e1410]: AnyRoad
+          - generic [ref=e1412]: Cloudinary
+          - generic [ref=e1414]: Flipdish Limited
+          - generic [ref=e1416]: People.ai
+          - generic [ref=e1418]: Tado
+          - generic [ref=e1420]: Synthesia
+          - generic [ref=e1422]: Tines
+          - generic [ref=e1424]: Dentally
+          - generic [ref=e1426]: Anthropic
+          - generic [ref=e1428]: Canopy
+          - generic [ref=e1430]: Livestorm
+          - generic [ref=e1432]: Ahrefs
+          - generic [ref=e1434]: Employment hero
+          - generic [ref=e1436]: Enerflo
+          - generic [ref=e1438]: trumpet
+          - generic [ref=e1440]: WebinarGeek
+          - generic [ref=e1442]: Scorebuddy
+          - generic [ref=e1444]: Breathe
+          - generic [ref=e1446]: Heyreach
+          - generic [ref=e1448]: Hospitable
+          - generic [ref=e1450]: consensus.app
+          - generic [ref=e1452]: Gamma
+          - generic [ref=e1454]: Fugo
+          - generic [ref=e1456]: Closebot.ai
+          - generic [ref=e1458]: chatPRD
+          - generic [ref=e1460]: My Tutorweb
+          - generic [ref=e1462]: Scribbr
+          - generic [ref=e1464]: Cialfo
+          - generic [ref=e1466]: Outschool
+          - generic [ref=e1468]: Up Learn
+          - generic [ref=e1470]: Otus
+          - generic [ref=e1472]: Pfizer
+          - generic [ref=e1474]: Cera Care Technology
+          - generic [ref=e1476]: ShiftMed
+          - generic [ref=e1478]: AAPC
+          - generic [ref=e1480]: Beltone
+          - generic [ref=e1482]: Zoe
+          - generic [ref=e1484]: Birdie
+          - generic [ref=e1486]: Heidi Health
+          - generic [ref=e1488]: Nourish
+          - generic [ref=e1490]: Pure Electric
+          - generic [ref=e1492]: WPP
+          - generic [ref=e1494]: Sidekicker
+          - generic [ref=e1496]: Joy Life
+          - generic [ref=e1498]: Hallow
+          - generic [ref=e1500]: NTE
+          - generic [ref=e1502]: Tibber
+          - generic [ref=e1504]: Road
+          - generic [ref=e1506]: RateMyAgent
+          - generic [ref=e1508]: OTA Insight
+          - generic [ref=e1510]: Fresh Technology
+          - generic [ref=e1512]: the Pools
+          - generic [ref=e1514]: Vinna.ai
+          - generic [ref=e1516]: Boston Symphony Orchestra
+          - generic [ref=e1518]: Anthros
+          - generic [ref=e1520]: Fundrise
+          - generic [ref=e1522]: Culture Amp
+          - generic [ref=e1524]: Clay
+          - generic [ref=e1526]: Kajabi
+          - generic [ref=e1528]: Vanta
+          - generic [ref=e1530]: WHOOP
+          - generic [ref=e1532]: Personio
+          - generic [ref=e1534]: Toast
+          - generic [ref=e1536]: Miro
+          - generic [ref=e1538]: Rocket Money
+          - generic [ref=e1540]: Mercury
+        - generic [ref=e1542]:
+          - text: fin customers
+          - generic [ref=e1544]:
+            - generic [ref=e1545]:
+              - generic [ref=e1546]: T
+              - generic [ref=e1547]: r
+              - generic [ref=e1548]: u
+              - generic [ref=e1549]: s
+              - generic [ref=e1550]: t
+              - generic [ref=e1551]: e
+              - generic [ref=e1552]: d
+            - generic [ref=e1554]:
+              - generic [ref=e1555]: b
+              - generic [ref=e1556]: "y"
+            - generic [ref=e1558]:
+              - generic [ref=e1559]: t
+              - generic [ref=e1560]: h
+              - generic [ref=e1561]: o
+              - generic [ref=e1562]: u
+              - generic [ref=e1563]: s
+              - generic [ref=e1564]: a
+              - generic [ref=e1565]: "n"
+              - generic [ref=e1566]: d
+              - generic [ref=e1567]: s
+            - generic [ref=e1569]:
+              - generic [ref=e1570]: o
+              - generic [ref=e1571]: f
+            - generic [ref=e1573]:
+              - generic [ref=e1574]: t
+              - generic [ref=e1575]: h
+              - generic [ref=e1576]: e
+            - generic [ref=e1578]:
+              - generic [ref=e1579]: w
+              - generic [ref=e1580]: o
+              - generic [ref=e1581]: r
+              - generic [ref=e1582]: l
+              - generic [ref=e1583]: d
+              - generic [ref=e1584]: "'"
+              - generic [ref=e1585]: s
+            - generic [ref=e1587]:
+              - generic [ref=e1588]: l
+              - generic [ref=e1589]: e
+              - generic [ref=e1590]: a
+              - generic [ref=e1591]: d
+              - generic [ref=e1592]: i
+              - generic [ref=e1593]: "n"
+              - generic [ref=e1594]: g
+            - generic [ref=e1596]:
+              - generic [ref=e1597]: c
+              - generic [ref=e1598]: o
+              - generic [ref=e1599]: m
+              - generic [ref=e1600]: p
+              - generic [ref=e1601]: a
+              - generic [ref=e1602]: "n"
+              - generic [ref=e1603]: i
+              - generic [ref=e1604]: e
+              - generic [ref=e1605]: s
+        - generic [ref=e1606]:
+          - generic [ref=e1607]:
+            - img "Anthropic" [ref=e1611]
+            - generic [ref=e1614]:
+              - generic [ref=e1615]: “As the highest-performing AI Agent in customer service, Fin lives up to its promise, delivering not just higher-quality answers but also adeptly handling more complex customer queries than any other AI solution we've encountered.”
+              - generic [ref=e1616]:
+                - generic [ref=e1617]:
+                  - generic [ref=e1618]: Francis H.
+                  - generic [ref=e1619]: Enterprise (>1000 emp.)
+                - link [ref=e1620] [cursor=pointer]:
+                  - /url: https://www.g2.com/products/fin-by-intercom/reviews/fin-by-intercom-review-11323196
+                  - img [ref=e1621]
+                - link [ref=e1625] [cursor=pointer]:
+                  - /url: https://www.g2.com/products/fin-by-intercom/reviews/fin-by-intercom-review-11323196
+                  - img [ref=e1626]
+            - img "Snowflake" [ref=e1631]
+            - generic [ref=e1634]:
+              - generic [ref=e1635]: “Our customers receive round the clock support thanks to Fin 🙏 the multilingual developments are an excellent new feature! both my team and our customers love it!”
+              - generic [ref=e1636]:
+                - generic [ref=e1637]:
+                  - generic [ref=e1638]: Michael Blattner
+                  - generic [ref=e1639]: VP of Customer Success
+                - link [ref=e1640] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/posts/michael-blattner-08039569_we-just-unveiled-some-seriously-exciting-activity-7319610777575841792-UFwL?utm_source=share&utm_medium=member_desktop&rcm=ACoAAC4D6F0B_A5ehUnFI7IQJKlZREr4BH3quQM
+                  - img [ref=e1641]
+                - link [ref=e1643] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/posts/michael-blattner-08039569_we-just-unveiled-some-seriously-exciting-activity-7319610777575841792-UFwL?utm_source=share&utm_medium=member_desktop&rcm=ACoAAC4D6F0B_A5ehUnFI7IQJKlZREr4BH3quQM
+                  - img [ref=e1644]
+            - img "Crypto.com" [ref=e1649]
+            - generic [ref=e1652]:
+              - generic [ref=e1653]: “Fin AI Agent has been huge for us in scaling our team and providing better service to our clients. We have been able to close of 50% of conversations with AI and keep an 85% CSAT score on those AI conversation.”
+              - generic [ref=e1654]:
+                - generic [ref=e1655]:
+                  - generic [ref=e1656]: Barry P.
+                  - generic [ref=e1657]: Director of Customer Success
+                - link [ref=e1658] [cursor=pointer]:
+                  - /url: https://www.g2.com/products/fin-by-intercom/reviews/fin-by-intercom-review-10320544
+                  - img [ref=e1659]
+                - link [ref=e1663] [cursor=pointer]:
+                  - /url: https://www.g2.com/products/fin-by-intercom/reviews/fin-by-intercom-review-10320544
+                  - img [ref=e1664]
+            - img "Mercury" [ref=e1669]
+            - generic [ref=e1672]:
+              - generic [ref=e1673]: “Fin stands out for its impressive accuracy, speed, and ability to handle complex customer queries with natural, human-like responses.”
+              - generic [ref=e1674]:
+                - generic [ref=e1676]: G2 Reviewer
+                - link [ref=e1677] [cursor=pointer]:
+                  - /url: https://www.g2.com/products/fin-by-intercom/reviews/fin-by-intercom-review-11309023
+                  - img [ref=e1678]
+                - link [ref=e1682] [cursor=pointer]:
+                  - /url: https://www.g2.com/products/fin-by-intercom/reviews/fin-by-intercom-review-11309023
+                  - img [ref=e1683]
+            - img "Glean" [ref=e1688]
+            - generic [ref=e1691]:
+              - generic [ref=e1692]: “Using Fin at RB2B has saved us $30k since April. “Is an AI Agent worth it?” You bet your ass it is.”
+              - generic [ref=e1693]:
+                - generic [ref=e1694]:
+                  - generic [ref=e1695]: Robb Clarke
+                  - generic [ref=e1696]: Head of Tech Ops
+                - link [ref=e1697] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/posts/robbclarke_using-an-ai-support-agent-at-rb2b-has-saved-activity-7252300734799466498-M5bZ?utm_source=share&utm_medium=member_desktop&rcm=ACoAAC4D6F0B_A5ehUnFI7IQJKlZREr4BH3quQM
+                  - img [ref=e1698]
+                - link [ref=e1700] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/posts/robbclarke_using-an-ai-support-agent-at-rb2b-has-saved-activity-7252300734799466498-M5bZ?utm_source=share&utm_medium=member_desktop&rcm=ACoAAC4D6F0B_A5ehUnFI7IQJKlZREr4BH3quQM
+                  - img [ref=e1701]
+            - img "Autodesk" [ref=e1706]
+            - generic [ref=e1709]:
+              - generic [ref=e1710]: "“Fin AI Agent is freeing up our team by handling routine questions, which means our clients get faster answers and our experts can focus on tackling the really complex challenges. It's a win-win: quicker support for our customers and more focused problem-solving from us!”"
+              - generic [ref=e1711]:
+                - generic [ref=e1712]:
+                  - generic [ref=e1713]: George Bushmelev
+                  - generic [ref=e1714]: Business Development Director
+                - link [ref=e1715] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/posts/george-gb_what-if-your-customer-support-could-resolve-activity-7295033941785268225-uJWt?utm_source=share&utm_medium=member_desktop&rcm=ACoAAC4D6F0B_A5ehUnFI7IQJKlZREr4BH3quQM
+                  - img [ref=e1716]
+                - link [ref=e1718] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/posts/george-gb_what-if-your-customer-support-could-resolve-activity-7295033941785268225-uJWt?utm_source=share&utm_medium=member_desktop&rcm=ACoAAC4D6F0B_A5ehUnFI7IQJKlZREr4BH3quQM
+                  - img [ref=e1719]
+            - img "Monday.com" [ref=e1724]
+            - generic [ref=e1727]:
+              - generic [ref=e1728]: “Fin AI Agent is helping our team answer questions more efficiently and helping us to take care of more customers with less people.”
+              - generic [ref=e1729]:
+                - generic [ref=e1730]:
+                  - generic [ref=e1731]: Eric B.
+                  - generic [ref=e1732]: Director of Customer Accounts
+                - link [ref=e1733] [cursor=pointer]:
+                  - /url: https://www.g2.com/products/fin-by-intercom/reviews/fin-by-intercom-review-10378056
+                  - img [ref=e1734]
+                - link [ref=e1738] [cursor=pointer]:
+                  - /url: https://www.g2.com/products/fin-by-intercom/reviews/fin-by-intercom-review-10378056
+                  - img [ref=e1739]
+            - img "Linear" [ref=e1744]
+            - generic [ref=e1747]:
+              - generic [ref=e1748]: “With Fin, it's $1 per positive interaction — so it's like only paying for the concert if Beyoncé shows up and hits every note. No charge for the off-key stuff. Only for the 'Renaissance experience'”
+              - generic [ref=e1749]:
+                - generic [ref=e1750]:
+                  - generic [ref=e1751]: Chris Singh
+                  - generic [ref=e1752]: Customer Success Mgr
+                - link [ref=e1753] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/feed/update/urn:li:activity:7246341573645340672?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7246341573645340672%2C7246345606711914496%29&replyUrn=urn%3Ali%3Acomment%3A%28activity%3A7246341573645340672%2C7246349761694326784%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287246345606711914496%2Curn%3Ali%3Aactivity%3A7246341573645340672%29&dashReplyUrn=urn%3Ali%3Afsd_comment%3A%287246349761694326784%2Curn%3Ali%3Aactivity%3A7246341573645340672%29
+                  - img [ref=e1754]
+                - link [ref=e1756] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/feed/update/urn:li:activity:7246341573645340672?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7246341573645340672%2C7246345606711914496%29&replyUrn=urn%3Ali%3Acomment%3A%28activity%3A7246341573645340672%2C7246349761694326784%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287246345606711914496%2Curn%3Ali%3Aactivity%3A7246341573645340672%29&dashReplyUrn=urn%3Ali%3Afsd_comment%3A%287246349761694326784%2Curn%3Ali%3Aactivity%3A7246341573645340672%29
+                  - img [ref=e1757]
+            - img "Asana" [ref=e1762]
+            - generic [ref=e1765]:
+              - generic [ref=e1766]: “Givebutter's customer-loved support is even butter with AI delivering fast, accurate responses. Fin now handles more than 5K conversations a month and completely resolves 50% of them! It is an integral part of our strategy to scale our support cost-effectively while continuing to deliver...”
+              - generic [ref=e1767]:
+                - generic [ref=e1768]:
+                  - generic [ref=e1769]: Mark Rummel
+                  - generic [ref=e1770]: VP of CX
+                - link [ref=e1771] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/posts/markrummel_fin5000-activity-7240368437577850880-gBzq?utm_source=share&utm_medium=member_desktop&rcm=ACoAAC4D6F0B_A5ehUnFI7IQJKlZREr4BH3quQM
+                  - img [ref=e1772]
+                - link [ref=e1774] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/posts/markrummel_fin5000-activity-7240368437577850880-gBzq?utm_source=share&utm_medium=member_desktop&rcm=ACoAAC4D6F0B_A5ehUnFI7IQJKlZREr4BH3quQM
+                  - img [ref=e1775]
+            - img "Miro" [ref=e1780]
+            - generic [ref=e1783]:
+              - generic [ref=e1784]: “Thanks to Fin and robust Help Centre, 86.7% of support requests are now being resolved through self-serve support. We're really excited to see where the next 12 months will take us!”
+              - generic [ref=e1785]:
+                - generic [ref=e1786]:
+                  - generic [ref=e1787]: Christian Osmundsen
+                  - generic [ref=e1788]: Global Head of CX
+                - link [ref=e1789] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/posts/cosmundsen_deliverect-f-ai-activity-7236755197681676292-AGfm?utm_source=share&utm_medium=member_desktop&rcm=ACoAAC4D6F0B_A5ehUnFI7IQJKlZREr4BH3quQM
+                  - img [ref=e1790]
+                - link [ref=e1792] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/posts/cosmundsen_deliverect-f-ai-activity-7236755197681676292-AGfm?utm_source=share&utm_medium=member_desktop&rcm=ACoAAC4D6F0B_A5ehUnFI7IQJKlZREr4BH3quQM
+                  - img [ref=e1793]
+            - img "Rocket Money" [ref=e1798]
+            - generic [ref=e1801]:
+              - generic [ref=e1802]: “At Ninety, we've pushed Fin resolution rate beyond 60% — returning countless hours to our incredible chat support team and saving us thousands of dollars.”
+              - generic [ref=e1803]:
+                - generic [ref=e1804]:
+                  - generic [ref=e1805]: Thomas Mains
+                  - generic [ref=e1806]: Technical Writer
+                - link [ref=e1807] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/posts/tommy-mains_fin5000-intercom-cs-activity-7249750505386586113-23a2?utm_source=share&utm_medium=member_desktop&rcm=ACoAAC4D6F0B_A5ehUnFI7IQJKlZREr4BH3quQM
+                  - img [ref=e1808]
+                - link [ref=e1810] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/posts/tommy-mains_fin5000-intercom-cs-activity-7249750505386586113-23a2?utm_source=share&utm_medium=member_desktop&rcm=ACoAAC4D6F0B_A5ehUnFI7IQJKlZREr4BH3quQM
+                  - img [ref=e1811]
+            - img "Riot Games" [ref=e1816]
+            - generic [ref=e1819]:
+              - generic [ref=e1820]: “Fin is a game-changer! We use Intercom every day, and Fin is doing the heavy work for us at the moment. He helped our support team focus on more complex support issues and lifted almost 50% of our day-to-day job.”
+              - generic [ref=e1821]:
+                - generic [ref=e1822]:
+                  - generic [ref=e1823]: Kostas S.
+                  - generic [ref=e1824]: Technical Support Manager
+                - link [ref=e1825] [cursor=pointer]:
+                  - /url: https://www.g2.com/products/fin-by-intercom/reviews/fin-by-intercom-review-10483463
+                  - img [ref=e1826]
+                - link [ref=e1830] [cursor=pointer]:
+                  - /url: https://www.g2.com/products/fin-by-intercom/reviews/fin-by-intercom-review-10483463
+                  - img [ref=e1831]
+            - img "Vanta" [ref=e1836]
+            - generic [ref=e1839]:
+              - generic [ref=e1840]: “We've integrated Fin into our team—our version, Billie, has become an invaluable member of the support crew. She's working 24/7, deflecting and resolving our most common inbound conversations!”
+              - generic [ref=e1841]:
+                - generic [ref=e1842]:
+                  - generic [ref=e1843]: Will Patterson
+                  - generic [ref=e1844]: Revenue Operations
+                - link [ref=e1845] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/posts/pattersongeorge_fin5000-customersuccess-ai-activity-7239286175604043776-Ut9m?utm_source=share&utm_medium=member_desktop&rcm=ACoAAC4D6F0B_A5ehUnFI7IQJKlZREr4BH3quQM
+                  - img [ref=e1846]
+                - link [ref=e1848] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/posts/pattersongeorge_fin5000-customersuccess-ai-activity-7239286175604043776-Ut9m?utm_source=share&utm_medium=member_desktop&rcm=ACoAAC4D6F0B_A5ehUnFI7IQJKlZREr4BH3quQM
+                  - img [ref=e1849]
+            - img "Toast" [ref=e1854]
+            - generic [ref=e1857]:
+              - generic [ref=e1858]: “Fin is a game changer, the AI learns from your documentation, website, everything you provide, and will give the best answer to your customer automatically.”
+              - generic [ref=e1859]:
+                - generic [ref=e1860]:
+                  - generic [ref=e1861]: Andika R.
+                  - generic [ref=e1862]: Product Lead
+                - link [ref=e1863] [cursor=pointer]:
+                  - /url: https://www.g2.com/products/fin-by-intercom/reviews/fin-by-intercom-review-10846097
+                  - img [ref=e1864]
+                - link [ref=e1868] [cursor=pointer]:
+                  - /url: https://www.g2.com/products/fin-by-intercom/reviews/fin-by-intercom-review-10846097
+                  - img [ref=e1869]
+            - img "Shutterstock" [ref=e1874]
+            - generic [ref=e1877]:
+              - generic [ref=e1878]: “Fin is more than just an Al Agent; it's a strategic partner that empowers us to deliver exceptional customer experiences with unparalleled efficiency. Highly recommended for any business looking to elevate their customer support with intelligent Al.”
+              - generic [ref=e1879]:
+                - generic [ref=e1880]:
+                  - generic [ref=e1881]: Francis H
+                  - generic [ref=e1882]: Enterprise (>1000 emp.)
+                - link [ref=e1883] [cursor=pointer]:
+                  - /url: https://www.g2.com/products/fin-by-intercom/reviews/fin-by-intercom-review-11323196
+                  - img [ref=e1884]
+                - link [ref=e1888] [cursor=pointer]:
+                  - /url: https://www.g2.com/products/fin-by-intercom/reviews/fin-by-intercom-review-11323196
+                  - img [ref=e1889]
+            - img "Prizepicks" [ref=e1894]
+            - generic [ref=e1897]:
+              - generic [ref=e1898]: “The AI features recently introduced have been tremendously successful for us. Despite our enquiries often being complex, we were instantly able to achieve a 50% resolution rate, which has since grown to nearly 80%. Without this, we would have required an additional nine staff members,...”
+              - generic [ref=e1899]:
+                - generic [ref=e1900]:
+                  - generic [ref=e1901]: Ross P.
+                  - generic [ref=e1902]: Teacher Department Head
+                - link [ref=e1903] [cursor=pointer]:
+                  - /url: https://www.g2.com/products/fin-by-intercom/reviews/fin-by-intercom-review-10719102
+                  - img [ref=e1904]
+                - link [ref=e1908] [cursor=pointer]:
+                  - /url: https://www.g2.com/products/fin-by-intercom/reviews/fin-by-intercom-review-10719102
+                  - img [ref=e1909]
+            - img "Doordash" [ref=e1914]
+            - generic [ref=e1917]:
+              - generic [ref=e1918]: “We replaced 80% of our support team with Fin & improved our results by 40%. This isn't an April Fool's joke.”
+              - generic [ref=e1919]:
+                - generic [ref=e1920]:
+                  - generic [ref=e1921]: Peter Caputa
+                  - generic [ref=e1922]: CEO of Databox
+                - link [ref=e1923] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/posts/pc4media_we-replaced-80-of-our-support-team-with-activity-7314595233428570113-t-wi?utm_source=share&utm_medium=member_desktop&rcm=ACoAAC4D6F0B_A5ehUnFI7IQJKlZREr4BH3quQM
+                  - img [ref=e1924]
+                - link [ref=e1926] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/posts/pc4media_we-replaced-80-of-our-support-team-with-activity-7314595233428570113-t-wi?utm_source=share&utm_medium=member_desktop&rcm=ACoAAC4D6F0B_A5ehUnFI7IQJKlZREr4BH3quQM
+                  - img [ref=e1927]
+            - img "WHOOP" [ref=e1932]
+            - generic [ref=e1935]:
+              - generic [ref=e1936]: “Holy shit the ease of use to setup a knowledge base and then train the Fin AI Agent based on that knowledge as well as website content and backend prompts was easy. Literally 2.5hrs of work and it's good enough to push live on the website. 👀”
+              - generic [ref=e1937]:
+                - generic [ref=e1938]:
+                  - generic [ref=e1939]: Dave Granfield
+                  - generic [ref=e1940]: Founder
+                - link [ref=e1941] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/posts/davegranfield_i-can-110-recommend-intercom-and-its-fin-activity-7315497434556637184-07Kq?utm_source=share&utm_medium=member_desktop&rcm=ACoAAC4D6F0B_A5ehUnFI7IQJKlZREr4BH3quQM
+                  - img [ref=e1942]
+                - link [ref=e1944] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/posts/davegranfield_i-can-110-recommend-intercom-and-its-fin-activity-7315497434556637184-07Kq?utm_source=share&utm_medium=member_desktop&rcm=ACoAAC4D6F0B_A5ehUnFI7IQJKlZREr4BH3quQM
+                  - img [ref=e1945]
+            - img "Clay" [ref=e1950]
+            - generic [ref=e1953]:
+              - generic [ref=e1954]: “Thanks to the innovation of our Customer Happiness team and tools like Intercom's AI Agent, Fin, we're able to deliver both emotional connection and clear answers at scale. That means real humans can spend more time offering the empathy and support that truly makes a difference, while Fin...”
+              - generic [ref=e1955]:
+                - generic [ref=e1956]:
+                  - generic [ref=e1957]: Sam Meek
+                  - generic [ref=e1958]: Co-Founder & CEO
+                - link [ref=e1959] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/posts/swmeek_fin5000-activity-7310479759262568449-b0-V?utm_source=share&utm_medium=member_desktop&rcm=ACoAAC4D6F0B_A5ehUnFI7IQJKlZREr4BH3quQM
+                  - img [ref=e1960]
+                - link [ref=e1962] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/posts/swmeek_fin5000-activity-7310479759262568449-b0-V?utm_source=share&utm_medium=member_desktop&rcm=ACoAAC4D6F0B_A5ehUnFI7IQJKlZREr4BH3quQM
+                  - img [ref=e1963]
+          - generic [ref=e1965]:
+            - img "Anthropic" [ref=e1969]
+            - generic [ref=e1972]:
+              - generic [ref=e1973]: “As the highest-performing AI Agent in customer service, Fin lives up to its promise, delivering not just higher-quality answers but also adeptly handling more complex customer queries than any other AI solution we've encountered.”
+              - generic [ref=e1974]:
+                - generic [ref=e1975]:
+                  - generic [ref=e1976]: Francis H.
+                  - generic [ref=e1977]: Enterprise (>1000 emp.)
+                - link [ref=e1978] [cursor=pointer]:
+                  - /url: https://www.g2.com/products/fin-by-intercom/reviews/fin-by-intercom-review-11323196
+                  - img [ref=e1979]
+                - link [ref=e1983] [cursor=pointer]:
+                  - /url: https://www.g2.com/products/fin-by-intercom/reviews/fin-by-intercom-review-11323196
+                  - img [ref=e1984]
+            - img "Snowflake" [ref=e1989]
+            - generic [ref=e1992]:
+              - generic [ref=e1993]: “Our customers receive round the clock support thanks to Fin 🙏 the multilingual developments are an excellent new feature! both my team and our customers love it!”
+              - generic [ref=e1994]:
+                - generic [ref=e1995]:
+                  - generic [ref=e1996]: Michael Blattner
+                  - generic [ref=e1997]: VP of Customer Success
+                - link [ref=e1998] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/posts/michael-blattner-08039569_we-just-unveiled-some-seriously-exciting-activity-7319610777575841792-UFwL?utm_source=share&utm_medium=member_desktop&rcm=ACoAAC4D6F0B_A5ehUnFI7IQJKlZREr4BH3quQM
+                  - img [ref=e1999]
+                - link [ref=e2001] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/posts/michael-blattner-08039569_we-just-unveiled-some-seriously-exciting-activity-7319610777575841792-UFwL?utm_source=share&utm_medium=member_desktop&rcm=ACoAAC4D6F0B_A5ehUnFI7IQJKlZREr4BH3quQM
+                  - img [ref=e2002]
+            - img "Crypto.com" [ref=e2007]
+            - generic [ref=e2010]:
+              - generic [ref=e2011]: “Fin AI Agent has been huge for us in scaling our team and providing better service to our clients. We have been able to close of 50% of conversations with AI and keep an 85% CSAT score on those AI conversation.”
+              - generic [ref=e2012]:
+                - generic [ref=e2013]:
+                  - generic [ref=e2014]: Barry P.
+                  - generic [ref=e2015]: Director of Customer Success
+                - link [ref=e2016] [cursor=pointer]:
+                  - /url: https://www.g2.com/products/fin-by-intercom/reviews/fin-by-intercom-review-10320544
+                  - img [ref=e2017]
+                - link [ref=e2021] [cursor=pointer]:
+                  - /url: https://www.g2.com/products/fin-by-intercom/reviews/fin-by-intercom-review-10320544
+                  - img [ref=e2022]
+            - img "Mercury" [ref=e2027]
+            - generic [ref=e2030]:
+              - generic [ref=e2031]: “Fin stands out for its impressive accuracy, speed, and ability to handle complex customer queries with natural, human-like responses.”
+              - generic [ref=e2032]:
+                - generic [ref=e2034]: G2 Reviewer
+                - link [ref=e2035] [cursor=pointer]:
+                  - /url: https://www.g2.com/products/fin-by-intercom/reviews/fin-by-intercom-review-11309023
+                  - img [ref=e2036]
+                - link [ref=e2040] [cursor=pointer]:
+                  - /url: https://www.g2.com/products/fin-by-intercom/reviews/fin-by-intercom-review-11309023
+                  - img [ref=e2041]
+            - img "Glean" [ref=e2046]
+            - generic [ref=e2049]:
+              - generic [ref=e2050]: “Using Fin at RB2B has saved us $30k since April. “Is an AI Agent worth it?” You bet your ass it is.”
+              - generic [ref=e2051]:
+                - generic [ref=e2052]:
+                  - generic [ref=e2053]: Robb Clarke
+                  - generic [ref=e2054]: Head of Tech Ops
+                - link [ref=e2055] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/posts/robbclarke_using-an-ai-support-agent-at-rb2b-has-saved-activity-7252300734799466498-M5bZ?utm_source=share&utm_medium=member_desktop&rcm=ACoAAC4D6F0B_A5ehUnFI7IQJKlZREr4BH3quQM
+                  - img [ref=e2056]
+                - link [ref=e2058] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/posts/robbclarke_using-an-ai-support-agent-at-rb2b-has-saved-activity-7252300734799466498-M5bZ?utm_source=share&utm_medium=member_desktop&rcm=ACoAAC4D6F0B_A5ehUnFI7IQJKlZREr4BH3quQM
+                  - img [ref=e2059]
+            - img "Autodesk" [ref=e2064]
+            - generic [ref=e2067]:
+              - generic [ref=e2068]: "“Fin AI Agent is freeing up our team by handling routine questions, which means our clients get faster answers and our experts can focus on tackling the really complex challenges. It's a win-win: quicker support for our customers and more focused problem-solving from us!”"
+              - generic [ref=e2069]:
+                - generic [ref=e2070]:
+                  - generic [ref=e2071]: George Bushmelev
+                  - generic [ref=e2072]: Business Development Director
+                - link [ref=e2073] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/posts/george-gb_what-if-your-customer-support-could-resolve-activity-7295033941785268225-uJWt?utm_source=share&utm_medium=member_desktop&rcm=ACoAAC4D6F0B_A5ehUnFI7IQJKlZREr4BH3quQM
+                  - img [ref=e2074]
+                - link [ref=e2076] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/posts/george-gb_what-if-your-customer-support-could-resolve-activity-7295033941785268225-uJWt?utm_source=share&utm_medium=member_desktop&rcm=ACoAAC4D6F0B_A5ehUnFI7IQJKlZREr4BH3quQM
+                  - img [ref=e2077]
+            - img "Monday.com" [ref=e2082]
+            - generic [ref=e2085]:
+              - generic [ref=e2086]: “Fin AI Agent is helping our team answer questions more efficiently and helping us to take care of more customers with less people.”
+              - generic [ref=e2087]:
+                - generic [ref=e2088]:
+                  - generic [ref=e2089]: Eric B.
+                  - generic [ref=e2090]: Director of Customer Accounts
+                - link [ref=e2091] [cursor=pointer]:
+                  - /url: https://www.g2.com/products/fin-by-intercom/reviews/fin-by-intercom-review-10378056
+                  - img [ref=e2092]
+                - link [ref=e2096] [cursor=pointer]:
+                  - /url: https://www.g2.com/products/fin-by-intercom/reviews/fin-by-intercom-review-10378056
+                  - img [ref=e2097]
+            - img "Linear" [ref=e2102]
+            - generic [ref=e2105]:
+              - generic [ref=e2106]: “With Fin, it's $1 per positive interaction — so it's like only paying for the concert if Beyoncé shows up and hits every note. No charge for the off-key stuff. Only for the 'Renaissance experience'”
+              - generic [ref=e2107]:
+                - generic [ref=e2108]:
+                  - generic [ref=e2109]: Chris Singh
+                  - generic [ref=e2110]: Customer Success Mgr
+                - link [ref=e2111] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/feed/update/urn:li:activity:7246341573645340672?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7246341573645340672%2C7246345606711914496%29&replyUrn=urn%3Ali%3Acomment%3A%28activity%3A7246341573645340672%2C7246349761694326784%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287246345606711914496%2Curn%3Ali%3Aactivity%3A7246341573645340672%29&dashReplyUrn=urn%3Ali%3Afsd_comment%3A%287246349761694326784%2Curn%3Ali%3Aactivity%3A7246341573645340672%29
+                  - img [ref=e2112]
+                - link [ref=e2114] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/feed/update/urn:li:activity:7246341573645340672?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7246341573645340672%2C7246345606711914496%29&replyUrn=urn%3Ali%3Acomment%3A%28activity%3A7246341573645340672%2C7246349761694326784%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287246345606711914496%2Curn%3Ali%3Aactivity%3A7246341573645340672%29&dashReplyUrn=urn%3Ali%3Afsd_comment%3A%287246349761694326784%2Curn%3Ali%3Aactivity%3A7246341573645340672%29
+                  - img [ref=e2115]
+            - img "Asana" [ref=e2120]
+            - generic [ref=e2123]:
+              - generic [ref=e2124]: “Givebutter's customer-loved support is even butter with AI delivering fast, accurate responses. Fin now handles more than 5K conversations a month and completely resolves 50% of them! It is an integral part of our strategy to scale our support cost-effectively while continuing to deliver...”
+              - generic [ref=e2125]:
+                - generic [ref=e2126]:
+                  - generic [ref=e2127]: Mark Rummel
+                  - generic [ref=e2128]: VP of CX
+                - link [ref=e2129] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/posts/markrummel_fin5000-activity-7240368437577850880-gBzq?utm_source=share&utm_medium=member_desktop&rcm=ACoAAC4D6F0B_A5ehUnFI7IQJKlZREr4BH3quQM
+                  - img [ref=e2130]
+                - link [ref=e2132] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/posts/markrummel_fin5000-activity-7240368437577850880-gBzq?utm_source=share&utm_medium=member_desktop&rcm=ACoAAC4D6F0B_A5ehUnFI7IQJKlZREr4BH3quQM
+                  - img [ref=e2133]
+            - img "Miro" [ref=e2138]
+            - generic [ref=e2141]:
+              - generic [ref=e2142]: “Thanks to Fin and robust Help Centre, 86.7% of support requests are now being resolved through self-serve support. We're really excited to see where the next 12 months will take us!”
+              - generic [ref=e2143]:
+                - generic [ref=e2144]:
+                  - generic [ref=e2145]: Christian Osmundsen
+                  - generic [ref=e2146]: Global Head of CX
+                - link [ref=e2147] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/posts/cosmundsen_deliverect-f-ai-activity-7236755197681676292-AGfm?utm_source=share&utm_medium=member_desktop&rcm=ACoAAC4D6F0B_A5ehUnFI7IQJKlZREr4BH3quQM
+                  - img [ref=e2148]
+                - link [ref=e2150] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/posts/cosmundsen_deliverect-f-ai-activity-7236755197681676292-AGfm?utm_source=share&utm_medium=member_desktop&rcm=ACoAAC4D6F0B_A5ehUnFI7IQJKlZREr4BH3quQM
+                  - img [ref=e2151]
+            - img "Rocket Money" [ref=e2156]
+            - generic [ref=e2159]:
+              - generic [ref=e2160]: “At Ninety, we've pushed Fin resolution rate beyond 60% — returning countless hours to our incredible chat support team and saving us thousands of dollars.”
+              - generic [ref=e2161]:
+                - generic [ref=e2162]:
+                  - generic [ref=e2163]: Thomas Mains
+                  - generic [ref=e2164]: Technical Writer
+                - link [ref=e2165] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/posts/tommy-mains_fin5000-intercom-cs-activity-7249750505386586113-23a2?utm_source=share&utm_medium=member_desktop&rcm=ACoAAC4D6F0B_A5ehUnFI7IQJKlZREr4BH3quQM
+                  - img [ref=e2166]
+                - link [ref=e2168] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/posts/tommy-mains_fin5000-intercom-cs-activity-7249750505386586113-23a2?utm_source=share&utm_medium=member_desktop&rcm=ACoAAC4D6F0B_A5ehUnFI7IQJKlZREr4BH3quQM
+                  - img [ref=e2169]
+            - img "Riot Games" [ref=e2174]
+            - generic [ref=e2177]:
+              - generic [ref=e2178]: “Fin is a game-changer! We use Intercom every day, and Fin is doing the heavy work for us at the moment. He helped our support team focus on more complex support issues and lifted almost 50% of our day-to-day job.”
+              - generic [ref=e2179]:
+                - generic [ref=e2180]:
+                  - generic [ref=e2181]: Kostas S.
+                  - generic [ref=e2182]: Technical Support Manager
+                - link [ref=e2183] [cursor=pointer]:
+                  - /url: https://www.g2.com/products/fin-by-intercom/reviews/fin-by-intercom-review-10483463
+                  - img [ref=e2184]
+                - link [ref=e2188] [cursor=pointer]:
+                  - /url: https://www.g2.com/products/fin-by-intercom/reviews/fin-by-intercom-review-10483463
+                  - img [ref=e2189]
+            - img "Vanta" [ref=e2194]
+            - generic [ref=e2197]:
+              - generic [ref=e2198]: “We've integrated Fin into our team—our version, Billie, has become an invaluable member of the support crew. She's working 24/7, deflecting and resolving our most common inbound conversations!”
+              - generic [ref=e2199]:
+                - generic [ref=e2200]:
+                  - generic [ref=e2201]: Will Patterson
+                  - generic [ref=e2202]: Revenue Operations
+                - link [ref=e2203] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/posts/pattersongeorge_fin5000-customersuccess-ai-activity-7239286175604043776-Ut9m?utm_source=share&utm_medium=member_desktop&rcm=ACoAAC4D6F0B_A5ehUnFI7IQJKlZREr4BH3quQM
+                  - img [ref=e2204]
+                - link [ref=e2206] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/posts/pattersongeorge_fin5000-customersuccess-ai-activity-7239286175604043776-Ut9m?utm_source=share&utm_medium=member_desktop&rcm=ACoAAC4D6F0B_A5ehUnFI7IQJKlZREr4BH3quQM
+                  - img [ref=e2207]
+            - img "Toast" [ref=e2212]
+            - generic [ref=e2215]:
+              - generic [ref=e2216]: “Fin is a game changer, the AI learns from your documentation, website, everything you provide, and will give the best answer to your customer automatically.”
+              - generic [ref=e2217]:
+                - generic [ref=e2218]:
+                  - generic [ref=e2219]: Andika R.
+                  - generic [ref=e2220]: Product Lead
+                - link [ref=e2221] [cursor=pointer]:
+                  - /url: https://www.g2.com/products/fin-by-intercom/reviews/fin-by-intercom-review-10846097
+                  - img [ref=e2222]
+                - link [ref=e2226] [cursor=pointer]:
+                  - /url: https://www.g2.com/products/fin-by-intercom/reviews/fin-by-intercom-review-10846097
+                  - img [ref=e2227]
+            - img "Shutterstock" [ref=e2232]
+            - generic [ref=e2235]:
+              - generic [ref=e2236]: “Fin is more than just an Al Agent; it's a strategic partner that empowers us to deliver exceptional customer experiences with unparalleled efficiency. Highly recommended for any business looking to elevate their customer support with intelligent Al.”
+              - generic [ref=e2237]:
+                - generic [ref=e2238]:
+                  - generic [ref=e2239]: Francis H
+                  - generic [ref=e2240]: Enterprise (>1000 emp.)
+                - link [ref=e2241] [cursor=pointer]:
+                  - /url: https://www.g2.com/products/fin-by-intercom/reviews/fin-by-intercom-review-11323196
+                  - img [ref=e2242]
+                - link [ref=e2246] [cursor=pointer]:
+                  - /url: https://www.g2.com/products/fin-by-intercom/reviews/fin-by-intercom-review-11323196
+                  - img [ref=e2247]
+            - img "Prizepicks" [ref=e2252]
+            - generic [ref=e2255]:
+              - generic [ref=e2256]: “The AI features recently introduced have been tremendously successful for us. Despite our enquiries often being complex, we were instantly able to achieve a 50% resolution rate, which has since grown to nearly 80%. Without this, we would have required an additional nine staff members,...”
+              - generic [ref=e2257]:
+                - generic [ref=e2258]:
+                  - generic [ref=e2259]: Ross P.
+                  - generic [ref=e2260]: Teacher Department Head
+                - link [ref=e2261] [cursor=pointer]:
+                  - /url: https://www.g2.com/products/fin-by-intercom/reviews/fin-by-intercom-review-10719102
+                  - img [ref=e2262]
+                - link [ref=e2266] [cursor=pointer]:
+                  - /url: https://www.g2.com/products/fin-by-intercom/reviews/fin-by-intercom-review-10719102
+                  - img [ref=e2267]
+            - img "Doordash" [ref=e2272]
+            - generic [ref=e2275]:
+              - generic [ref=e2276]: “We replaced 80% of our support team with Fin & improved our results by 40%. This isn't an April Fool's joke.”
+              - generic [ref=e2277]:
+                - generic [ref=e2278]:
+                  - generic [ref=e2279]: Peter Caputa
+                  - generic [ref=e2280]: CEO of Databox
+                - link [ref=e2281] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/posts/pc4media_we-replaced-80-of-our-support-team-with-activity-7314595233428570113-t-wi?utm_source=share&utm_medium=member_desktop&rcm=ACoAAC4D6F0B_A5ehUnFI7IQJKlZREr4BH3quQM
+                  - img [ref=e2282]
+                - link [ref=e2284] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/posts/pc4media_we-replaced-80-of-our-support-team-with-activity-7314595233428570113-t-wi?utm_source=share&utm_medium=member_desktop&rcm=ACoAAC4D6F0B_A5ehUnFI7IQJKlZREr4BH3quQM
+                  - img [ref=e2285]
+            - img "WHOOP" [ref=e2290]
+            - generic [ref=e2293]:
+              - generic [ref=e2294]: “Holy shit the ease of use to setup a knowledge base and then train the Fin AI Agent based on that knowledge as well as website content and backend prompts was easy. Literally 2.5hrs of work and it's good enough to push live on the website. 👀”
+              - generic [ref=e2295]:
+                - generic [ref=e2296]:
+                  - generic [ref=e2297]: Dave Granfield
+                  - generic [ref=e2298]: Founder
+                - link [ref=e2299] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/posts/davegranfield_i-can-110-recommend-intercom-and-its-fin-activity-7315497434556637184-07Kq?utm_source=share&utm_medium=member_desktop&rcm=ACoAAC4D6F0B_A5ehUnFI7IQJKlZREr4BH3quQM
+                  - img [ref=e2300]
+                - link [ref=e2302] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/posts/davegranfield_i-can-110-recommend-intercom-and-its-fin-activity-7315497434556637184-07Kq?utm_source=share&utm_medium=member_desktop&rcm=ACoAAC4D6F0B_A5ehUnFI7IQJKlZREr4BH3quQM
+                  - img [ref=e2303]
+            - img "Clay" [ref=e2308]
+            - generic [ref=e2311]:
+              - generic [ref=e2312]: “Thanks to the innovation of our Customer Happiness team and tools like Intercom's AI Agent, Fin, we're able to deliver both emotional connection and clear answers at scale. That means real humans can spend more time offering the empathy and support that truly makes a difference, while Fin...”
+              - generic [ref=e2313]:
+                - generic [ref=e2314]:
+                  - generic [ref=e2315]: Sam Meek
+                  - generic [ref=e2316]: Co-Founder & CEO
+                - link [ref=e2317] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/posts/swmeek_fin5000-activity-7310479759262568449-b0-V?utm_source=share&utm_medium=member_desktop&rcm=ACoAAC4D6F0B_A5ehUnFI7IQJKlZREr4BH3quQM
+                  - img [ref=e2318]
+                - link [ref=e2320] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/posts/swmeek_fin5000-activity-7310479759262568449-b0-V?utm_source=share&utm_medium=member_desktop&rcm=ACoAAC4D6F0B_A5ehUnFI7IQJKlZREr4BH3quQM
+                  - img [ref=e2321]
+    - generic [ref=e2323]:
+      - generic [ref=e2326]:
+        - 'heading "Get started with the #1 AI Agent today" [level=2] [ref=e2328]':
+          - text: Get started with the
+          - generic [ref=e2329]: "#1 AI Agent today"
+        - generic [ref=e2330]:
+          - link "Start free trial" [ref=e2331] [cursor=pointer]:
+            - /url: https://app.intercom.com/admins/sign_up?cta_domain=fin
+          - link "View demo" [ref=e2332] [cursor=pointer]:
+            - /url: /view-demos
+      - img [ref=e2336]
+    - contentinfo [ref=e2338]:
+      - generic [ref=e2339]:
+        - generic [ref=e2341]:
+          - heading "Product" [level=3] [ref=e2342]
+          - list [ref=e2343]:
+            - listitem [ref=e2344]:
+              - link "Home" [ref=e2345] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=e2346]:
+              - link "Fin Overview" [ref=e2347] [cursor=pointer]:
+                - /url: /capabilities
+            - listitem [ref=e2348]:
+              - link "Channels" [ref=e2349] [cursor=pointer]:
+                - /url: /channels
+            - listitem [ref=e2350]:
+              - link "Trust and Reliability" [ref=e2351] [cursor=pointer]:
+                - /url: /trust-reliability
+            - listitem [ref=e2352]:
+              - link "Integrations" [ref=e2353] [cursor=pointer]:
+                - /url: /integrations
+            - listitem [ref=e2354]:
+              - link "Voice" [ref=e2355] [cursor=pointer]:
+                - /url: /voice
+            - listitem [ref=e2356]:
+              - link "Procedures" [ref=e2357] [cursor=pointer]:
+                - /url: /procedures
+            - listitem [ref=e2358]:
+              - link "Analyze" [ref=e2359] [cursor=pointer]:
+                - /url: /analyze
+            - listitem [ref=e2360]:
+              - link "Train" [ref=e2361] [cursor=pointer]:
+                - /url: /train
+            - listitem [ref=e2362]:
+              - link "Testing" [ref=e2363] [cursor=pointer]:
+                - /url: /testing
+            - listitem [ref=e2364]:
+              - link "Intercom Suite" [ref=e2365] [cursor=pointer]:
+                - /url: https://www.intercom.com/suite
+            - listitem [ref=e2366]:
+              - link "Fin for Zendesk" [ref=e2367] [cursor=pointer]:
+                - /url: /zendesk-integration
+            - listitem [ref=e2368]:
+              - link "Fin for Salesforce" [ref=e2369] [cursor=pointer]:
+                - /url: /salesforce-integration
+            - listitem [ref=e2370]:
+              - link "Customer Agent" [ref=e2371] [cursor=pointer]:
+                - /url: /customer-agent
+            - listitem [ref=e2372]:
+              - link "Pricing" [ref=e2373] [cursor=pointer]:
+                - /url: /pricing
+        - generic [ref=e2375]:
+          - heading "AI Technology" [level=3] [ref=e2376]
+          - list [ref=e2377]:
+            - listitem [ref=e2378]:
+              - link "AI Engine" [ref=e2379] [cursor=pointer]:
+                - /url: /ai-engine
+            - listitem [ref=e2380]:
+              - link "Models" [ref=e2381] [cursor=pointer]:
+                - /url: /cx-models
+            - listitem [ref=e2382]:
+              - link "AI Research" [ref=e2383] [cursor=pointer]:
+                - /url: https://fin.ai/research/
+        - generic [ref=e2385]:
+          - heading "Solutions" [level=3] [ref=e2386]
+          - list [ref=e2387]:
+            - listitem [ref=e2388]:
+              - link "Financial Services" [ref=e2389] [cursor=pointer]:
+                - /url: /solutions/financial-services
+            - listitem [ref=e2390]:
+              - link "Retail and ecommerce" [ref=e2391] [cursor=pointer]:
+                - /url: /solutions/ecommerce
+            - listitem [ref=e2392]:
+              - link "Technology" [ref=e2393] [cursor=pointer]:
+                - /url: /solutions/technology
+            - listitem [ref=e2394]:
+              - link "Enterprise" [ref=e2395] [cursor=pointer]:
+                - /url: /solutions/enterprise
+            - listitem [ref=e2396]:
+              - link "Gaming" [ref=e2397] [cursor=pointer]:
+                - /url: /solutions/gaming
+        - generic [ref=e2399]:
+          - heading "Resources" [level=3] [ref=e2400]
+          - list [ref=e2401]:
+            - listitem [ref=e2402]:
+              - link "Customers" [ref=e2403] [cursor=pointer]:
+                - /url: /customers
+            - listitem [ref=e2404]:
+              - link "Pioneer" [ref=e2405] [cursor=pointer]:
+                - /url: https://pioneer.fin.ai/
+            - listitem [ref=e2406]:
+              - link "Building frontier AI products" [ref=e2407] [cursor=pointer]:
+                - /url: https://events.fin.ai/building-frontier-ai-products
+            - listitem [ref=e2408]:
+              - link "Webinars" [ref=e2409] [cursor=pointer]:
+                - /url: https://events.intercom.com/
+            - listitem [ref=e2410]:
+              - link "Fin 3" [ref=e2411] [cursor=pointer]:
+                - /url: /fin3
+            - listitem [ref=e2412]:
+              - link "Built For You" [ref=e2413] [cursor=pointer]:
+                - /url: https://bfy.fin.ai/
+            - listitem [ref=e2414]:
+              - link "Product Updates" [ref=e2415] [cursor=pointer]:
+                - /url: /updates
+            - listitem [ref=e2416]:
+              - link "Help Center" [ref=e2417] [cursor=pointer]:
+                - /url: https://fin.ai/help/en
+            - listitem [ref=e2418]:
+              - link "Safety and Security" [ref=e2419] [cursor=pointer]:
+                - /url: https://trust.intercom.com/
+            - listitem [ref=e2420]:
+              - link "Professional Services" [ref=e2421] [cursor=pointer]:
+                - /url: /professional-services
+            - listitem [ref=e2422]:
+              - link "Ideas Blog" [ref=e2423] [cursor=pointer]:
+                - /url: https://ideas.fin.ai/
+            - listitem [ref=e2424]:
+              - link "AI Agent Blueprint" [ref=e2425] [cursor=pointer]:
+                - /url: /blueprint
+            - listitem [ref=e2426]:
+              - link "Learn Blog" [ref=e2427] [cursor=pointer]:
+                - /url: /learn
+            - listitem [ref=e2428]:
+              - link "2026 Transformation Report" [ref=e2429] [cursor=pointer]:
+                - /url: https://www.intercom.com/customer-transformation-report
+            - listitem [ref=e2430]:
+              - link "Customer Service Glossary" [ref=e2431] [cursor=pointer]:
+                - /url: /glossary
+        - generic [ref=e2432]:
+          - generic [ref=e2433]:
+            - heading "Fin in action" [level=3] [ref=e2434]
+            - list [ref=e2435]:
+              - listitem [ref=e2436]:
+                - link "View demo" [ref=e2437] [cursor=pointer]:
+                  - /url: /view-demos
+              - listitem [ref=e2438]:
+                - link "Free trial" [ref=e2439] [cursor=pointer]:
+                  - /url: https://app.intercom.com/admins/sign_up?cta_domain=fin
+              - listitem [ref=e2440]:
+                - link "Contact sales" [ref=e2441] [cursor=pointer]:
+                  - /url: /contact-sales
+              - listitem [ref=e2442]:
+                - link "Sign in" [ref=e2443] [cursor=pointer]:
+                  - /url: https://app.intercom.com/admins/sign_in
+          - generic [ref=e2444]:
+            - heading "Company" [level=3] [ref=e2445]
+            - list [ref=e2446]:
+              - listitem [ref=e2447]:
+                - link "Careers" [ref=e2448] [cursor=pointer]:
+                  - /url: https://www.intercom.com/careers
+      - generic [ref=e2449]:
+        - generic [ref=e2450]:
+          - link "Terms" [ref=e2451] [cursor=pointer]:
+            - /url: https://www.intercom.com/legal/terms-and-policies
+          - link "Privacy" [ref=e2452] [cursor=pointer]:
+            - /url: https://www.intercom.com/legal/privacy
+          - link "Security" [ref=e2453] [cursor=pointer]:
+            - /url: https://trust.intercom.com/
+          - generic [ref=e2454]:
+            - img "privacy check icon" [ref=e2456]
+            - button "Your Privacy Choices" [ref=e2457] [cursor=pointer]
+        - link "An Intercom Product" [ref=e2459] [cursor=pointer]:
+          - /url: https://www.intercom.com
+  - alert [ref=e2460]
+  - iframe [ref=e2461]:
+    
+  - iframe [ref=e2469]:
+    - generic [active] [ref=f998e1]:
+      - generic "Intercom":
+        - region "Intercom messenger":
+          - button "Open Intercom Messenger" [ref=f998e2] [cursor=pointer]:
+            - img [ref=f998e4]
+            - img [ref=f998e7]

@@ -1,0 +1,13 @@
+{
+  "task_id": "chat_20260326_028",
+  "dispatch_task_id": "t_20260326_035",
+  "status": "done",
+  "summary": "Implemented parallel worker management in genesis_os_v2.py: added asyncio.Semaphore(3) for max 3 concurrent workers with automatic queue-and-wait when at capacity, enhanced model routing (sonnet default, opus for complex/architecture/design/research tasks), added worker tracking with /api/workers endpoint showing active workers, queue state, and last 10 completed workers from a 50-entry ring buffer. Workers now log stderr, duration, model used, and auto-create result files if the worker doesn't write one.",
+  "output_path": "~/AI/core/genesis_os_v2.py",
+  "changes": [
+    "~/AI/core/genesis_os_v2.py"
+  ],
+  "needs_attention": false,
+  "completed": "2026-03-26T04:12:00Z",
+  "bridged_at": "2026-03-26T18:44:50.599647+00:00"
+}

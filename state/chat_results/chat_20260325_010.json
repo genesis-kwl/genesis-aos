@@ -1,0 +1,9 @@
+{
+  "task_id": "chat_20260325_010",
+  "status": "done",
+  "summary": "Created founder coaching frameworks — 3 actionable frameworks per area (Career Strategy, Strategic Presentation, Business English). Specific to Founder's context: UX+AI builder at JPMorgan, Korean-speaker, targeting Staff/Principal level. Genesis's internal reference for real-time coaching.",
+  "changes": ["~/AI/docs/research/founder_coaching_frameworks.md"],
+  "output_path": "~/AI/docs/research/founder_coaching_frameworks.md",
+  "needs_attention": false,
+  "completed": "2026-03-25T04:52:00Z"
+}

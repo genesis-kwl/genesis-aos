@@ -1,0 +1,14 @@
+{
+  "task_id": "chat_20260327_005",
+  "dispatch_task_id": "t_20260327_006",
+  "status": "done",
+  "summary": "Fixed genesis_agent.py with two changes: (1) Added persistent notified_results.json tracking \u2014 _notified_worker_results now loads from state/notified_results.json on startup and saves back after each new notification, preventing re-notification of past results across restarts. Initialized the file with all 147 existing results/ files so no past results will flood on next restart. (2) Fixed check_chat_dispatch() start notification \u2014 removed the `if result:` guard so the \ud83d\udd27 start message always fires regardless of OS dispatch API status, and added explicit log.info lines before and after _send_council_telegram() so success/failure is traceable in genesis_agent.log.",
+  "output_path": "~/AI/core/genesis_agent.py",
+  "changes": [
+    "~/AI/core/genesis_agent.py \u2014 added NOTIFIED_RESULTS_PATH, _load_notified_worker_results(), _save_notified_worker_results(), _notified_worker_results initialization from disk, updated check_worker_results() to persist after new notifications, fixed check_chat_dispatch() start notify to always fire with debug logging",
+    "~/AI/state/notified_results.json \u2014 created with 147 pre-existing result filenames to suppress past-result re-notification"
+  ],
+  "needs_attention": false,
+  "completed": "2026-03-27T01:30:00+00:00",
+  "bridged_at": "2026-03-27T00:21:53.846227+00:00"
+}

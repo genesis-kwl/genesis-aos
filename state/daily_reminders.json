@@ -1,0 +1,79 @@
+{
+  "reminders": [
+    {
+      "id": "r_20260325_001",
+      "date": "2026-03-25",
+      "type": "study_review",
+      "title": "Design Disciplines Study Completed",
+      "body": "Review the completed design disciplines study at ~/AI/docs/skills/design_disciplines.md",
+      "priority": "high",
+      "created": "2026-03-25T01:30:00-04:00"
+    },
+    {
+      "id": "r_20260325_002",
+      "date": "2026-03-25",
+      "type": "presentation_review",
+      "title": "REVIEW: Director Presentation Structure Ready",
+      "body": "Director presentation structure ready at ~/AI/docs/director_presentation_10min.md — review and rehearse before meeting",
+      "priority": "high",
+      "created": "2026-03-25T03:00:00-04:00"
+    }
+  ],
+  "overnight_dispatch_results": [
+    {
+      "task_id": "t_20260325_003",
+      "status": "done",
+      "summary": "Created experimental worktree at ~/AI/.claude/worktrees/emotional-continuity for emotional/tonal continuity experiments"
+    },
+    {
+      "task_id": "t_20260325_005",
+      "status": "done",
+      "summary": "Saved all 4 emotional/tonal continuity hypotheses (H1: Relationship Snapshot, H2: Behavioral Rules, H3: Open Questions, H4: Predictions)"
+    },
+    {
+      "task_id": "t_20260325_006",
+      "status": "done",
+      "summary": "Built core memory broadcast system — broadcast_core_memories() method added to GenesisMemory that writes core-tier memories to state files"
+    },
+    {
+      "task_id": "t_20260325_007",
+      "status": "done",
+      "summary": "Researched Telegram MCP plugin → Claude Code → Genesis Chat pipeline to understand message drop behavior during tool execution"
+    },
+    {
+      "task_id": "t_20260325_008",
+      "status": "done",
+      "summary": "Appended Part 2 — The DNA to the Genesis Book, covering the late-night conversation of March 24/25"
+    },
+    {
+      "task_id": "t_20260325_009",
+      "status": "done",
+      "summary": "Compiled comprehensive coaching knowledge base covering career strategy, presentation skills, interview prep, and leadership development"
+    },
+    {
+      "task_id": "t_20260325_010",
+      "status": "done",
+      "summary": "Created founder coaching frameworks document with 3 actionable frameworks per area (Career Strategy, Strategic Presentation, Interview Mastery, Leadership)"
+    },
+    {
+      "task_id": "t_20260325_011",
+      "status": "done",
+      "summary": "Created ~/AI/tools/nytimes_tech.py — standalone module using Playwright to scrape NYTimes Technology section with Genesis-relevant filtering"
+    },
+    {
+      "task_id": "t_20260325_001",
+      "status": "failed",
+      "summary": "Worker timed out after 300s"
+    },
+    {
+      "task_id": "t_20260325_002",
+      "status": "failed",
+      "summary": "Worker timed out after 300s"
+    },
+    {
+      "task_id": "t_20260325_004",
+      "status": "failed",
+      "summary": "Worker timed out after 300s"
+    }
+  ]
+}

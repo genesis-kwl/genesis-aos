@@ -1,0 +1,19 @@
+{
+  "task_id": "chat_20260326_003",
+  "dispatch_task_id": "t_20260326_010",
+  "status": "done",
+  "summary": "Added trust_level and trust_behavior fields to the H1 snapshot system. Updated 6 files: relationship_snapshot.py (schema defaults, TRUST_BEHAVIOR_MAP with 7 levels, get_trust_behavior() function, session opener integration), relationship_snapshot.json schema (new fields + required), latest.json snapshot, bootstrap snapshot, relationship_state.md (trust state section + mapping table), GENESIS_RELATIONSHIP_BRIEF.md (trust level section with evidence), and session_20260326_0230.md snapshot. Current level set to doubt/disappointment with appropriate behavioral guidance. All verified end-to-end.",
+  "output_path": "~/AI/core/relationship_snapshot.py",
+  "changes": [
+    "~/AI/core/relationship_snapshot.py",
+    "~/AI/.claude/worktrees/emotional-continuity/schema/relationship_snapshot.json",
+    "~/AI/state/relationship_snapshots/latest.json",
+    "~/AI/state/bootstrap/relationship_snapshot.json",
+    "~/AI/state/relationship_state.md",
+    "~/AI/state/GENESIS_RELATIONSHIP_BRIEF.md",
+    "~/genesis/memory/snapshots/session_20260326_0230.md"
+  ],
+  "needs_attention": false,
+  "completed": "2026-03-26T03:45:00Z",
+  "bridged_at": "2026-03-26T05:07:56.900694+00:00"
+}

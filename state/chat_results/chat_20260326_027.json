@@ -1,0 +1,11 @@
+{
+  "task_id": "chat_20260326_027",
+  "dispatch_task_id": "t_20260326_034",
+  "status": "done",
+  "summary": "Verified POST /api/council/message endpoint. The CouncilMessageIn Pydantic model already uses from_agent as the field name (not from), so no conversion was needed. Tested with curl \u2014 endpoint returned ok:true with message_id:1.",
+  "output_path": null,
+  "changes": [],
+  "needs_attention": false,
+  "completed": "2026-03-26T14:43:47Z",
+  "bridged_at": "2026-03-26T18:44:50.599453+00:00"
+}

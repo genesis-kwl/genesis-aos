@@ -1,0 +1,9 @@
+{
+  "task_id": "chat_20260325_013",
+  "status": "done",
+  "summary": "Added reminders system to daily report generators. Created ~/AI/state/daily_reminders.json with design disciplines study reminder and all 11 overnight dispatch results. Daily report now shows Founder Reminders and Overnight Dispatch Results sections at top.",
+  "changes": ["~/AI/state/daily_reminders.json", "~/AI/tools/daily_report.py", "~/AI/tools/genesis_daily_unified.py"],
+  "output_path": "~/AI/state/daily_reminders.json",
+  "needs_attention": false,
+  "completed": "2026-03-25T02:08:00Z"
+}

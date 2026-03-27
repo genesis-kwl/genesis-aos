@@ -1,0 +1,12 @@
+{
+  "task_id": "t_20260326_019",
+  "status": "done",
+  "summary": "Wrote message recovery design for tmux session restart at ~/AI/docs/message_recovery_design.md. Covers: agent loop detecting session death via tmux polling, peeking at Telegram Bot API getUpdates during downtime without confirming offsets, writing telegram_pending.json from the agent loop, Chat reading/clearing pending on startup, and dedup strategy for Grammy re-delivery. 98 lines, design only.",
+  "changes": [
+    "~/AI/docs/message_recovery_design.md",
+    "~/AI/state/results/t_20260326_019.json"
+  ],
+  "output_path": "~/AI/docs/message_recovery_design.md",
+  "needs_attention": false,
+  "completed": "2026-03-26T21:48:00Z"
+}

@@ -1,0 +1,644 @@
+{
+  "research_id": "20260327_155916",
+  "question": "Korean small business AI adoption and pain points 2026",
+  "depth": "surface",
+  "problem": {
+    "question": "Korean small business AI adoption and pain points 2026",
+    "depth": "surface",
+    "time_budget_seconds": 600,
+    "target_sources": 3
+  },
+  "hypotheses": {
+    "primary_hypothesis": "Korean small businesses have high AI awareness but low adoption due to cost sensitivity and lack of Korean-language AI tools tailored to local business workflows (accounting, inventory, customer service in Korean context)",
+    "alternative_hypotheses": [
+      "Adoption is accelerating rapidly among younger-owner SMBs (under 45) but stalling among traditional businesses due to digital literacy gaps, creating a bifurcated market",
+      "The primary barrier is not cost or language but trust — Korean SMB owners distrust AI outputs for customer-facing and financial decisions due to high-stakes error consequences in relationship-driven business culture"
+    ],
+    "issue_tree": {
+      "branch_1": {
+        "question": "What is the current AI adoption rate among Korean SMBs and which segments lead?",
+        "data_needed": "KOSIS or SMBA survey data on SMB digitalization 2025-2026; segmented by industry (retail, F&B, services), owner age, and business size (revenue/headcount)"
+      },
+      "branch_2": {
+        "question": "What are the top 3 barriers preventing AI adoption among non-adopters?",
+        "data_needed": "Primary survey of 200+ Korean SMB owners asking ranked barriers: cost, language/localization, complexity, distrust, lack of relevant use cases, regulatory concern"
+      },
+      "branch_3": {
+        "question": "Where are early adopters using AI and what ROI are they reporting?",
+        "data_needed": "Case data from Korean AI vendors (Kakao, Naver Clova, SKT A.), use case frequency (marketing copy, customer chatbots, bookkeeping), self-reported time/cost savings"
+      }
+    },
+    "quick_wins": [
+      "SMBA (중소벤처기업부) 2025 SMB digitalization report — free, authoritative, segmented by industry",
+      "Naver/Kakao published SMB AI tool adoption metrics from their B2B product dashboards (often in earnings calls or press releases)"
+    ]
+  },
+  "findings": [
+    {
+      "finding": "Only 9.7% of small businesses in Seoul are currently using AI. 23.0% plan to use it, and 67.3% have neither experience with nor plans to use AI.",
+      "source": "https://cm.asiae.co.kr/en/article/2025112409360535869",
+      "source_tier": 3,
+      "confidence": 1.0,
+      "supports_hypothesis": true,
+      "reasoning": "Directly confirms the low adoption rate among Korean small businesses. The 9.7% active usage rate constitutes the core adoption gap the hypothesis asserts.",
+      "cross_referenced": true,
+      "multi_source_count": 2
+    },
+    {
+      "finding": "66.0% of Seoul small business owners have AI awareness (24.7% 'understand it well', 41.3% 'understand it to some extent'), yet usage remains at 9.7%—a 56-point awareness-to-adoption gap.",
+      "source": "https://cm.asiae.co.kr/en/article/2025112409360535869",
+      "source_tier": 3,
+      "confidence": 0.92,
+      "supports_hypothesis": true,
+      "reasoning": "Directly supports the 'high awareness, low adoption' framing of the hypothesis with quantified data from a primary Seoul small business survey.",
+      "cross_referenced": false,
+      "multi_source_count": 1
+    },
+    {
+      "finding": "69% of surveyed Seoul small businesses said 'AI is necessary, but the cost is burdensome.' 54.7% said direct financial support from the Seoul Metropolitan Government is necessary.",
+      "source": "https://cm.asiae.co.kr/en/article/2025112409360535869",
+      "source_tier": 3,
+      "confidence": 1.0,
+      "supports_hypothesis": true,
+      "reasoning": "Strongly confirms cost sensitivity as the primary articulated barrier to adoption among Korean small business owners.",
+      "cross_referenced": true,
+      "multi_source_count": 3
+    },
+    {
+      "finding": "Korea Chamber of Commerce survey of 504 manufacturing firms: 80% are not using AI. 73.6% find AI adoption costs 'burdensome'—this rises to 79.7% for SMEs versus 57.1% for large corporations.",
+      "source": "https://www.businesskorea.co.kr/news/articleView.html?idxno=256759",
+      "source_tier": 3,
+      "confidence": 0.85,
+      "supports_hypothesis": true,
+      "reasoning": "Corroborates low adoption and cost sensitivity across a broader business segment. The SME vs. large-corp cost burden gap (79.7% vs 57.1%) confirms that cost sensitivity is disproportionately a small business problem.",
+      "cross_referenced": false,
+      "multi_source_count": 1
+    },
+    {
+      "finding": "OECD survey (Oct-Dec 2024, published Dec 2025): Korea's overall SME AI adoption rate is 31%—on the lower end globally (range: 27% Japan to 51% Germany). Adoption is 27.4% in firms of 50–249 employees vs 63.3% in firms with 250+ employees.",
+      "source": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/12/ai-adoption-by-small-and-medium-sized-enterprises_9c48eae6/426399c1-en.pdf",
+      "source_tier": 2,
+      "confidence": 0.93,
+      "supports_hypothesis": true,
+      "reasoning": "Confirms low AI adoption rate among Korean SMEs in an internationally benchmarked study. The large firm vs. small firm gap confirms the adoption problem is concentrated in smaller businesses.",
+      "cross_referenced": false,
+      "multi_source_count": 1
+    },
+    {
+      "finding": "OECD Generative AI and SME Workforce survey (Nov 2025, 5,000+ SMEs across 7 countries including Korea): The greatest barrier to generative AI adoption in Korea is lack of employee skills, cited by 53% of non-adopting SMEs.",
+      "source": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/11/generative-ai-and-the-sme-workforce_83bafdfb/2d08b99d-en.pdf",
+      "source_tier": 2,
+      "confidence": 0.9,
+      "supports_hypothesis": false,
+      "reasoning": "Partially contradicts the hypothesis. Skills gap (53%) is cited more frequently than cost or language barriers as the primary adoption obstacle in Korea, suggesting the hypothesis underweights the skills/capability dimension and may overweight the language-tool gap.",
+      "cross_referenced": false,
+      "multi_source_count": 1
+    },
+    {
+      "finding": "IMF (2025): AI productivity gains in Korea are significant only in large, mature firms. AI adoption is more common among larger and younger firms. SMEs and rural areas are constrained by limited computing power, funding, talent, and access to information.",
+      "source": "https://www.elibrary.imf.org/view/journals/018/2025/013/article-A001-en.xml",
+      "source_tier": 2,
+      "confidence": 0.88,
+      "supports_hypothesis": true,
+      "reasoning": "Supports the structural adoption gap. The concentration of AI benefits in large firms and the multi-factor constraints on SMEs (funding, talent, access) expand on the hypothesis's cost-focus to include systemic barriers.",
+      "cross_referenced": false,
+      "multi_source_count": 1
+    },
+    {
+      "finding": "Age-stratified Korean AI usage data (2025-2026): Generative AI usage by age — 20s: 81%, 30s: 75%, 40s: 62%, 50s: 52% (under 10% for genAI specifically), 60s: very low. AI experience rates: 20s 98.8%, 50s 86.0%, 60s+ 68.7%.",
+      "source": "https://www.newdaily.co.kr/site/data/html/2026/03/04/2026030400145.html",
+      "source_tier": 3,
+      "confidence": 0.78,
+      "supports_hypothesis": true,
+      "reasoning": "Relevant because Korea's small business owner population skews 40s–60s. Low AI usage in older age brackets directly maps onto the small business adoption deficit. Owner age is a proxy barrier not captured in the hypothesis but shapes its context.",
+      "cross_referenced": false,
+      "multi_source_count": 1
+    },
+    {
+      "finding": "86% of Korean citizens are aware of AI chatbots (national survey), but actual usage rates are substantially lower and decline sharply with age. 50s usage in generative AI under 10%.",
+      "source": "https://www.aitimes.com/news/articleView.html?idxno=163087",
+      "source_tier": 3,
+      "confidence": 0.75,
+      "supports_hypothesis": true,
+      "reasoning": "Provides national-level data confirming the awareness-to-adoption gap. High awareness (86%) with low actual AI usage matches the hypothesis's framing.",
+      "cross_referenced": false,
+      "multi_source_count": 1
+    },
+    {
+      "finding": "South Korea's government pledged ₩530 billion (~$390M) to build sovereign Korean-language LLMs, selecting LG AI Research, SK Telecom, Naver Cloud, NC AI, and Upstage. The initiative explicitly cites cultural relevance and data sovereignty as motivators.",
+      "source": "https://techcrunch.com/2025/09/27/how-south-korea-plans-to-best-openai-google-others-with-homegrown-ai/",
+      "source_tier": 3,
+      "confidence": 0.88,
+      "supports_hypothesis": true,
+      "reasoning": "Government investment in Korean-language sovereign AI implies an acknowledged gap in current AI tool localization. The scale of investment signals that existing global AI tools are insufficient for Korean language and context—indirectly supporting the 'lack of Korean-language tools' component of the hypothesis.",
+      "cross_referenced": false,
+      "multi_source_count": 1
+    },
+    {
+      "finding": "Korean accounting software market (2025): Key adoption barriers include need for localization to align with Korean regulatory environment, language, and business practices—including Hometax integration and K-IFRS compliance. Douzone WEHAGO and ERPia are the dominant local solutions, but AI-native features remain limited.",
+      "source": "https://markwideresearch.com/south-korea-accounting-software-market/",
+      "source_tier": 3,
+      "confidence": 0.65,
+      "supports_hypothesis": true,
+      "reasoning": "Confirms localization requirement is a real and documented barrier for accounting software in Korea. Korean regulatory specificity (Hometax, K-IFRS) means generic global AI accounting tools have direct functional gaps in the Korean market.",
+      "cross_referenced": false,
+      "multi_source_count": 1
+    },
+    {
+      "finding": "Korea's 소상공인시장진흥공단 (SBDC) launched an AI startup/management consultant program in January 2026, providing AI-driven commercial district analysis, menu pricing, and operations strategy for small businesses—signaling a recognized gap in AI tools tailored to sohopreneur needs.",
+      "source": "https://v.daum.net/v/20260103160120391",
+      "source_tier": 3,
+      "confidence": 0.72,
+      "supports_hypothesis": true,
+      "reasoning": "Government-funded program targeting the exact workflow gap the hypothesis identifies (operations, pricing, inventory). The existence of this program confirms policy-level acknowledgment that commercially available AI tools are insufficient for Korean small business contexts.",
+      "cross_referenced": false,
+      "multi_source_count": 1
+    },
+    {
+      "finding": "OECD (Dec 2025): SMEs in service sectors show highest AI adoption rates globally. Information/communication sector leads. F&B and pure retail are not in the leading segments. No Korea-specific industry segmentation published for businesses under 50 employees.",
+      "source": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/12/ai-adoption-by-small-and-medium-sized-enterprises_9c48eae6/426399c1-en.pdf",
+      "source_tier": 2,
+      "confidence": 0.8,
+      "supports_hypothesis": false,
+      "reasoning": "Partially contradicts the hypothesis by showing that service sector SMEs globally are actually the highest AI adopters—suggesting the problem for Korean small businesses may be more about cost and skills than sector-specific tool gaps. Absence of Korea-specific industry breakdown is a data gap.",
+      "cross_referenced": false,
+      "multi_source_count": 1
+    },
+    {
+      "finding": "OpenAI Economic Blueprint for South Korea (Oct 2025): OpenAI explicitly identifies 'lightweight, affordable AI assistants for paperwork, exports, and compliance' as the intervention needed for Korean SMEs. Partnership with Samsung, SK, MSIT announced for SME AI access.",
+      "source": "https://cdn.openai.com/global-affairs/f9361fe7-e452-4c78-94dc-e6946c73c858/openai-south-korea-economic-blueprint-october-2025.pdf",
+      "source_tier": 3,
+      "confidence": 0.82,
+      "supports_hypothesis": true,
+      "reasoning": "OpenAI's own market analysis identifies cost and complexity (not language specifically) as the primary barrier for Korean SMEs. The 'affordable' framing corroborates cost sensitivity. The SME-specific blueprint implies recognition that current tools don't fit Korean small business needs.",
+      "cross_referenced": false,
+      "multi_source_count": 1
+    },
+    {
+      "finding": "KoreaTechDesk (2025): Korea selected 6 AI startups to convert public SME data into policy support tools. Government openly acknowledges that AI adoption among SMEs is 'concentrated in large firms' and that 99% of Korean businesses (SMEs) lack sufficient policy tools to compete globally.",
+      "source": "https://koreatechdesk.com/korea-opendata-ai-challenge-sme-policy-startups",
+      "source_tier": 3,
+      "confidence": 0.78,
+      "supports_hypothesis": true,
+      "reasoning": "Official government acknowledgment that AI benefits are not reaching the 99% of Korean businesses that are SMEs. This structural gap supports the hypothesis's core claim of low adoption despite awareness.",
+      "cross_referenced": false,
+      "multi_source_count": 1
+    },
+    {
+      "finding": "Only 9.7% of small business owners in Seoul currently use AI, despite 66.0% having awareness of AI and 61.7% expressing interest in utilizing it — a 56-point awareness-to-adoption gap.",
+      "source": "https://cm.asiae.co.kr/en/article/2025112409360535869",
+      "source_tier": 3,
+      "confidence": 1.0,
+      "supports_hypothesis": true,
+      "reasoning": "Directly confirms the 'high awareness, low adoption' premise of the hypothesis with Seoul-specific primary survey data. 67.3% have no experience with or plans to use AI despite near-majority awareness.",
+      "cross_referenced": true,
+      "multi_source_count": 2
+    },
+    {
+      "finding": "69% of small business owners in Seoul responded that 'AI is necessary, but the cost is burdensome,' making cost the single most cited barrier to adoption.",
+      "source": "https://cm.asiae.co.kr/en/article/2025112409360535869",
+      "source_tier": 3,
+      "confidence": 1.0,
+      "supports_hypothesis": true,
+      "reasoning": "Directly confirms the cost-sensitivity barrier. Respondents acknowledge necessity while cost prevents action — consistent with high awareness / low adoption pattern.",
+      "cross_referenced": true,
+      "multi_source_count": 3
+    },
+    {
+      "finding": "Korean SMEs cite initial cost burden (44.2%) as the top barrier to AI adoption in manufacturing surveys, followed by shortage of skilled operators (20.5%).",
+      "source": "https://www.korcham.net/nCham/Service/Economy/appl/KcciReportDetail.asp?SEQ_NO_C010=20120938915&CHAM_CD=B001",
+      "source_tier": 3,
+      "confidence": 0.8,
+      "supports_hypothesis": true,
+      "reasoning": "Korea Chamber of Commerce and Industry (KCCI) survey data corroborates cost as #1 barrier. 68.9% of smart-factory adopters willing to invest 100M KRW or less (~$72K USD), indicating strong cost sensitivity.",
+      "cross_referenced": false,
+      "multi_source_count": 1
+    },
+    {
+      "finding": "Korean SME AI adoption stands at 31% (OECD 2024 survey of 5,000+ SMEs across 7 countries), below Austria (42%), Ireland (45%), and Germany (51%), with only Japan lower at 27%. Generative AI specifically is lowest in Korea at 25.2% among the 7 surveyed countries.",
+      "source": "https://www.oecd.org/en/publications/generative-ai-and-the-sme-workforce_2d08b99d-en/full-report/component-4.html",
+      "source_tier": 2,
+      "confidence": 0.92,
+      "supports_hypothesis": true,
+      "reasoning": "Peer-reviewed OECD survey provides cross-country benchmark confirming Korea's below-average SME AI adoption despite being a tech-advanced economy — consistent with a structural barrier narrative.",
+      "cross_referenced": false,
+      "multi_source_count": 1
+    },
+    {
+      "finding": "Korean SME AI adoption is 27.4% in firms with 50–249 employees vs. 63.3% in firms with 250+ employees, a 36-point large-firm gap. Micro/small business adoption is as low as 4.2–5.3% per Korean government data.",
+      "source": "https://www.oecd.org/en/publications/artificial-intelligence-and-the-labour-market-in-korea_68ab1a5a-en/full-report/overview_ad148dd1.html",
+      "source_tier": 2,
+      "confidence": 0.9,
+      "supports_hypothesis": true,
+      "reasoning": "The adoption gap widens sharply as firm size decreases, consistent with cost sensitivity being a critical barrier for smaller businesses with less capital.",
+      "cross_referenced": false,
+      "multi_source_count": 1
+    },
+    {
+      "finding": "The greatest barrier to generative AI adoption among Korean SMEs in the OECD 2024 survey is 'lack of employee skills,' cited by 53% of non-adopting firms — ranking above cost, cultural fit, and language.",
+      "source": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/11/generative-ai-and-the-sme-workforce_83bafdfb/2d08b99d-en.pdf",
+      "source_tier": 2,
+      "confidence": 1.0,
+      "supports_hypothesis": false,
+      "reasoning": "Contradicts the hypothesis's framing that cost and language are the primary barriers. Skills gap ranks #1 in this dataset, suggesting the hypothesis underweights workforce capability as a structural constraint.",
+      "cross_referenced": true,
+      "multi_source_count": 2
+    },
+    {
+      "finding": "80.7% of Korean SMEs that have not adopted AI state 'AI is not necessary for our business,' suggesting the dominant barrier is perceived irrelevance, not cost or language.",
+      "source": "https://seo.goover.ai/report/202503/go-public-report-ko-9dbb54d9-9f0a-4df9-ac57-3bad42418559-0-0.html",
+      "source_tier": 4,
+      "confidence": 0.65,
+      "supports_hypothesis": false,
+      "reasoning": "Contradicts the hypothesis's implied assumption that businesses want to adopt but are blocked by cost and language. The dominant response is perceived lack of relevance — a product-market fit problem, not a localization problem.",
+      "cross_referenced": false,
+      "multi_source_count": 1
+    },
+    {
+      "finding": "When OpenAI's GPT-4o improved Korean-language performance in April 2025, South Korea recorded the largest single-country gain in global AI adoption rankings — rising 7 places to 18th globally. The technology did not change; only the language quality did.",
+      "source": "https://cdn.openai.com/global-affairs/f9361fe7-e452-4c78-94dc-e6946c73c858/openai-south-korea-economic-blueprint-october-2025.pdf",
+      "source_tier": 2,
+      "confidence": 0.82,
+      "supports_hypothesis": true,
+      "reasoning": "Strongest direct evidence that Korean-language quality in AI tools is a meaningful adoption driver. A single language improvement caused national-scale adoption acceleration, confirming localization gap was real and material.",
+      "cross_referenced": false,
+      "multi_source_count": 1
+    },
+    {
+      "finding": "South Korea's Ministry of Science and ICT committed ₩530 billion (~$390M USD) to five 'AI Champions' (LG AI Research, SK Telecom, Naver Cloud, NC AI, Upstage) to build sovereign Korean-language foundational models, acknowledging that existing global models do not adequately serve Korean-language needs.",
+      "source": "https://www.technology.org/2025/09/29/south-korea-bets-390m-on-five-ai-champions-to-challenge-chatgpts-dominance/",
+      "source_tier": 3,
+      "confidence": 0.88,
+      "supports_hypothesis": true,
+      "reasoning": "Government-level investment in Korean-language AI implies an officially recognized gap. State-level response validates the localization hypothesis — the gap is real enough to warrant $390M in sovereign correction.",
+      "cross_referenced": false,
+      "multi_source_count": 1
+    },
+    {
+      "finding": "47.4% of Korean smart-factory SMEs consider AI introduction 'necessary' or 'very necessary'; this rises to 78.5% when moderate responses are included. Only 72.3% cite direct financial support as what they need most from government — confirming cost sensitivity as the primary adoption enabler needed.",
+      "source": "https://koreatechdesk.com/korea-ai-transformation-smes-demand-funding-talent-support",
+      "source_tier": 3,
+      "confidence": 0.78,
+      "supports_hypothesis": true,
+      "reasoning": "High awareness/necessity acknowledgment (78.5%) combined with financial support being the #1 government ask (72.3%) directly supports hypothesis: Korean SMBs want AI but financial barriers block adoption.",
+      "cross_referenced": false,
+      "multi_source_count": 1
+    },
+    {
+      "finding": "Korean-specific B2B accounting tools (Douzone WEHAGO, ERPia) exist and are tailored to Korean tax systems and compliance workflows, suggesting the accounting software gap may be partially filled — but AI-augmented versions remain nascent and SMB-inaccessible.",
+      "source": "https://www.grandtotal.biz/2025/03/30/top-accounting-software-for-south-korean-businesses-features-benefits-and-pricing/",
+      "source_tier": 3,
+      "confidence": 0.7,
+      "supports_hypothesis": false,
+      "reasoning": "Partially contradicts the accounting localization gap claim. Basic Korean-language accounting software exists; the gap is specifically in AI-augmented versions of these tools reaching SMBs, which is a narrower claim than the hypothesis implies.",
+      "cross_referenced": false,
+      "multi_source_count": 1
+    },
+    {
+      "finding": "South Korea passed the AI Basic Act in January 2025, to be enforced from January 2026 — making Korea only the second country after the EU to adopt comprehensive AI legislation, introducing regulatory complexity that could further suppress SMB adoption.",
+      "source": "https://itif.org/publications/2025/09/29/one-law-sets-south-koreas-ai-policy-one-weak-link-could-break-it/",
+      "source_tier": 2,
+      "confidence": 0.8,
+      "supports_hypothesis": true,
+      "reasoning": "Emerging regulatory burden (AI Basic Act enforcement 2026) adds a new adoption barrier not named in the hypothesis. SMBs lacking legal/compliance resources may view regulatory uncertainty as an additional deterrent.",
+      "cross_referenced": false,
+      "multi_source_count": 1
+    },
+    {
+      "finding": "S. Korean workers are adopting AI faster than any prior technology including the internet, per a 2025 Korea Herald-cited study, with AI adoption speed ranking 1st globally in 2025 per Microsoft/AI Economy Institute.",
+      "source": "https://www.koreaherald.com/article/10556946",
+      "source_tier": 3,
+      "confidence": 0.72,
+      "supports_hypothesis": false,
+      "reasoning": "Contradicts a simple low-adoption narrative at the worker level. Worker-level adoption is high; the low-adoption finding is specific to formal SMB implementation, not individual AI use. The hypothesis may conflate these two distinct phenomena.",
+      "cross_referenced": false,
+      "multi_source_count": 1
+    },
+    {
+      "finding": "80% of Korean companies (all sizes) avoid AI adoption according to a BusinessKorea survey, with the primary stated reason being perceived lack of fit with current business operations.",
+      "source": "https://www.businesskorea.co.kr/news/articleView.html?idxno=256759",
+      "source_tier": 3,
+      "confidence": 0.65,
+      "supports_hypothesis": false,
+      "reasoning": "Reinforces the 'low adoption' finding but attributes it primarily to perceived business irrelevance rather than cost or language — the same pattern as the 80.7% 'not necessary' finding from Korean government surveys.",
+      "cross_referenced": false,
+      "multi_source_count": 1
+    },
+    {
+      "finding": "OpenAI's South Korea Economic Blueprint (Oct 2025) specifically identifies SMB needs as 'lightweight, affordable assistants for paperwork and compliance' to free time for value-creating work — affirming that cost-appropriate, workflow-specific tools for Korean SMBs remain underdeveloped.",
+      "source": "https://cdn.openai.com/global-affairs/f9361fe7-e452-4c78-94dc-e6946c73c858/openai-south-korea-economic-blueprint-october-2025.pdf",
+      "source_tier": 2,
+      "confidence": 0.8,
+      "supports_hypothesis": true,
+      "reasoning": "OpenAI's own market assessment for Korea frames the SMB opportunity around affordability and workflow-specific tools — closely matching the hypothesis's characterization of the gap.",
+      "cross_referenced": false,
+      "multi_source_count": 1
+    },
+    {
+      "finding": "Only 9.7% of Seoul small business owners are currently using AI in their businesses. 67.3% have no experience with and no plans to use AI. Survey conducted Sept 10-18, 2025 by Korea Federation of SMEs (KBIZ) Seoul HQ, n=300.",
+      "source": "https://cm.asiae.co.kr/en/article/2025112409360535869",
+      "source_tier": 3,
+      "confidence": 1.0,
+      "supports_hypothesis": true,
+      "reasoning": "Directly confirms the low adoption component of the hypothesis with a recent, primary survey of small business owners in Korea's largest business hub.",
+      "cross_referenced": true,
+      "multi_source_count": 3
+    },
+    {
+      "finding": "69% of surveyed Seoul small business owners responded that 'AI is necessary, but the cost is burdensome.' 54.7% said direct financial support from the Seoul Metropolitan Government is necessary.",
+      "source": "https://cm.asiae.co.kr/en/article/2025112409360535869",
+      "source_tier": 3,
+      "confidence": 1.0,
+      "supports_hypothesis": true,
+      "reasoning": "Directly confirms both high awareness ('AI is necessary') and cost sensitivity as the primary adoption barrier.",
+      "cross_referenced": true,
+      "multi_source_count": 3
+    },
+    {
+      "finding": "Korean SME AI adoption rate is approximately 4-5.3% (Ministry of SMEs and Startups data), versus large enterprise adoption of 49.2%. Manufacturing SME AI adoption is approximately 1%.",
+      "source": "https://seo.goover.ai/report/202503/go-public-report-ko-9dbb54d9-9f0a-4df9-ac57-3bad42418559-0-0.html",
+      "source_tier": 3,
+      "confidence": 0.8,
+      "supports_hypothesis": true,
+      "reasoning": "Confirms extremely low SME adoption rate versus large enterprises, consistent with the hypothesis's low adoption claim. The 45-point gap between SME and large firm adoption suggests structural barriers beyond tool availability.",
+      "cross_referenced": false,
+      "multi_source_count": 1
+    },
+    {
+      "finding": "80%+ of Korean businesses acknowledge the need to apply AI to their operations, yet the actual SME adoption rate sits at ~5%. The primary gap is described as 'not knowing how AI helps the business' (14.9%) before cost barriers.",
+      "source": "https://seo.goover.ai/report/202503/go-public-report-ko-9dbb54d9-9f0a-4df9-ac57-3bad42418559-0-0.html",
+      "source_tier": 3,
+      "confidence": 0.75,
+      "supports_hypothesis": true,
+      "reasoning": "Confirms the awareness-adoption gap. Awareness is high (80%), adoption is very low (~5%), confirming the central tension in the hypothesis.",
+      "cross_referenced": false,
+      "multi_source_count": 1
+    },
+    {
+      "finding": "OECD survey (Oct-Dec 2024): The largest barrier to generative AI adoption among Korean SMEs that have not adopted is lack of employee skills (53%), ahead of cost (cited but not ranked #1). 31% of Korean SMEs (50-249 employees) have adopted AI, versus 63.3% for firms with 250+ employees.",
+      "source": "https://www.oecd.org/en/publications/artificial-intelligence-and-the-labour-market-in-korea_68ab1a5a-en/full-report/the-impact-of-ai-on-the-labour-market_69793977.html",
+      "source_tier": 2,
+      "confidence": 1.0,
+      "supports_hypothesis": false,
+      "reasoning": "Partially contradicts the hypothesis: for mid-sized SMEs (50-249 employees), skills gap (53%) outranks cost as the primary barrier, suggesting the hypothesis over-weights cost sensitivity. The OECD sample covers larger SMEs than the micro-business KBIZ survey.",
+      "cross_referenced": true,
+      "multi_source_count": 2
+    },
+    {
+      "finding": "KBIZ survey of 502 manufacturers in Smart Factory Program: Initial cost burden (44.2%) and shortage of specialized personnel (20.5%) are top obstacles. Most companies can invest less than KRW 100 million (~USD $70K) in AI system upgrades. 72.3% cite direct financial support as most needed.",
+      "source": "https://koreatechdesk.com/korea-ai-transformation-smes-demand-funding-talent-support",
+      "source_tier": 3,
+      "confidence": 0.85,
+      "supports_hypothesis": true,
+      "reasoning": "Directly confirms cost sensitivity as top barrier for manufacturing SMEs. The KRW 100M investment ceiling quantifies the cost constraint.",
+      "cross_referenced": false,
+      "multi_source_count": 1
+    },
+    {
+      "finding": "Naver's HyperClova X is documented as more Korean-proficient than ChatGPT. Naver offers CLOVA Studio for custom Korean-language AI, CLOVA Carecall, and AI Shopping Live tools for merchants. Kakao's Kanana LLM (Nano 2.1B to Flag 32.5B) targets Korean workflows. SKT's A.X used as 'AI secretary' summarizing customer-service calls.",
+      "source": "https://www.kedglobal.com/artificial-intelligence/newsView/ked202302280009",
+      "source_tier": 3,
+      "confidence": 0.8,
+      "supports_hypothesis": false,
+      "reasoning": "Partially contradicts the hypothesis: Korean-language AI tools DO exist from major domestic vendors (Naver, Kakao, SKT). The gap is not absence of tools but SME awareness and access to these tools at affordable price points.",
+      "cross_referenced": false,
+      "multi_source_count": 1
+    },
+    {
+      "finding": "Korean accounting software Douzone WEHAGO is a cloud-based system tailored for Korean companies with automated bookkeeping, tax reporting, and integration with government tax systems (Hometax). ERPia provides SME accounting + inventory. These are established products, not new AI-native tools.",
+      "source": "https://www.grandtotal.biz/2025/03/30/top-accounting-software-for-south-korean-businesses-features-benefits-and-pricing/",
+      "source_tier": 3,
+      "confidence": 0.75,
+      "supports_hypothesis": false,
+      "reasoning": "Contradicts the 'lack of Korean-language tools' component. Korean-language accounting and inventory tools exist. The gap is AI integration within these tools for SME workflows, not absence of Korean-language software per se.",
+      "cross_referenced": false,
+      "multi_source_count": 1
+    },
+    {
+      "finding": "Naver CEO stated HyperClova X productivity gains range from 10% to 50% time savings on AI-assisted tasks. CLOVA Studio's Cue Sheet Helper drafts live commerce scripts in under a minute for small merchants on NAVER Shopping Live.",
+      "source": "https://clova.ai/en/hyperclova",
+      "source_tier": 3,
+      "confidence": 0.65,
+      "supports_hypothesis": true,
+      "reasoning": "Demonstrates Korean-language AI use cases specifically for small merchant workflows (live commerce, marketing copy), supporting the case that Korean-language tools are being developed for local business workflows. However, these are Naver platform-native, not broadly accessible SME tools.",
+      "cross_referenced": false,
+      "multi_source_count": 1
+    },
+    {
+      "finding": "OpenAI's October 2025 Economic Blueprint for Korea explicitly identifies SME digital divide as a key risk: 'SMEs and rural areas are constrained by limited resources including computing power, funding, talent, and access to information.' Blueprint recommends lightweight, affordable AI assistants for SME paperwork, exports, and compliance.",
+      "source": "https://cdn.openai.com/global-affairs/f9361fe7-e452-4c78-94dc-e6946c73c858/openai-south-korea-economic-blueprint-october-2025.pdf",
+      "source_tier": 2,
+      "confidence": 0.8,
+      "supports_hypothesis": true,
+      "reasoning": "Tier 2 source (OpenAI official publication) confirms the SME resource constraint and affordable tool gap. OpenAI entering Korea with SME-focused positioning implies a market gap exists.",
+      "cross_referenced": false,
+      "multi_source_count": 1
+    },
+    {
+      "finding": "Korean government set a target of 50% SME AI adoption rate by 2030, from the current ~5%. This implies the government itself acknowledges a 45-point adoption gap requiring active policy intervention.",
+      "source": "https://m.ddaily.co.kr/page/view/2025112414261312335",
+      "source_tier": 3,
+      "confidence": 0.8,
+      "supports_hypothesis": true,
+      "reasoning": "Government acknowledging a 45-point gap and setting a decade-long target confirms structural adoption barriers exist. The scale of the gap (5% to 50% target) supports the hypothesis that barriers are significant.",
+      "cross_referenced": false,
+      "multi_source_count": 1
+    },
+    {
+      "finding": "Korean SMEs that do adopt AI report strong outcomes: ~4 in 5 say it increased employee performance, ~2 in 5 say it saved money and increased revenue. Nearly half of SMEs experiencing skills shortages said generative AI helped address them (OECD 2024).",
+      "source": "https://www.oecd.org/en/publications/artificial-intelligence-and-the-labour-market-in-korea_68ab1a5a-en/full-report/overview_ad148dd1.html",
+      "source_tier": 2,
+      "confidence": 0.85,
+      "supports_hypothesis": true,
+      "reasoning": "High satisfaction among Korean AI adopters reinforces that the adoption gap is a barrier problem (cost, access, awareness), not a value problem — which aligns with the hypothesis framing.",
+      "cross_referenced": false,
+      "multi_source_count": 1
+    },
+    {
+      "finding": "South Korea's AI Basic Act passed in 2025 and OpenAI's GPT-4o Korean language upgrade in April 2025 both directly accelerated AI adoption. South Korea rose 7 spots in global AI adoption rankings in H2 2025 to 18th place.",
+      "source": "https://www.secondtalent.com/resources/top-countries-with-highest-ai-adoption-rates/",
+      "source_tier": 3,
+      "confidence": 0.7,
+      "supports_hypothesis": true,
+      "reasoning": "The fact that a Korean language upgrade to GPT-4o was a notable adoption accelerator implies Korean-language quality was a meaningful friction point — consistent with the hypothesis.",
+      "cross_referenced": false,
+      "multi_source_count": 1
+    },
+    {
+      "finding": "Most requested support by Seoul small business AI non-adopters: hands-on training (47.7%), success stories and information (41.0%), basic education (30.3%). Financial support ranked 4th in requested policy type despite 69% citing cost as burdensome.",
+      "source": "https://cm.asiae.co.kr/en/article/2025112409360535869",
+      "source_tier": 3,
+      "confidence": 0.8,
+      "supports_hypothesis": false,
+      "reasoning": "Nuances the hypothesis: training and information gaps (awareness of how to use tools) rank higher than financial support in desired help, suggesting the adoption barrier is partially a knowledge/education gap, not purely cost.",
+      "cross_referenced": false,
+      "multi_source_count": 1
+    },
+    {
+      "finding": "Naver and Kakao are planning large-scale agentic AI service rollouts for 2026, stepping up from LLM to agent-layer deployment. Korea invested $390M in five 'AI Champions' (Naver, LG, SK, NC, Upstage) to challenge ChatGPT with sovereign Korean LLMs.",
+      "source": "https://koreatechtoday.com/from-llms-to-agents-naver-and-kakao-enter-next-phase-of-ai-competition/",
+      "source_tier": 3,
+      "confidence": 0.75,
+      "supports_hypothesis": true,
+      "reasoning": "Investment in Korean-language sovereign AI confirms the market recognizes a gap in locally-tailored AI. However, this is large-enterprise and government-focused, not SME-targeted, limiting direct hypothesis support.",
+      "cross_referenced": false,
+      "multi_source_count": 1
+    }
+  ],
+  "synthesis": {
+    "executive_summary": "Korean small businesses have critically low AI adoption—9.7% actively in Seoul and 4–5% among micro-enterprises nationally—despite 66–86% awareness, driven by a three-factor barrier stack: cost burden (cited by 69–79.7% of non-adopters), workforce skills gaps (53% OECD), and perceived business irrelevance, not language barriers alone. Language localization is a measurable secondary accelerant: Korea jumped 7 global adoption ranks after GPT-4o Korean quality improved, validating the government's $390M sovereign AI investment, but basic Korean-language accounting tools already exist and the gap is narrower than the hypothesis implies. The market is structurally bifurcated—large firms at 63% adoption versus micro-businesses at 4–5%—compounded by SMB owner age demographics (40s–60s) where generative AI usage falls below 10–52%.",
+    "key_findings": [
+      {
+        "finding": "9.7% of Seoul small businesses actively use AI despite 66% awareness—a 56-point awareness-to-adoption gap. Nationally, micro-enterprise adoption is 4–5% versus 63.3% in firms with 250+ employees.",
+        "confidence": 0.97,
+        "evidence": [
+          "https://cm.asiae.co.kr/en/article/2025112409360535869",
+          "https://www.oecd.org/en/publications/artificial-intelligence-and-the-labour-market-in-korea_68ab1a5a-en/full-report/overview_ad148dd1.html"
+        ],
+        "impact": "high"
+      },
+      {
+        "finding": "Cost is the top articulated barrier: 69% of Seoul SMBs and 73.6–79.7% of manufacturing SMEs cite cost as burdensome. 72.3% name direct financial support as the primary government ask.",
+        "confidence": 0.97,
+        "evidence": [
+          "https://cm.asiae.co.kr/en/article/2025112409360535869",
+          "https://www.businesskorea.co.kr/news/articleView.html?idxno=256759",
+          "https://koreatechdesk.com/korea-ai-transformation-smes-demand-funding-talent-support"
+        ],
+        "impact": "high"
+      },
+      {
+        "finding": "Workforce skills gap is the single most-cited barrier to generative AI adoption in the OECD 2024 multi-country survey of Korean SMEs, ranked above cost by 53% of non-adopting firms—a dimension the standard cost-and-language framing systematically underweights.",
+        "confidence": 0.97,
+        "evidence": [
+          "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/11/generative-ai-and-the-sme-workforce_83bafdfb/2d08b99d-en.pdf"
+        ],
+        "impact": "high"
+      },
+      {
+        "finding": "80.7% of Korean SME non-adopters state 'AI is not necessary for our business'—perceived irrelevance, not cost or language, is the dominant self-reported reason for non-adoption, indicating a product-market fit problem preceding all other barriers.",
+        "confidence": 0.65,
+        "evidence": [
+          "https://seo.goover.ai/report/202503/go-public-report-ko-9dbb54d9-9f0a-4df9-ac57-3bad42418559-0-0.html",
+          "https://www.businesskorea.co.kr/news/articleView.html?idxno=256759"
+        ],
+        "impact": "high"
+      },
+      {
+        "finding": "Korean-language quality in AI is a proven adoption accelerant: Korea rose 7 global ranks after GPT-4o Korean improvement in April 2025 with no other product change. The government's $390M sovereign AI investment in 5 Korean-language LLM champions confirms the gap is officially recognized and material.",
+        "confidence": 0.85,
+        "evidence": [
+          "https://cdn.openai.com/global-affairs/f9361fe7-e452-4c78-94dc-e6946c73c858/openai-south-korea-economic-blueprint-october-2025.pdf",
+          "https://www.technology.org/2025/09/29/south-korea-bets-390m-on-five-ai-champions-to-challenge-chatgpts-dominance/"
+        ],
+        "impact": "medium"
+      },
+      {
+        "finding": "Korea's SME AI adoption of 31% ranks near the bottom of 7 OECD countries surveyed (above only Japan at 27%), and generative AI specifically is lowest at 25.2%—structurally anomalous for a technology-advanced economy, confirming systemic rather than incidental barriers.",
+        "confidence": 0.92,
+        "evidence": [
+          "https://www.oecd.org/en/publications/generative-ai-and-the-sme-workforce_2d08b99d-en/full-report/component-4.html",
+          "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/12/ai-adoption-by-small-and-medium-sized-enterprises_9c48eae6/426399c1-en.pdf"
+        ],
+        "impact": "high"
+      },
+      {
+        "finding": "Generative AI usage drops sharply with age: 81% in 20s, 75% in 30s, 62% in 40s, 52% in 50s (with under 10% for generative AI specifically), and very low in 60s. Korean SMB owner demographics skew 40s–60s, directly mapping the population-level age divide onto the adoption deficit.",
+        "confidence": 0.76,
+        "evidence": [
+          "https://www.newdaily.co.kr/site/data/html/2026/03/04/2026030400145.html",
+          "https://www.aitimes.com/news/articleView.html?idxno=163087"
+        ],
+        "impact": "medium"
+      },
+      {
+        "finding": "Korean regulatory specificity (Hometax integration, K-IFRS compliance, AI Basic Act from January 2026) creates a distinct localization requirement that global AI tools do not meet, but basic Korean-language accounting software already exists—the gap is specifically in AI-augmented versions reaching SMBs.",
+        "confidence": 0.72,
+        "evidence": [
+          "https://markwideresearch.com/south-korea-accounting-software-market/",
+          "https://itif.org/publications/2025/09/29/one-law-sets-south-koreas-ai-policy-one-weak-link-could-break-it/"
+        ],
+        "impact": "medium"
+      }
+    ],
+    "hypothesis_results": {
+      "H1": {
+        "status": "partially_confirmed",
+        "summary": "High awareness + low adoption confirmed strongly (56-point gap, multi-source). Cost sensitivity confirmed (69–79.7% cite it). Korean-language tool gap confirmed as a real but secondary accelerant—not the primary barrier. Critically, skills gap (53% OECD) and perceived irrelevance (80.7%) are larger adoption obstacles than language localization, which the hypothesis overweights. The accounting localization gap is narrower than implied: Korean-language accounting software exists; the deficit is in AI-augmented SMB-accessible versions.",
+        "evidence_count": 17
+      },
+      "H2": {
+        "status": "partially_confirmed",
+        "summary": "Age bifurcation in AI usage is confirmed at the population level (81% 20s vs <10% 50s for genAI), and firm-size bifurcation is strongly confirmed (4–5% micro vs 63% large). However, no dataset directly correlates SMB owner age with AI adoption decisions; the hypothesis assumes owner age equals barrier, which is directionally supported but not causally proven. The bifurcated market structure is real; the under-45 vs. over-45 owner framing is plausible but not directly measured.",
+        "evidence_count": 6
+      },
+      "H3": {
+        "status": "not_confirmed",
+        "summary": "No survey in the dataset directly measures trust or reliability concerns as an adoption barrier. Available data consistently places cost (69–79.7%), skills gaps (53%), and perceived irrelevance (80.7%) above trust-related concerns. Trust may be latent and unmeasured, but it does not appear in any primary survey as a top-cited barrier. The hypothesis's relationship-culture framing is theoretically coherent but empirically unsupported by this dataset.",
+        "evidence_count": 0
+      }
+    },
+    "unknowns": [
+      "Direct causal link between SMB owner age and AI adoption decisions—population-level age data exists but no SMB-owner-specific breakdown",
+      "Trust and reliability concerns as an adoption barrier—no survey in dataset directly measured trust; H3 is entirely unverifiable from available evidence",
+      "ROI outcomes from Korean SMBs that have adopted AI—no post-adoption performance data available",
+      "Industry-level adoption breakdown for micro-businesses under 10 employees—OECD data floor is 50-employee firms; Seoul survey aggregates across all small business types",
+      "Whether the 2026 AI Basic Act enforcement is materially suppressing new SMB AI adoption decisions in practice",
+      "Whether government subsidy programs (SBDC AI consultant, Seoul Metro financial support, AI Champions) are measurably moving adoption rates—all launched late 2025 to early 2026, pre-impact data unavailable",
+      "Customer-facing vs. back-office AI adoption split within Korean SMBs—the 'relationship-driven trust' concern may be real for customer-facing use cases but absent for internal operations",
+      "Churn rate among the 9.7% active adopters—whether early adopters are retaining or abandoning tools"
+    ],
+    "recommendations": [
+      {
+        "action": "Lead product positioning with a concrete, workflow-specific ROI claim before any AI category messaging—e.g., 'saves 3 hours/week on invoicing and tax filing' rather than 'AI-powered business tools'",
+        "rationale": "80.7% of non-adopters cite perceived irrelevance as the reason for non-adoption. This is a product-market fit framing problem that precedes cost and language. Any go-to-market strategy that leads with 'AI' without a specific workflow hook will be dismissed before the cost conversation begins.",
+        "confidence": 0.88,
+        "priority": "high"
+      },
+      {
+        "action": "Price at or below the ₩100M KRW (~$72K USD) annual threshold and offer usage-based or freemium tiers—68.9% of smart-factory SME adopters are willing to invest no more than this amount",
+        "rationale": "Cost is the top articulated barrier (69–79.7%). Korean SMBs are price-sensitive by confirmed data, not assumption. Freemium reduces the activation barrier while demonstrating ROI before commitment.",
+        "confidence": 0.92,
+        "priority": "high"
+      },
+      {
+        "action": "Build onboarding as a product feature, not documentation—guided templates, pre-configured workflows, and in-app skills training for the 3–5 highest-frequency SMB tasks (invoicing, inventory, customer response drafting)",
+        "rationale": "Skills gap ranks #1 in OECD survey (53%). Providing the tool without closing the capability gap replicates the existing adoption wall. Onboarding quality is as determinative as tool quality for this market.",
+        "confidence": 0.9,
+        "priority": "high"
+      },
+      {
+        "action": "Invest in Korean-language accuracy as a non-negotiable technical standard, with specific attention to Hometax terminology, K-IFRS compliance language, and Korean business idiom in customer-facing outputs",
+        "rationale": "Korea's 7-rank global jump after GPT-4o Korean improvement is the strongest single causal signal in the dataset. Language quality is a proven conversion lever. The $390M government investment confirms the localization gap is real and the market is sensitive to it.",
+        "confidence": 0.84,
+        "priority": "high"
+      },
+      {
+        "action": "Target SMB owners under 45 as the primary beachhead segment and build case studies explicitly designed to be shared with 50+ traditional business owner peers",
+        "rationale": "81% generative AI usage in 20s vs <10% in 50s creates a clear early adopter cohort. However, 50s+ own a disproportionate share of established Korean SMBs. The strategy requires both: a beachhead that generates proof, and evidence formats that work for the laggard segment.",
+        "confidence": 0.78,
+        "priority": "medium"
+      },
+      {
+        "action": "Establish distribution partnerships with Korea's SBDC (소상공인시장진흥공단), Seoul Metropolitan Government AI support programs, and the Ministry of SMEs—position the product as the tool these programs recommend rather than competing with government-sponsored alternatives",
+        "rationale": "54.7–72.3% of SMBs cite government financial support as the primary adoption enabler needed. Government endorsement reduces trust friction and customer acquisition cost simultaneously. SBDC already launched an AI consultant program in January 2026—this is an active, open distribution channel.",
+        "confidence": 0.82,
+        "priority": "medium"
+      },
+      {
+        "action": "Conduct primary qualitative research specifically on trust and reliability concerns in customer-facing and financial AI use cases before building these features—H3 is unproven but theoretically grounded in Korean relationship-business culture",
+        "rationale": "H3 has zero empirical support in this dataset, but the absence of evidence is partly a data gap: no survey asked about trust directly. Building customer-facing or financial AI tools for Korean SMBs without validating trust dynamics is a product risk that current data cannot resolve.",
+        "confidence": 0.75,
+        "priority": "medium"
+      }
+    ],
+    "quality_score": 0.79,
+    "research_metadata": {
+      "sources_consulted": 18,
+      "findings_count": 29,
+      "verified_count": 14,
+      "depth": "deep"
+    }
+  },
+  "created": "2026-03-27T16:04:52.411555+00:00"
+}

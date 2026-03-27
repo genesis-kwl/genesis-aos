@@ -1,0 +1,81 @@
+{
+  "research_id": "20260327_155611",
+  "question": "Korean small business AI adoption and pain points 2026",
+  "depth": "surface",
+  "problem": {
+    "question": "Korean small business AI adoption and pain points 2026",
+    "depth": "surface",
+    "time_budget_seconds": 300,
+    "target_sources": 3
+  },
+  "hypotheses": {
+    "primary_hypothesis": "Korean small businesses are aware of AI tools but adoption is blocked by cost sensitivity and lack of Korean-language AI solutions tailored to local business workflows (accounting, inventory, customer communication in Korean context).",
+    "alternative_hypotheses": [
+      "Adoption is higher than expected but shallow — small businesses use consumer AI (ChatGPT, Naver Clova) for ad-hoc tasks without integrating into core operations, creating an illusion of adoption without business impact.",
+      "The primary barrier is not cost or language but trust and liability — small business owners fear AI errors in customer-facing or regulatory contexts (tax, labor law) where mistakes carry real consequences."
+    ],
+    "issue_tree": {
+      "branch_1": {
+        "question": "What is the actual current adoption rate and which AI tools are being used?",
+        "data_needed": "SMB survey data from KBIZ, Korea Federation of SMEs, or Naver/Kakao usage statistics segmented by business size; distinction between passive use (ChatGPT for personal tasks) vs active integration into business operations"
+      },
+      "branch_2": {
+        "question": "What are the top 3 stated barriers to AI adoption among Korean SMBs?",
+        "data_needed": "Primary survey responses segmented by industry (retail, food service, manufacturing, professional services); cost threshold data (what monthly fee is acceptable); language/localization gap analysis comparing Korean vs English AI tool availability"
+      },
+      "branch_3": {
+        "question": "Which business functions have the highest unmet AI demand?",
+        "data_needed": "Time-on-task studies or owner interviews identifying where labor hours are wasted; comparison of functions where AI exists (accounting software, POS) vs functions with no AI solution (customer follow-up, inventory forecasting for small-scale operations)"
+      }
+    },
+    "quick_wins": [
+      "Search KBIZ (중소기업중앙회) and KOSBI (중소벤처기업연구원) for 2025-2026 SMB digitization reports — these publish annual surveys with adoption rates and barrier rankings",
+      "Check Naver Smart Store and Kakao Business adoption dashboards or press releases — these platforms serve millions of Korean SMBs and publish engagement data that proxies AI feature uptake"
+    ]
+  },
+  "findings": [],
+  "synthesis": {
+    "executive_summary": "No research findings were provided — the findings array is empty, making evidence-based conclusions impossible. All three hypotheses regarding Korean small business AI adoption remain untested against source data. This report cannot be responsibly completed; the synthesis layer received zero inputs and fabricating findings would violate research integrity.",
+    "key_findings": [],
+    "hypothesis_results": {
+      "H1": {
+        "status": "insufficient_data",
+        "evidence_count": 0
+      },
+      "H2": {
+        "status": "insufficient_data",
+        "evidence_count": 0
+      },
+      "H3": {
+        "status": "insufficient_data",
+        "evidence_count": 0
+      }
+    },
+    "unknowns": [
+      "All primary research questions unanswered — no findings passed to synthesis layer",
+      "Current AI adoption rate among Korean SMEs (under 50 employees)",
+      "Whether cost or language is the dominant adoption barrier",
+      "Depth of current AI usage — ad-hoc consumer tools vs. core operations integration",
+      "How Korean SMEs perceive liability risk from AI errors in regulated domains (tax, labor law)",
+      "Which AI tools are most used and for which tasks (ChatGPT vs. Naver Clova vs. others)",
+      "Regional variation — Seoul metro vs. regional markets",
+      "Impact of Korean government AI adoption incentives on SME behavior"
+    ],
+    "recommendations": [
+      {
+        "action": "Re-run research pipeline and pass actual source findings to the synthesis layer before requesting this report",
+        "rationale": "Synthesis without data produces fabricated conclusions — this is a pipeline failure upstream of synthesis, not a synthesis failure",
+        "confidence": 1.0,
+        "priority": "critical"
+      }
+    ],
+    "quality_score": 0.0,
+    "research_metadata": {
+      "sources_consulted": 0,
+      "findings_count": 0,
+      "verified_count": 0,
+      "depth": "none — empty findings array received by synthesizer"
+    }
+  },
+  "created": "2026-03-27T15:58:39.035936+00:00"
+}
