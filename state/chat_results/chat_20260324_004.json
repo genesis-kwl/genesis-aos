@@ -1,8 +1,0 @@
-{
-  "task_id": "chat_20260324_004",
-  "status": "done",
-  "summary": "Already completed earlier in this session. Overnight runner at 11pm ET (com.genesis.overnight.plist) and Genesis Daily at 8:30am ET (com.genesis.daily.plist). Both launchd-managed, both tested end-to-end.",
-  "changes": ["~/Library/LaunchAgents/com.genesis.overnight.plist", "~/Library/LaunchAgents/com.genesis.daily.plist", "~/AI/tools/overnight_runner.py", "~/AI/tools/genesis_daily_unified.py"],
-  "needs_attention": false,
-  "completed": "2026-03-24T17:08:00Z"
-}

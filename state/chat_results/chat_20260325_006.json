@@ -1,9 +1,0 @@
-{
-  "task_id": "chat_20260325_006",
-  "status": "done",
-  "summary": "Built core memory broadcast system. Added broadcast_core_memories() to GenesisMemory — writes all core-tier memories to ~/AI/state/core_memory_broadcast.md. Added save_core() convenience method. Added POST /api/memory/core and /api/memory/broadcast endpoints. Auto-broadcasts on every promote_to_core() call. All 4 hypotheses verified in broadcast file.",
-  "changes": ["~/AI/core/genesis_memory.py", "~/AI/core/genesis_os_v2.py", "~/AI/state/core_memory_broadcast.md"],
-  "output_path": "~/AI/state/core_memory_broadcast.md",
-  "needs_attention": false,
-  "completed": "2026-03-25T00:38:42Z"
-}

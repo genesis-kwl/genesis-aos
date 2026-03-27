@@ -1,9 +1,0 @@
-{
-  "task_id": "t_20260326_016",
-  "status": "done",
-  "summary": "Added bridge_chat_results() function at line 617 in core/genesis_agent.py. The function reads chat_dispatch.json, finds dispatched tasks with dispatch_task_id, checks if state/results/{dispatch_task_id}.json exists, and copies it to state/chat_results/{chat_task_id}.json. Added the call in the main loop before check_chat_results(). Verified by running manually — 12 pending results were bridged successfully.",
-  "changes": ["~/AI/core/genesis_agent.py", "~/AI/state/chat_results/ (12 new bridged result files)"],
-  "output_path": "~/AI/core/genesis_agent.py",
-  "needs_attention": false,
-  "completed": "2026-03-26T05:08:30Z"
-}

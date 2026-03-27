@@ -1,40 +1,92 @@
-# Secrets and credentials
+# ============================================================
+# Genesis AOS — .gitignore
+# Protects secrets, private data, and runtime state from git
+# ============================================================
+
+# ---- Secrets & credentials ---------------------------------
 .env
+.env.*
 core/genesis_secrets.py
 .machine_lock
 .machine_uuid_cache
 
-# Databases (runtime data, not source)
+# ---- Databases (runtime data, not source) ------------------
 **/*.db
 **/*.db-shm
 **/*.db-wal
-data/
-memory/genesis_memory.db
 
-# Logs
+# ---- Logs --------------------------------------------------
 logs/
 *.log
 nohup.out
 
-# Temporary files
-tmp/
+# ---- Python artifacts --------------------------------------
 __pycache__/
 **/__pycache__/
 *.pyc
 *.pyo
 *.pyd
+*.egg-info/
+dist/
+build/
 
-# macOS
+# ---- macOS -------------------------------------------------
 .DS_Store
 **/.DS_Store
+.AppleDouble
+.LSOverride
 
-# State / runtime
-state/results/
-.claude/
-8200/
+# ---- Backup files ------------------------------------------
+*.bak
+*.backup
+*.orig
 
-# Archives
+# ---- Machine-specific configs (LaunchD) --------------------
+*.plist
+launchd/
+
+# ---- Temporary files & caches ------------------------------
+tmp/
+**/*_cache/
+
+# ---- Archives ----------------------------------------------
 archive/
 
-# Personal/private data
+# ============================================================
+# PRIVATE DATA — Never commit to any repo
+# ============================================================
+
+# Founder personal data (private, sensitive)
+state/founder_model.json
+state/relationship_snapshots/
+state/relationship_state.md
+state/genesis_identity.txt
+state/GENESIS_RELATIONSHIP_BRIEF.md
+
+# Telegram / council private config (contains chat_id, token refs)
+council/telegram_config.json
+config/
+
+# Personal notes & reminders
 personal/
+
+# ============================================================
+# RUNTIME STATE — Generated at runtime, not source code
+# ============================================================
+
+# Entire state directory is runtime/generated data
+state/
+
+# Memory (SQLite + FTS5, rebuilt at runtime)
+memory/
+
+# Raw data stores
+data/
+
+# Design briefs (generated output)
+design/briefs/*.json
+design/references.json
+
+# Large project builds
+projects/vx/
+projects/vx_v2/

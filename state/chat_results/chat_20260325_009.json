@@ -1,9 +1,0 @@
-{
-  "task_id": "chat_20260325_009",
-  "status": "done",
-  "summary": "Compiled comprehensive coaching knowledge base: career strategy for senior ICs at top banks, executive presentation coaching (Pyramid Principle, storytelling), business English refinement for Korean speakers, and leadership coaching methodologies (GROW, Coaching Habit, Radical Candor). Includes trigger moments for deploying each technique.",
-  "changes": ["~/AI/docs/research/founder_coaching_knowledge.md"],
-  "output_path": "~/AI/docs/research/founder_coaching_knowledge.md",
-  "needs_attention": false,
-  "completed": "2026-03-25T05:42:00Z"
-}
